@@ -1,0 +1,36 @@
+# Série « Spécial CAN » (thème sport, étiquette de série can)
+@theme=sport
+@series=can
+Quel pays a remporté la toute première CAN, en 1957 à Khartoum ?|L'Égypte|Le Soudan|L'Éthiopie|Le Ghana
+Combien d'équipes ont participé à la CAN de 1957 ?|3|4|8|16
+Quel pays détient le record de victoires en CAN avec 7 titres ?|L'Égypte|Le Cameroun|Le Ghana|Le Nigeria
+Combien de titres de CAN le Cameroun a-t-il remportés ?|5|3|4|6
+Quels sont les millésimes des titres du Cameroun en CAN ?|1984, 1988, 2000, 2002, 2017|1984, 1986, 2000, 2002, 2008|1982, 1988, 1996, 2002, 2017|1984, 1988, 1992, 2000, 2017
+Contre quelle équipe le Cameroun a-t-il gagné la finale de la CAN 2017 à Libreville ?|L'Égypte|Le Sénégal|Le Nigeria|Le Ghana
+Quel entraîneur belge a mené le Cameroun au titre en 2017 ?|Hugo Broos|Claude Le Roy|Winfried Schäfer|Volker Finke
+Quel entraîneur allemand a mené le Cameroun au titre en 2002 ?|Winfried Schäfer|Hugo Broos|Pierre Lechantre|Otto Pfister
+Quel entraîneur français a mené le Cameroun au titre en 2000 ?|Pierre Lechantre|Claude Le Roy|Jean Vincent|Henri Michel
+Contre qui le Cameroun a-t-il gagné la finale de 2000 aux tirs au but ?|Le Nigeria|Le Sénégal|Le Ghana|La Tunisie
+Contre qui le Cameroun a-t-il gagné la finale de 2002 aux tirs au but ?|Le Sénégal|Le Nigeria|Le Mali|La Tunisie
+Dans quelle ville le Cameroun a-t-il remporté son premier titre en 1984 ?|Abidjan|Accra|Lagos|Tunis
+Contre quel pays le Cameroun a-t-il perdu la finale de la CAN 2008 ?|L'Égypte|La Tunisie|Le Ghana|La Côte d'Ivoire
+Quel pays a remporté trois CAN consécutives en 2006, 2008 et 2010 ?|L'Égypte|Le Cameroun|Le Ghana|La Côte d'Ivoire
+Quel pays a remporté la CAN 2012, la première fois de son histoire ?|La Zambie|Le Gabon|La Guinée équatoriale|Le Ghana
+Quelle équipe a remporté la CAN 2015 en Guinée équatoriale aux tirs au but ?|La Côte d'Ivoire|Le Ghana|Le Mali|L'Algérie
+Quelle équipe a battu l'Égypte aux tirs au but en finale de la CAN 2021, jouée à Yaoundé en 2022 ?|Le Sénégal|L'Algérie|Le Cameroun|Le Maroc
+Quel pays a remporté la CAN 2019 en Égypte ?|L'Algérie|Le Sénégal|Le Nigeria|La Tunisie
+Quel pays a remporté la CAN 2023 jouée en Côte d'Ivoire début 2024 ?|La Côte d'Ivoire|Le Nigeria|Le Sénégal|L'Afrique du Sud
+Quel est le score de la finale de la CAN 2023, Côte d'Ivoire contre Nigeria ?|2-1|1-0|3-1|2-2
+Quel pays a organisé la CAN 2025 ?|Le Maroc|La Tunisie|L'Algérie|Le Sénégal
+Dans quelle ville s'est jouée la finale de la CAN 2025 ?|Rabat|Casablanca|Tanger|Marrakech
+Quel est le score de la finale de la CAN 2025 sur le terrain, après prolongation ?|Sénégal 1, Maroc 0|Maroc 1, Sénégal 0|Sénégal 2, Maroc 1|Maroc 2, Sénégal 1
+Selon la décision finale du TAS en novembre 2026, qui est le vainqueur de la CAN 2025 ?|Le Sénégal|Le Maroc|Le Nigeria|L'Égypte
+Quelle institution a finalement tranché le litige sur la finale de la CAN 2025 ?|Le Tribunal arbitral du sport|La FIFA|Le Comité international olympique|La Cour internationale de justice
+Quel pays hôte a remporté la CAN 2004 ?|La Tunisie|Le Maroc|L'Égypte|Le Nigeria
+Combien de titres de CAN le Ghana a-t-il remportés ?|4|3|5|2
+Combien de titres de CAN le Nigeria a-t-il remportés ?|3|2|4|5
+Combien d'équipes participent à la CAN depuis 2019 ?|24|16|32|20
+Quel joueur camerounais est le meilleur buteur de l'histoire de la CAN ?|Samuel Eto'o|Roger Milla|Vincent Aboubakar|Patrick Mboma
+Combien de buts Samuel Eto'o a-t-il marqués en CAN ?|18|14|20|12
+Quel pays a gagné la finale de la CAN 1992 face au Ghana aux tirs au but, 11-10 ?|La Côte d'Ivoire|Le Cameroun|Le Nigeria|L'Algérie
+Quelle équipe a remporté la CAN 1996 organisée dans son pays ?|L'Afrique du Sud|La Tunisie|La Zambie|Le Nigeria

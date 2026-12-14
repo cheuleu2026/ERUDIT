@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply min-h-screen bg-indigo-950 font-sans text-white antialiased; }
+  :focus-visible { outline: 4px solid #ffc233; outline-offset: 2px; }
+}
+
+/* La jauge de vies : trois segments qui changent de couleur selon le nombre d'erreurs (n0, n1, n2). */
+@layer components {
+  .vies i { @apply h-3.5 flex-1 rounded bg-slate-200 transition-colors duration-500; }
+  .n0 .vies i { @apply bg-vert; }
+  .n1 .vies i:nth-child(-n+2) { @apply bg-ambre; }
+  .n2 .vies i:first-child { @apply animate-clignote bg-rouge shadow-[0_0_10px_#e11d48]; }
+}
+
+/* Pour qui demande moins d'animations : on les coupe toutes, et le fond animé disparaît. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

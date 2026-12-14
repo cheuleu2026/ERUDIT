@@ -1,0 +1,77 @@
+Quel est le plus long fleuve d'Afrique ?|Le Nil|Le Congo|Le Niger|Le Zambèze
+Quel fleuve africain traverse à la fois Kinshasa et Brazzaville ?|Le Congo|Le Niger|Le Nil|L'Oubangui
+Quel fleuve arrose Bamako, Niamey et Lagos par son delta ?|Le Niger|Le Sénégal|Le Congo|La Volta
+Quel est le plus grand lac d'Afrique en superficie ?|Le lac Victoria|Le lac Tanganyika|Le lac Malawi|Le lac Tchad
+Quel lac africain est le plus profond ?|Le lac Tanganyika|Le lac Victoria|Le lac Malawi|Le lac Kivu
+Quel lac partagé par le Cameroun, le Niger, le Nigeria et le Tchad rétrécit dangereusement ?|Le lac Tchad|Le lac Nyos|Le lac Volta|Le lac Turkana
+Quel lac camerounais est célèbre pour la catastrophe de 1986 ?|Le lac Nyos|Le lac Barombi|Le lac Ossa|Le lac Bamendjin
+Quel est le plus haut sommet du Cameroun ?|Le mont Cameroun|Le mont Oku|Le mont Manengouba|Le mont Bamboutos
+Quel est le plus haut sommet d'Afrique ?|Le Kilimandjaro|Le mont Kenya|Le mont Stanley|Le mont Cameroun
+Quel est le plus haut sommet du monde au-dessus du niveau de la mer ?|L'Everest|Le K2|Le Kangchenjunga|Le Lhotse
+Quel est le plus haut sommet d'Amérique du Sud ?|L'Aconcagua|Le Chimborazo|Le Huascarán|Le Cotopaxi
+Quel sommet est le plus éloigné du centre de la Terre ?|Le Chimborazo|L'Everest|Le Mauna Kea|Le Kilimandjaro
+Quel est le plus haut sommet d'Europe occidentale ?|Le mont Blanc|Le Cervin|L'Elbrouz|Le Mulhacén
+Quel est le plus haut sommet d'Europe, souvent cité ?|L'Elbrouz|Le mont Blanc|Le Grossglockner|Le Mont Olympe
+Quel est le plus grand désert chaud du monde ?|Le Sahara|Le Gobi|Le Kalahari|Le désert d'Arabie
+Quel est le plus grand désert du monde, toutes catégories ?|L'Antarctique|Le Sahara|L'Arctique|Le Gobi
+Quel désert côtier est l'un des plus anciens du monde, en Namibie ?|Le Namib|Le Kalahari|Le Karoo|Le Sahel
+Quel est le désert le plus aride du monde, au Chili ?|L'Atacama|Le Gobi|Le Néguev|Le Thar
+Quel détroit sépare l'Europe de l'Afrique ?|Le détroit de Gibraltar|Le Bosphore|Le détroit de Bab-el-Mandeb|Le détroit de Messine
+Quel canal relie la mer Rouge à la Méditerranée ?|Le canal de Suez|Le canal de Panama|Le canal de Corinthe|Le canal de Kiel
+Quel canal relie l'Atlantique au Pacifique ?|Le canal de Panama|Le canal de Suez|Le canal de Kiel|Le canal du Midi
+Quel est le plus grand océan ?|Le Pacifique|L'Atlantique|L'océan Indien|L'Arctique
+Quelle est la fosse océanique la plus profonde ?|La fosse des Mariannes|La fosse de Porto Rico|La fosse de Java|La fosse du Pérou-Chili
+Quel est le point le plus bas des terres émergées ?|La mer Morte|Le lac Assal|La vallée de la Mort|La dépression de Qattara
+Quel pays est le plus peuplé d'Afrique ?|Le Nigeria|L'Éthiopie|L'Égypte|La République démocratique du Congo
+Quel pays est le plus vaste d'Afrique depuis la partition du Soudan ?|L'Algérie|La RDC|Le Soudan|La Libye
+Quel est le plus petit pays d'Afrique par la superficie ?|Les Seychelles|Les Comores|Sao Tomé-et-Principe|Maurice
+Quel pays est le plus peuplé du monde en 2026 ?|L'Inde|La Chine|Les États-Unis|L'Indonésie
+Quel est le plus petit État du monde ?|Le Vatican|Monaco|Nauru|Saint-Marin
+Quel pays possède le plus de fuseaux horaires en comptant les territoires d'outre-mer ?|La France|La Russie|Les États-Unis|Le Royaume-Uni
+Quel pays possède la plus longue côte du monde ?|Le Canada|La Russie|L'Indonésie|L'Australie
+Quels sont les pays frontaliers du Cameroun ?|Nigeria, Tchad, Centrafrique, Congo, Gabon, Guinée équatoriale|Nigeria, Niger, Tchad, Gabon, Congo, RDC|Nigeria, Tchad, Soudan, Gabon, Congo, Angola|Bénin, Nigeria, Tchad, Gabon, Congo, Centrafrique
+Combien de régions compte le Cameroun ?|10|8|12|9
+Quelle est la plus grande ville du Cameroun par la population ?|Douala|Yaoundé|Garoua|Bamenda
+Quel fleuve camerounais se jette dans l'océan à proximité de Douala ?|Le Wouri|La Sanaga|Le Nyong|Le Logone
+Quel est le plus long fleuve du Cameroun ?|La Sanaga|Le Wouri|Le Nyong|La Bénoué
+Quel parc du Nord du Cameroun est célèbre pour sa faune de savane ?|Waza|Korup|Campo-Ma'an|Dja
+Quel parc du Sud-Ouest du Cameroun protège une forêt tropicale ancienne ?|Korup|Waza|Bénoué|Boubandjida
+Quelle île est le plus grand territoire d'Afrique insulaire ?|Madagascar|Zanzibar|Bioko|Maurice
+Quelle île est la plus grande du monde ?|Le Groenland|Madagascar|Bornéo|La Nouvelle-Guinée
+Quel archipel a pour capitale Praia ?|Le Cap-Vert|Les Comores|Les Seychelles|Maurice
+Quelle mer sépare l'Europe de l'Asie au niveau d'Istanbul via un détroit ?|La mer de Marmara|La mer Noire|La mer Caspienne|La mer d'Azov
+Quelle mer est en réalité le plus grand lac du monde ?|La mer Caspienne|La mer Morte|La mer d'Aral|La mer Noire
+Quelle mer a presque disparu en raison de détournements d'eau soviétiques ?|La mer d'Aral|La mer Morte|La mer Caspienne|La mer Noire
+Quel fleuve traverse Vienne, Budapest et Belgrade ?|Le Danube|Le Rhin|L'Elbe|La Vistule
+Quel fleuve traverse Londres ?|La Tamise|La Severn|La Clyde|La Mersey
+Quel fleuve traverse Le Caire ?|Le Nil|Le Tigre|L'Euphrate|Le Jourdain
+Quels fleuves bordent la Mésopotamie ?|Le Tigre et l'Euphrate|Le Nil et le Jourdain|L'Indus et le Gange|Le Danube et le Rhin
+Quel est le fleuve le plus long d'Asie ?|Le Yangzi Jiang|Le Fleuve Jaune|Le Mékong|Le Gange
+Quel fleuve traverse le Vietnam, le Laos et le Cambodge ?|Le Mékong|Le Gange|L'Irrawaddy|Le Salween
+Quel fleuve est sacré en Inde ?|Le Gange|L'Indus|Le Brahmapoutre|La Yamuna
+Quel est le fleuve au plus grand débit du monde ?|L'Amazone|Le Congo|Le Mississippi|Le Yangzi
+Quels pays d'Amérique du Sud sont enclavés ?|La Bolivie et le Paraguay|Le Pérou et la Bolivie|Le Paraguay et l'Uruguay|La Bolivie et l'Équateur
+Quel est le seul pays d'Amérique du Sud dont la langue officielle est le portugais ?|Le Brésil|Le Suriname|La Guyane|L'Uruguay
+Quelle chaîne de montagnes traverse l'Amérique du Sud ?|Les Andes|Les Rocheuses|Les Appalaches|La Sierra Madre
+Quelle chaîne de montagnes sépare l'Europe et l'Asie en Russie ?|L'Oural|Le Caucase|Les Carpates|L'Altaï
+Quelle chaîne de montagnes du Maghreb s'étend du Maroc à la Tunisie ?|L'Atlas|Le Hoggar|Le Tibesti|L'Aïr
+Quel massif du Sahara est le plus élevé du Tchad ?|Le Tibesti|Le Hoggar|L'Aïr|L'Ennedi
+Quel grand rift traverse l'Afrique de l'Est ?|Le Grand Rift|Le rift du Rhin|La faille de San Andreas|La dorsale atlantique
+Quel volcan a détruit Pompéi en 79 ?|Le Vésuve|L'Etna|Le Stromboli|Le Krakatoa
+Quel volcan indonésien a explosé en 1883 ?|Le Krakatoa|Le Tambora|Le Merapi|Le Pinatubo
+Quel volcan actif d'Afrique est en RDC près de Goma ?|Le Nyiragongo|Le Kilimandjaro|Le mont Cameroun|L'Ol Doinyo Lengai
+Quel volcan camerounais est actif et domine Buéa ?|Le mont Cameroun|Le mont Manengouba|Le mont Oku|L'Adamaoua
+Quel archipel américain est situé au milieu du Pacifique avec Honolulu ?|Hawaï|Samoa|Fidji|Tonga
+Quel détroit sépare l'Asie de l'Amérique du Nord ?|Le détroit de Béring|Le détroit de Magellan|Le détroit d'Hormuz|Le détroit de Malacca
+Quel détroit relie le golfe Persique à l'océan Indien ?|Le détroit d'Ormuz|Le détroit de Malacca|Le détroit de Bab-el-Mandeb|Le détroit de Taïwan
+Quel détroit est stratégique entre la mer Rouge et le golfe d'Aden ?|Bab-el-Mandeb|Ormuz|Malacca|Gibraltar
+Quel est le pays le plus à l'est du continent africain par sa pointe, la Corne ?|La Somalie|Le Kenya|Djibouti|L'Éthiopie
+Quelle ville est à la fois en Europe et en Asie ?|Istanbul|Ankara|Bakou|Tbilissi
+Quel pays compte le plus grand nombre de langues vivantes au monde ?|La Papouasie-Nouvelle-Guinée|L'Inde|Le Nigeria|L'Indonésie
+Combien de langues officielles le Cameroun compte-t-il ?|2|3|5|11
+Combien de pays compte l'Afrique, selon l'Union africaine ?|54|50|57|47
+Combien de pays compte l'Union européenne en 2026 ?|27|28|25|30
+Quel est le pays au plus grand nombre de frontières terrestres avec d'autres pays (14) ?|La Chine|Le Brésil|La Russie|L'Allemagne
+Quel pays est entièrement entouré par l'Afrique du Sud ?|Le Lesotho|L'Eswatini|Le Botswana|La Namibie
+Quel pays a pour nom officiel « Aotearoa » en maori ?|La Nouvelle-Zélande|L'Australie|Les Fidji|Samoa
+Quelle capitale est la plus haute d'altitude (administrative) ?|La Paz|Quito|Bogota|Addis-Abeba

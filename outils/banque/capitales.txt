@@ -1,0 +1,87 @@
+Quelle est la capitale de la Tanzanie ?|Dodoma|Dar es Salaam|Arusha|Zanzibar
+Quelle est la capitale de la Côte d'Ivoire ?|Yamoussoukro|Abidjan|Bouaké|San-Pédro
+Quelle est la capitale du Bénin ?|Porto-Novo|Cotonou|Parakou|Abomey
+Quelle est la capitale du Nigeria ?|Abuja|Lagos|Kano|Ibadan
+Quelle est la capitale du Myanmar ?|Naypyidaw|Rangoun|Mandalay|Bago
+Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Chymkent|Karaganda
+Quelle est la capitale du Belize ?|Belmopan|Belize City|San Ignacio|Orange Walk
+Quelle est la capitale du Malawi ?|Lilongwe|Blantyre|Zomba|Mzuzu
+Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
+Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver
+Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Bursa
+Quelle est la capitale du Brésil ?|Brasilia|Rio de Janeiro|São Paulo|Salvador
+Quelle est la capitale de la Suisse ?|Berne|Zurich|Genève|Lausanne
+Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Hamilton
+Quelle est la capitale du Maroc ?|Rabat|Casablanca|Marrakech|Fès
+Quelle est la capitale du Pakistan ?|Islamabad|Karachi|Lahore|Rawalpindi
+Quelle est la capitale du Vietnam ?|Hanoï|Hô Chi Minh-Ville|Da Nang|Hué
+Quelle est la capitale de la Mongolie ?|Oulan-Bator|Erdenet|Darkhan|Karakorum
+Quelle est la capitale du Bhoutan ?|Thimphou|Paro|Punakha|Katmandou
+Quelle est la capitale de l'Ouzbékistan ?|Tachkent|Samarcande|Boukhara|Khiva
+Quelle est la capitale du Turkménistan ?|Achgabat|Tachkent|Bichkek|Douchanbé
+Quelle est la capitale du Tadjikistan ?|Douchanbé|Bichkek|Achgabat|Khodjent
+Quelle est la capitale du Kirghizistan ?|Bichkek|Och|Douchanbé|Almaty
+Quelle est la capitale du Suriname ?|Paramaribo|Georgetown|Cayenne|Nieuw Nickerie
+Quelle est la capitale du Guyana ?|Georgetown|Paramaribo|Cayenne|Linden
+Quelle est la capitale de la Guinée équatoriale ?|Malabo|Bata|Ebebiyín|Oyala
+Quelle est la capitale du Gabon ?|Libreville|Port-Gentil|Franceville|Lambaréné
+Quelle est la capitale du Tchad ?|N'Djamena|Moundou|Abéché|Sarh
+Quelle est la capitale de la Mauritanie ?|Nouakchott|Nouadhibou|Atar|Kaédi
+Quelle est la capitale de l'Érythrée ?|Asmara|Massawa|Keren|Assab
+Quelle est la capitale du Soudan du Sud ?|Djouba|Malakal|Wau|Bor
+Quelle est la capitale des Comores ?|Moroni|Mutsamudu|Fomboni|Mamoudzou
+Quelle est la capitale de Madagascar ?|Antananarivo|Toamasina|Mahajanga|Antsirabe
+Quelle est la capitale du Lesotho ?|Maseru|Maputo|Mbabane|Gaborone
+Quelle est la capitale du Botswana ?|Gaborone|Francistown|Maun|Maseru
+Quelle est la capitale du Rwanda ?|Kigali|Butare|Gisenyi|Ruhengeri
+Quelle est la capitale du Burundi depuis 2019 officiellement ?|Gitega|Bujumbura|Ngozi|Muyinga
+Quelle est la capitale de la Slovaquie ?|Bratislava|Košice|Brno|Ljubljana
+Quelle est la capitale du Monténégro ?|Podgorica|Cetinje|Tivat|Nikšić
+Quelle est la capitale de la Macédoine du Nord ?|Skopje|Ohrid|Bitola|Tetovo
+Quelle est la capitale de la Bosnie-Herzégovine ?|Sarajevo|Mostar|Banja Luka|Tuzla
+Quelle est la capitale du Liechtenstein ?|Vaduz|Schaan|Balzers|Triesen
+Quelle est la capitale de Malte ?|La Valette|Mdina|Sliema|Mosta
+Quelle est la capitale de Chypre ?|Nicosie|Limassol|Larnaca|Paphos
+Quelle est la capitale de l'Azerbaïdjan ?|Bakou|Gandja|Soumgaït|Sheki
+Quelle est la capitale de la Géorgie (Caucase) ?|Tbilissi|Batoumi|Koutaïssi|Erevan
+Quelle est la capitale du Brunei ?|Bandar Seri Begawan|Kuala Belait|Tutong|Seria
+Quelle est la capitale du Laos ?|Vientiane|Luang Prabang|Pakse|Savannakhet
+Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?|Port Moresby|Lae|Madang|Honiara
+Quelle est la capitale des Fidji ?|Suva|Nadi|Lautoka|Labasa
+Quelle est la capitale de l'Équateur ?|Quito|Guayaquil|Cuenca|Loja
+Quelle est la capitale de la Colombie ?|Bogota|Medellín|Cali|Carthagène
+Quelle est la capitale de la Namibie ?|Windhoek|Walvis Bay|Swakopmund|Lüderitz
+Quelle est la capitale de la Guinée-Bissau ?|Bissau|Bafatá|Gabú|Cacheu
+Quelle est la capitale du Cap-Vert ?|Praia|Mindelo|Espargos|São Filipe
+Quelle est la capitale de São Tomé-et-Príncipe ?|São Tomé|Santo António|Neves|Trindade
+Quelle est la capitale de la République démocratique du Congo ?|Kinshasa|Lubumbashi|Brazzaville|Kisangani
+Quelle est la capitale du Congo-Brazzaville ?|Brazzaville|Pointe-Noire|Dolisie|Kinshasa
+Dans quelle ville se trouve le siège de l'Union africaine ?|Addis-Abeba|Nairobi|Abuja|Dakar
+Dans quelle ville se trouve le siège de la BEAC ?|Yaoundé|Libreville|Douala|Brazzaville
+Dans quelle ville se trouve le siège de la BCEAO ?|Dakar|Abidjan|Ouagadougou|Lomé
+Dans quelle ville se trouve le siège de la CEDEAO ?|Abuja|Accra|Dakar|Lagos
+Dans quelle ville se trouve le siège de la Commission européenne ?|Bruxelles|Strasbourg|Luxembourg|La Haye
+Dans quelle ville siège la Cour internationale de justice ?|La Haye|Genève|Bruxelles|New York
+Dans quelle ville siège la Cour pénale internationale ?|La Haye|Genève|Strasbourg|Vienne
+Dans quelle ville se trouve le siège de l'OMC ?|Genève|Vienne|Bruxelles|Paris
+Dans quelle ville se trouve le siège de l'UNESCO ?|Paris|Genève|New York|Vienne
+Dans quelle ville se trouve le siège de l'OPEP ?|Vienne|Genève|Riyad|Doha
+Dans quelle ville se trouve le siège de la FIFA ?|Zurich|Genève|Lausanne|Berne
+Dans quelle ville se trouve le siège du CIO ?|Lausanne|Genève|Zurich|Monaco
+Dans quelle ville se trouve le siège de la CAF ?|Le Caire|Johannesburg|Rabat|Alger
+Dans quelle ville se trouve le siège de la Banque mondiale ?|Washington|New York|Genève|Londres
+Dans quelle ville se trouve le siège de l'OTAN ?|Bruxelles|Londres|Strasbourg|Paris
+Dans quelle ville se trouve le siège de l'Organisation internationale de la Francophonie ?|Paris|Bruxelles|Québec|Dakar
+Dans quelle ville a lieu le siège du Parlement européen pour les sessions plénières ?|Strasbourg|Bruxelles|Luxembourg|Francfort
+Dans quelle ville se trouve le siège de la Banque centrale européenne ?|Francfort|Bruxelles|Paris|Luxembourg
+Quel est le nom ancien de Kinshasa ?|Léopoldville|Stanleyville|Élisabethville|Coquilhatville
+Quel est l'ancien nom de Lubumbashi ?|Élisabethville|Stanleyville|Léopoldville|Jadotville
+Quel est l'ancien nom de Harare ?|Salisbury|Lourenço Marques|Léopoldville|Fort-Lamy
+Quel est l'ancien nom de Maputo ?|Lourenço Marques|Salisbury|Louisville|Fort-Archambault
+Quel est l'ancien nom de N'Djamena ?|Fort-Lamy|Fort-Archambault|Fort-Rousset|Port-Gentil
+Quel est l'ancien nom de Ho Chi Minh-Ville ?|Saïgon|Hanoï|Hué|Danang
+Quel est l'ancien nom de Mumbai ?|Bombay|Madras|Calcutta|Pondichéry
+Quel est l'ancien nom de Chennai ?|Madras|Bombay|Calcutta|Bangalore
+Quel est l'ancien nom de Yangon ?|Rangoun|Mandalay|Pagan|Naypyidaw
+Quel est l'ancien nom de Tokyo ?|Edo|Kyoto|Osaka|Nara
+Quel est l'ancien nom d'Oslo jusqu'en 1925 ?|Christiania|Kristiansand|Nidaros|Bergen

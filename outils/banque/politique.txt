@@ -1,0 +1,53 @@
+Que signifie BEAC ?|Banque des États de l'Afrique centrale|Banque économique de l'Afrique centrale|Banque des États africains du Centre|Bourse des États de l'Afrique centrale
+Que signifie CEMAC ?|Communauté économique et monétaire de l'Afrique centrale|Conférence économique et monétaire des États d'Afrique centrale|Communauté des États membres de l'Afrique centrale|Commission économique des marchés d'Afrique centrale
+Que signifie CEDEAO ?|Communauté économique des États de l'Afrique de l'Ouest|Conférence des États d'Afrique de l'Ouest|Communauté des États d'Afrique de l'Ouest et du Sahel|Commission économique de l'Afrique de l'Ouest
+Que signifie UEMOA ?|Union économique et monétaire ouest-africaine|Union des États membres de l'Ouest africain|Union économique des marchés ouest-africains|Union européenne et monétaire d'Afrique
+Que signifie OHADA ?|Organisation pour l'harmonisation en Afrique du droit des affaires|Organisation des hommes d'affaires d'Afrique|Office d'harmonisation des affaires de l'Afrique|Organisation humanitaire d'aide au développement africain
+Que signifie OPEP ?|Organisation des pays exportateurs de pétrole|Organisation des producteurs et exportateurs de pétrole|Organisation pétrolière des États producteurs|Organisation des pays émergents producteurs
+Que signifie OMC ?|Organisation mondiale du commerce|Organisation monétaire des changes|Organisation mondiale des consommateurs|Office mondial du commerce
+Que signifie OMS ?|Organisation mondiale de la santé|Office mondial de la santé|Organisation médicale des Nations|Organisation mondiale des soins
+Que signifie UNESCO ?|Organisation des Nations unies pour l'éducation, la science et la culture|Union des nations pour l'éducation, la science et la communication|Organisation universelle pour l'éducation, la science et la culture|Union nationale pour l'éducation, la science et la coopération
+Que signifie UNICEF à l'origine ?|Fonds des Nations unies pour l'enfance|Union internationale de la culture et de l'enfance|Fonds universel pour l'éducation des enfants|Fonds des Nations unies pour l'éducation
+Que signifie FMI ?|Fonds monétaire international|Fonds mondial d'investissement|Fédération monétaire internationale|Fonds de modernisation industrielle
+Que signifie OTAN ?|Organisation du traité de l'Atlantique Nord|Organisation des troupes alliées du Nord|Organisation du traité atlantique des nations|Office transatlantique des armées nationales
+Que signifie BRICS à l'origine ?|Brésil, Russie, Inde, Chine, Afrique du Sud|Brésil, Roumanie, Inde, Corée, Suède|Bolivie, Russie, Indonésie, Chine, Singapour|Brésil, Russie, Irak, Chine, Soudan
+Que signifie ZLECAf ?|Zone de libre-échange continentale africaine|Zone de liaison économique des communautés africaines|Zone de libre échange des États du Centre africain|Zone libre des échanges commerciaux d'Afrique
+Que signifie CNUCED ?|Conférence des Nations unies sur le commerce et le développement|Commission des Nations unies pour le commerce et l'économie|Conseil des Nations unies sur la coopération économique|Centre des Nations unies pour le commerce et l'emploi
+Que signifie SADC ?|Communauté de développement de l'Afrique australe|Société africaine de développement et de coopération|Southern African Defence Council|Sommet africain pour le développement et la coopération
+Que signifie IGAD ?|Autorité intergouvernementale pour le développement|Institut général pour l'agriculture et le développement|Initiative globale pour l'aide au développement|Association intergouvernementale de la Corne de l'Afrique
+Que signifie OUA ?|Organisation de l'unité africaine|Organisation des universités africaines|Office unifié de l'Afrique|Organisation unifiée des États africains
+Que signifie CPI ?|Cour pénale internationale|Cour permanente internationale|Commission des procès internationaux|Cour des peuples indépendants
+Que signifie HCR à l'ONU ?|Haut-Commissariat pour les réfugiés|Haut Conseil des relations|Haute Commission de la résistance|Haut-Commissariat pour la reconstruction
+Que signifie OIT ?|Organisation internationale du travail|Organisation internationale du tourisme|Office international du transport|Organisation industrielle du travail
+Que signifie FAO ?|Organisation des Nations unies pour l'alimentation et l'agriculture|Fonds d'aide aux œuvres|Fédération africaine d'organisation|Fonds alimentaire mondial
+Que signifie PAM à l'ONU ?|Programme alimentaire mondial|Plan d'aide mondial|Programme africain des Nations|Partenariat d'aide multilatéral
+Que signifie ONUDI ?|Organisation des Nations unies pour le développement industriel|Organisation des Nations unies pour le droit international|Office des Nations unies pour le développement informatique|Organisation des nations pour la démocratie et l'industrie
+Que signifie OCDE ?|Organisation de coopération et de développement économiques|Organisation du commerce et du développement européen|Office de coordination du développement économique|Organisation des États du commerce et de l'échange
+Que signifie G20 ?|Groupe des vingt principales économies|Groupe de vingt États africains|Groupe des vingt démocraties|Gouvernance des vingt monnaies
+Combien de membres permanents compte le Conseil de sécurité de l'ONU ?|5|7|10|15
+Quel pays n'est PAS membre permanent du Conseil de sécurité de l'ONU ?|L'Allemagne|La Chine|La Russie|Le Royaume-Uni
+Quel organe de l'ONU siège à La Haye et tranche les différends entre États ?|La Cour internationale de justice|La Cour pénale internationale|Le Conseil de sécurité|Le Conseil économique et social
+Quelle est la durée du mandat du président de la République du Cameroun ?|7 ans|5 ans|6 ans|4 ans
+Quelle est la durée du mandat d'un député à l'Assemblée nationale du Cameroun ?|5 ans|7 ans|4 ans|6 ans
+Quel organe du Cameroun contrôle la constitutionnalité des lois ?|Le Conseil constitutionnel|La Cour suprême|Le Sénat|Le Conseil d'État
+Quelle institution a été créée au Cameroun par la constitution de 1996 comme chambre haute ?|Le Sénat|La Cour des comptes|Le Conseil économique|La Haute Cour de justice
+Quelle région du Cameroun a pour chef-lieu Bamenda ?|Le Nord-Ouest|Le Sud-Ouest|L'Ouest|Le Littoral
+Quelle région du Cameroun a pour chef-lieu Buéa ?|Le Sud-Ouest|Le Nord-Ouest|Le Littoral|L'Ouest
+Quel est le chef-lieu de la région de l'Ouest du Cameroun ?|Bafoussam|Dschang|Mbouda|Foumban
+Quel est le chef-lieu de la région de l'Adamaoua ?|Ngaoundéré|Garoua|Meiganga|Tibati
+Quel est le chef-lieu de la région de l'Est du Cameroun ?|Bertoua|Batouri|Abong-Mbang|Yokadouma
+Quel est le chef-lieu de la région du Sud du Cameroun ?|Ebolowa|Kribi|Sangmélima|Ambam
+Quel est le chef-lieu de la région de l'Extrême-Nord du Cameroun ?|Maroua|Mokolo|Kousséri|Yagoua
+Quel est le chef-lieu de la région du Nord du Cameroun ?|Garoua|Guider|Poli|Figuil
+Quel est le chef-lieu de la région du Littoral ?|Douala|Édéa|Nkongsamba|Yabassi
+Quel principe attribué à Montesquieu sépare les pouvoirs législatif, exécutif et judiciaire ?|La séparation des pouvoirs|Le contrat social|La souveraineté populaire|Le droit divin
+Quel philosophe a écrit « Du contrat social » ?|Jean-Jacques Rousseau|Montesquieu|Voltaire|Locke
+Quel philosophe a écrit « Le Léviathan » ?|Thomas Hobbes|John Locke|Machiavel|Rousseau
+Quel penseur a écrit « Le Prince » ?|Machiavel|Hobbes|Thucydide|Montaigne
+Quel économiste a écrit « La Richesse des nations » ?|Adam Smith|David Ricardo|John Keynes|Karl Marx
+Quel est l'auteur du « Capital » ?|Karl Marx|Friedrich Engels|Lénine|Adam Smith
+Quel est le nom du mode de scrutin dans lequel le candidat qui arrive en tête l'emporte, sans seuil ?|Scrutin uninominal à un tour|Scrutin proportionnel|Scrutin à deux tours|Vote alternatif
+Quel mode de scrutin attribue les sièges en fonction du pourcentage de voix ?|La représentation proportionnelle|Le scrutin majoritaire|Le tirage au sort|Le vote cumulatif
+Quel est le premier pays africain à avoir une femme présidente élue, en 2006 ?|Le Liberia|Le Malawi|Le Rwanda|Le Burundi
+Quelle présidente libérienne a reçu le prix Nobel de la paix en 2011 ?|Ellen Johnson Sirleaf|Joyce Banda|Ameenah Gurib-Fakim|Catherine Samba-Panza
+Quelle femme est devenue présidente de la Tanzanie en 2021 ?|Samia Suluhu Hassan|Ellen Johnson Sirleaf|Sahle-Work Zewde|Joyce Banda

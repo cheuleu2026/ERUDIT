@@ -1,0 +1,30 @@
+Quel est le plus grand animal terrestre actuel ?|L'éléphant de savane|Le rhinocéros blanc|La girafe|L'hippopotame
+Quel est l'animal le plus rapide du monde en piqué ?|Le faucon pèlerin|L'aigle royal|Le martinet|Le guépard
+Quel est l'animal terrestre le plus rapide ?|Le guépard|L'antilope|Le lion|Le lévrier
+Quel est le plus grand mammifère de la planète ?|La baleine bleue|Le cachalot|Le requin-baleine|L'éléphant d'Afrique
+Quel est le plus grand poisson du monde ?|Le requin-baleine|Le requin blanc|Le thon rouge|L'espadon
+Quel mammifère pond des œufs ?|L'ornithorynque|Le koala|Le kangourou|Le tatou
+Quel animal est le seul mammifère capable de voler réellement ?|La chauve-souris|L'écureuil volant|Le colugo|Le pétauriste
+Quel oiseau ne peut pas voler et est le plus grand du monde ?|L'autruche|L'émeu|Le casoar|Le nandou
+Quel animal change de couleur pour se camoufler et vit à Madagascar notamment ?|Le caméléon|Le gecko|L'iguane|Le varan
+Quel est le plus grand félin d'Afrique ?|Le lion|Le léopard|Le guépard|Le caracal
+Quel est le plus grand singe ?|Le gorille de l'Est|L'orang-outan|Le chimpanzé|Le bonobo
+Quel singe est le plus proche de l'humain avec le chimpanzé ?|Le bonobo|Le gorille|L'orang-outan|Le gibbon
+Quel parc du Cameroun abrite des éléphants de forêt et des gorilles de plaine ?|Le Dja|Waza|Bouba Ndjida|Bénoué
+Quel singe au visage coloré vit dans les forêts du Cameroun et du Gabon ?|Le mandrill|Le colobe roux|Le macaque|Le babouin
+Quel arbre africain peut vivre plus de 1 000 ans et stocke de l'eau dans son tronc ?|Le baobab|Le fromager|L'acacia|L'eucalyptus
+Quel arbre fournit le karité ?|Le karité (Vitellaria)|Le palmier à huile|Le cocotier|Le néré
+Quelle plante fournit le cacao ?|Le cacaoyer|Le caféier|Le théier|Le colatier
+Quelle noix est traditionnellement partagée lors des rencontres en Afrique de l'Ouest ?|La noix de kola|La noix de cajou|La noix de coco|L'amande
+Quelle forêt est la deuxième plus grande forêt tropicale du monde ?|Le bassin du Congo|L'Amazonie|Bornéo|La Nouvelle-Guinée
+Quel gaz est principalement responsable du réchauffement climatique d'origine humaine ?|Le dioxyde de carbone|L'azote|L'argon|L'hélium
+Quel accord de 2015 vise à limiter le réchauffement à 1,5 °C ou bien en dessous de 2 °C ?|L'accord de Paris|Le protocole de Kyoto|Le protocole de Montréal|La convention de Rio
+Quel protocole de 1987 a protégé la couche d'ozone ?|Le protocole de Montréal|Le protocole de Kyoto|L'accord de Paris|La convention de Bâle
+Quel lac africain s'assèche à cause du changement climatique et des prélèvements ?|Le lac Tchad|Le lac Malawi|Le lac Victoria|Le lac Tanganyika
+Quel récif est le plus grand du monde ?|La Grande Barrière de corail|Le récif de Belize|Le récif de Ningaloo|Le récif de Raja Ampat
+Quelle espèce de tortue pond sur les plages de Kribi et du Gabon ?|La tortue luth|La tortue verte seule|La tortue caouanne|La tortue imbriquée
+Quel organisme international gère la liste rouge des espèces menacées ?|L'UICN|Le WWF|La FAO|Le PNUE
+Quel est le plus grand reptile ?|Le crocodile marin|Le crocodile du Nil|L'anaconda|Le dragon de Komodo
+Quel serpent africain est réputé très venimeux et très rapide ?|Le mamba noir|Le python royal|La vipère heurtante|Le boa constrictor
+Quel est le biome des vastes plaines herbeuses africaines ?|La savane|La toundra|La taïga|Le maquis
+Quel est le biome froid de Sibérie et du Canada, couvert de conifères ?|La taïga|La toundra|La steppe|La prairie

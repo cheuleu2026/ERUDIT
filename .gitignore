@@ -1,0 +1,5 @@
+target/
+.idea/
+*.iml
+frontend/node_modules/
+outils/node_modules/

@@ -1,0 +1,127 @@
+# Format : Question|Bonne réponse|Faux 1|Faux 2|Faux 3
+# --- Sigles : chaque faux est une définition plausible ---
+Que signifie JVM ?|Java Virtual Machine|Java Version Manager|Java Verified Module|Joint Virtual Memory
+Que signifie JDK ?|Java Development Kit|Java Deployment Kernel|Java Debugging Kit|Java Dynamic Kit
+Que signifie JRE ?|Java Runtime Environment|Java Resource Engine|Java Remote Execution|Java Reflection Environment
+Que signifie JPA ?|Java Persistence API|Java Process Architecture|Java Published Application|Java Parallel API
+Que signifie ORM ?|Object-Relational Mapping|Object Resource Manager|Online Relational Model|Open Record Mapper
+Que signifie ACID pour une transaction ?|Atomicité, Cohérence, Isolation, Durabilité|Atomicité, Concurrence, Intégrité, Disponibilité|Authentification, Cohérence, Intégrité, Durabilité|Accessibilité, Cohérence, Isolation, Disponibilité
+Que signifie CRUD ?|Create, Read, Update, Delete|Copy, Run, Update, Deploy|Create, Replace, Undo, Delete|Connect, Read, Upload, Disconnect
+Que signifie REST dans « API REST » ?|Representational State Transfer|Remote Execution Service Transport|Resource State Transmission|Reliable Server Transaction
+Que signifie SOLID en conception orientée objet ?|Cinq principes : SRP, OCP, LSP, ISP, DIP|Un patron de conception créationnel|Une norme de test unitaire|Un modèle de cycle de vie logiciel
+Que signifie IoC dans Spring ?|Inversion of Control|Integration of Components|Interface of Contracts|Injection of Containers
+Que signifie DI dans Spring ?|Dependency Injection|Data Integration|Dynamic Instantiation|Direct Invocation
+Que signifie DTO ?|Data Transfer Object|Data Transaction Operator|Dynamic Type Object|Distributed Task Orchestrator
+Que signifie POJO ?|Plain Old Java Object|Primary Object of Java Output|Portable Object Java Oriented|Persistent Object Java Option
+Que signifie JWT ?|JSON Web Token|Java Web Transaction|JavaScript Web Template|JSON Wire Transfer
+Que signifie CORS ?|Cross-Origin Resource Sharing|Central Origin Routing System|Cross-Object Reference Standard|Client-Origin Request Security
+Que signifie XSS ?|Cross-Site Scripting|Extended Style Sheets|XML Secure Session|Cross-Server Syntax
+Que signifie CSRF ?|Cross-Site Request Forgery|Client-Side Remote Fetch|Certified Secure Request Filter|Cross-Server Redirect Failure
+Que signifie CI/CD ?|Intégration continue / Livraison continue|Contrôle interne / Code distribué|Compilation incrémentale / Chargement dynamique|Conteneurisation immédiate / Cloud distribué
+Que signifie IDE ?|Integrated Development Environment|Interactive Debug Engine|Internal Design Editor|Intelligent Deployment Extension
+Que signifie SGBD ?|Système de gestion de base de données|Service général de bases dynamiques|Système global de bibliothèque de données|Suite de gestion binaire des données
+Que signifie MVC ?|Modèle – Vue – Contrôleur|Module – Variable – Constante|Mémoire – Vecteur – Cache|Machine – Virtuelle – Compilée
+Que signifie OSI dans « modèle OSI » ?|Open Systems Interconnection|Operating System Interface|Open Source Initiative|Online Service Integration
+Que signifie NAT en réseau ?|Network Address Translation|Network Access Token|Node Allocation Table|Native Address Transfer
+Que signifie ARP ?|Address Resolution Protocol|Automatic Routing Protocol|Application Request Packet|Address Relay Process
+Que signifie ICMP ?|Internet Control Message Protocol|Internal Connection Management Protocol|Integrated Content Messaging Platform|Inter-Cloud Message Process
+Que signifie VLAN ?|Virtual Local Area Network|Variable Link Access Node|Verified LAN|Virtual Long-distance Access Network
+Que signifie TLS ?|Transport Layer Security|Transfer Link Service|Trusted Local Session|Terminal Layer Standard
+Que signifie SMTP ?|Simple Mail Transfer Protocol|Secure Message Transport Process|Standard Mail Transit Protocol|Simple Message Tracking Protocol
+Que signifie SSH ?|Secure Shell|Secure Socket Host|System Service Handler|Standard Shell Hypertext
+Que signifie NoSQL ?|Not only SQL|Non-structured Query Language|Network Object SQL|New Optimized SQL
+Que signifie RAID ?|Redundant Array of Independent Disks|Rapid Access Integrated Drive|Random Allocation of Isolated Data|Reliable Array of Internal Drives
+Que signifie DNS ?|Domain Name System|Dynamic Network Service|Distributed Name Server|Data Naming Standard
+Que signifie CPU ?|Central Processing Unit|Core Process Utility|Central Program Unit|Computer Processing Utility
+Que signifie BIOS ?|Basic Input/Output System|Binary Integrated Operating System|Basic Internal Operation Setup|Boot Input Output Service
+Que signifie UML ?|Unified Modeling Language|Universal Mapping Layer|Unified Markup Logic|User Model Language
+Que signifie MERISE ?|Méthode d'étude et de réalisation informatique pour les systèmes d'entreprise|Modèle d'entités et de relations informatisées pour les services d'entreprise|Méthode d'analyse et de réalisation des systèmes d'information électroniques|Modélisation étendue des relations et des informations structurées
+Que signifie SaaS ?|Software as a Service|System as a Server|Storage as a Service|Secure application and Service
+Que signifie IaaS ?|Infrastructure as a Service|Integration as a Software|Internet as a Service|Information architecture as a System
+Que signifie DevOps ?|Fusion des équipes de développement et d'exploitation|Développement orienté objets persistants|Déploiement vérifié en production|Outil de débogage et d'optimisation
+Que signifie SDLC ?|Software Development Life Cycle|System Design and Logic Control|Secure Deployment Life Chain|Standard Development Language Compiler
+Que signifie TDD ?|Test-Driven Development|Type-Driven Design|Task Definition Document|Technical Design Diagram
+Que signifie GPU ?|Graphics Processing Unit|General Processing Utility|Graphical Program Unit|Global Parallel Unit
+Que signifie IPv6 par rapport à IPv4 ?|Adresses codées sur 128 bits|Adresses codées sur 64 bits|Adresses codées sur 48 bits|Adresses codées sur 256 bits
+# --- Algorithmique, structures, théorie ---
+Quelle est la complexité moyenne d'une recherche dans une table de hachage bien dimensionnée ?|O(1)|O(log n)|O(n)|O(n log n)
+Quelle est la complexité d'une recherche dichotomique dans un tableau trié ?|O(log n)|O(n)|O(n log n)|O(1)
+Quelle est la complexité moyenne du tri rapide (quicksort) ?|O(n log n)|O(n)|O(n²)|O(log n)
+Quelle est la complexité du tri à bulles dans le pire cas ?|O(n²)|O(n log n)|O(n)|O(2ⁿ)
+Quelle structure de données fonctionne selon le principe « dernier entré, premier sorti » ?|La pile|La file|Le tas|La table de hachage
+Quelle structure de données fonctionne selon le principe « premier entré, premier sorti » ?|La file|La pile|L'arbre binaire|Le graphe
+Quel algorithme trouve le plus court chemin depuis un sommet dans un graphe à poids positifs ?|Dijkstra|Kruskal|Prim|Ford-Fulkerson
+Quel algorithme calcule un arbre couvrant de poids minimal en triant les arêtes ?|Kruskal|Dijkstra|Bellman-Ford|Floyd-Warshall
+Quel algorithme détermine un flot maximal dans un réseau ?|Ford-Fulkerson|Dijkstra|Huffman|Prim
+Quel codage de compression construit un arbre selon la fréquence des symboles ?|Huffman|Lempel-Ziv|Hamming|Manchester
+Quel code détecte et corrige des erreurs sur un bit ?|Hamming|Huffman|Gray|ASCII
+Combien de bits comporte un octet ?|8|4|16|10
+Combien vaut 2 puissance 10 ?|1024|1000|2048|512
+Que vaut 255 en hexadécimal ?|FF|EF|FE|100
+Que vaut 1011 (binaire) en décimal ?|11|13|9|10
+Quelle porte logique donne vrai seulement si les deux entrées diffèrent ?|XOR|AND|NAND|NOR
+Quelle porte logique est dite « universelle » avec la NAND ?|NOR|XOR|AND|OR
+Quel problème est le plus célèbre pour illustrer l'indécidabilité ?|Le problème de l'arrêt|Le problème du sac à dos|Le voyageur de commerce|Le problème des huit reines
+Qui a formalisé le problème de l'arrêt et la machine universelle ?|Alan Turing|John von Neumann|Claude Shannon|Alonzo Church seul
+Quel est le nom de l'architecture où programmes et données partagent la même mémoire ?|Von Neumann|Harvard|RISC|Turing
+Quelle classe contient les problèmes vérifiables en temps polynomial ?|NP|P|PSPACE|EXP
+Quel théorème affirme qu'on ne peut avoir à la fois cohérence, disponibilité et tolérance au partitionnement ?|Le théorème CAP|Le théorème de Rice|Le théorème de Cook|Le théorème de Shannon
+Quelle forme normale élimine les dépendances transitives ?|La troisième forme normale|La première forme normale|La deuxième forme normale|La forme normale de Boyce-Codd seule
+Quelle commande SQL regroupe des lignes pour appliquer COUNT ou SUM ?|GROUP BY|ORDER BY|HAVING seul|DISTINCT
+Quelle clause SQL filtre après un regroupement ?|HAVING|WHERE|LIMIT|ON
+Quelle jointure garde toutes les lignes de la table de gauche ?|LEFT JOIN|INNER JOIN|CROSS JOIN|SELF JOIN
+# --- Java / Spring / outils ---
+Quelle annotation Spring marque une classe comme contrôleur renvoyant du JSON ?|@RestController|@Controller seul|@Service|@Component
+Quelle annotation Spring Boot regroupe @Configuration, @EnableAutoConfiguration et @ComponentScan ?|@SpringBootApplication|@EnableWebMvc|@ComponentScan seul|@SpringBootConfiguration seul
+Quel est le scope par défaut d'un bean Spring ?|singleton|prototype|request|session
+En Java, quel mot-clé empêche l'héritage d'une classe ?|final|static|sealed seul|abstract
+En Java, quelle interface permet d'itérer avec une boucle for-each ?|Iterable|Iterator seul|Collection seule|Enumeration
+En Java, quelle collection n'accepte pas de doublons ?|Set|List|Queue|Deque
+Deux objets créés par new String("a") sont comparés avec ==. Quel est le résultat ?|false|true|Une exception|null
+Quelle version de Java a introduit les records en version finale ?|Java 16|Java 11|Java 14|Java 21
+Quelle version LTS de Java a introduit les threads virtuels en version finale ?|Java 21|Java 17|Java 19|Java 11
+Quel outil de build Java est configuré par un fichier pom.xml ?|Maven|Gradle|Ant|Bazel
+Quel système de contrôle de version a été créé par Linus Torvalds ?|Git|Subversion|Mercurial|CVS
+Quel mot-clé Java déclare qu'une méthode peut lever une exception vérifiée ?|throws|throw|raise|catch
+Quelle commande Git crée une branche et s'y place directement ?|git checkout -b|git branch -m|git switch -d|git merge -b
+Que fait la commande git rebase ?|Rejoue des commits sur une nouvelle base|Supprime une branche distante|Annule le dernier push|Fusionne sans historique
+Quel code de statut HTTP signifie « ressource créée » ?|201|200|204|302
+Quel code de statut HTTP signifie « non autorisé » (non authentifié) ?|401|403|404|405
+Quel code HTTP indique « accès interdit » alors que l'identité est connue ?|403|401|400|409
+Quelle méthode HTTP est idempotente par définition ?|PUT|POST|PATCH|CONNECT
+Quel en-tête HTTP porte habituellement un jeton Bearer ?|Authorization|Cookie|Accept|Origin
+Quel format de sérialisation est le plus utilisé dans les API web modernes ?|JSON|CSV|YAML|BSON
+Quel fichier décrit les étapes de construction d'une image Docker ?|Un Dockerfile|Un docker-compose.yml|Un Makefile|Un manifest.json
+Quel outil orchestre des conteneurs à grande échelle ?|Kubernetes|Ansible|Vagrant|Jenkins
+Quel langage Google a-t-il créé en 2009 pour le code système et serveur ?|Go|Dart|Kotlin|Swift
+Quel langage Mozilla a-t-il porté, centré sur la sûreté mémoire sans ramasse-miettes ?|Rust|Go|Zig|Nim
+Quel langage a été créé par Anders Hejlsberg chez Microsoft ?|C#|Java|F#|Visual Basic
+Quel langage est à l'origine du système Unix, réécrit en 1973 ?|C|Pascal|Fortran|B
+Quel système d'exploitation libre Linus Torvalds a-t-il lancé en 1991 ?|Linux|FreeBSD|Minix|Hurd
+Quel mécanisme Java libère automatiquement la mémoire inutilisée ?|Le ramasse-miettes|Le compilateur JIT|Le chargeur de classes|La pile d'appels
+Quel est le rôle du compilateur JIT de la JVM ?|Compiler le bytecode en code machine à l'exécution|Vérifier la syntaxe avant exécution|Gérer les threads|Charger les classes
+Quelle est l'extension d'un fichier contenant du bytecode Java ?|.class|.jar seul|.java|.bin
+Quel protocole de transport WebSocket initie-t-il avec une requête HTTP ?|Un « Upgrade »|Un « Connect »|Un « Switch »|Un « Redirect »
+Quel protocole chiffre les échanges web en s'appuyant sur des certificats ?|TLS|ARP|ICMP|DHCP
+Quel algorithme de chiffrement est asymétrique ?|RSA|AES|DES|RC4
+Quel algorithme de hachage a été jugé cassé et déconseillé pour les mots de passe, avec MD5 ?|SHA-1|SHA-256|bcrypt|Argon2
+Quelle technique stocke les mots de passe de façon sûre en ajoutant une valeur aléatoire avant le hachage ?|Le salage|Le chiffrement symétrique|La compression|L'encodage Base64
+Quel type d'attaque insère du SQL dans un champ de formulaire ?|Injection SQL|Hameçonnage|Déni de service|Homme du milieu
+Quelle couche du modèle OSI gère le routage des paquets IP ?|La couche réseau (3)|La couche transport (4)|La couche liaison (2)|La couche session (5)
+Quelle couche du modèle OSI est celle de TCP ?|La couche transport (4)|La couche réseau (3)|La couche session (5)|La couche application (7)
+Combien de couches compte le modèle OSI ?|7|4|5|6
+Quel est le masque de sous-réseau de /24 ?|255.255.255.0|255.255.0.0|255.255.255.128|255.255.255.192
+Combien d'hôtes utilisables dans un réseau /24 ?|254|256|255|252
+Quel protocole attribue automatiquement des adresses IP aux machines d'un réseau ?|DHCP|DNS|ARP|NAT
+Quelle commande affiche la route empruntée par des paquets vers une destination sous Linux ?|traceroute|netstat|ifconfig|nslookup
+Quel est l'ancêtre d'Internet développé à la fin des années 1960 ?|ARPANET|Minitel|Usenet|Ethernet
+Qui a conçu l'architecture de l'ordinateur à programme enregistré avec ENIAC et l'EDVAC ?|John von Neumann|Charles Babbage|Ada Lovelace|Konrad Zuse
+Qui est considérée comme la première programmeuse de l'histoire ?|Ada Lovelace|Grace Hopper|Margaret Hamilton|Hedy Lamarr
+Qui a inventé le premier compilateur en 1952 ?|Grace Hopper|Ada Lovelace|Katherine Johnson|Frances Allen
+Quelle entreprise a créé le premier navigateur grand public Mosaic ?|NCSA|Netscape|Microsoft|CERN
+Dans quel laboratoire Tim Berners-Lee a-t-il inventé le Web ?|CERN|MIT|Bell Labs|Xerox PARC
+Quel est le rôle d'un reverse proxy comme Nginx ?|Relayer les requêtes vers des serveurs applicatifs|Compiler le code|Stocker des sessions utilisateur|Chiffrer les disques
+Quel type de base de données est Redis ?|Clé-valeur en mémoire|Relationnelle|Orientée graphe|Orientée colonnes disque
+Quel type de base de données est Neo4j ?|Orientée graphe|Documentaire|Clé-valeur|Relationnelle
+Quel type de base de données est MongoDB ?|Documentaire|Relationnelle|Orientée graphe|Clé-valeur
+Quelle technique permet de limiter les requêtes N+1 avec JPA ?|Le JOIN FETCH|Le cache navigateur|L'annotation @Transient|Le Lazy loading forcé

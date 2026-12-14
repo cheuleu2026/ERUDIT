@@ -1,0 +1,104 @@
+Quelle est la vitesse approximative de la lumière dans le vide ?|300 000 km/s|150 000 km/s|3 000 000 km/s|30 000 km/s
+Quel physicien a formulé la relativité générale en 1915 ?|Albert Einstein|Max Planck|Niels Bohr|Erwin Schrödinger
+Quel physicien est associé à un chat à la fois mort et vivant ?|Erwin Schrödinger|Werner Heisenberg|Paul Dirac|Richard Feynman
+Quel principe affirme qu'on ne peut connaître avec précision à la fois position et quantité de mouvement ?|Le principe d'incertitude de Heisenberg|Le principe d'exclusion de Pauli|Le principe de Fermat|Le principe de Le Chatelier
+Quelle particule a été confirmée au CERN en 2012 ?|Le boson de Higgs|Le neutrino|Le graviton|Le muon
+Quelle est la particule de charge négative qui orbite autour du noyau ?|L'électron|Le proton|Le neutron|Le positon
+De quelles particules un proton est-il constitué ?|Trois quarks|Deux quarks|Un électron et un neutrino|Quatre quarks
+Quelle force fondamentale est la plus faible ?|La gravitation|L'interaction faible|L'électromagnétisme|L'interaction forte
+Quel est le nombre d'Avogadro ?|6,022 × 10²³|3,14 × 10²³|6,022 × 10³²|9,81 × 10²³
+Quelle unité mesure la radioactivité (désintégrations par seconde) ?|Le becquerel|Le sievert|Le gray|Le curie seulement
+Quel élément a pour numéro atomique 79 ?|L'or|L'argent|Le platine|Le cuivre
+Quel élément a pour symbole Au ?|L'or|L'argent|L'aluminium|L'argon
+Quel élément a pour symbole Fe ?|Le fer|Le fluor|Le francium|Le fermium
+Quel élément a pour symbole Pb ?|Le plomb|Le phosphore|Le palladium|Le platine
+Quel élément a pour symbole Sn ?|L'étain|Le sodium|Le soufre|Le strontium
+Quel élément a pour symbole K ?|Le potassium|Le krypton|Le calcium|Le carbone
+Quel élément a pour symbole Na ?|Le sodium|L'azote|Le nickel|Le néon
+Quel est le gaz le plus abondant dans l'atmosphère terrestre ?|L'azote|L'oxygène|Le dioxyde de carbone|L'argon
+Quel est l'élément le plus abondant de l'Univers ?|L'hydrogène|L'hélium|L'oxygène|Le carbone
+Quel est l'élément le plus abondant de la croûte terrestre ?|L'oxygène|Le silicium|Le fer|L'aluminium
+Quel est le pH de l'eau pure à 25 °C ?|7|0|10|14
+Quelle est la formule du dioxyde de carbone ?|CO₂|CO|C₂O|CH₄
+Quelle est la formule de l'ammoniac ?|NH₃|NO₂|N₂O|NH₄
+Quelle est la formule du méthane ?|CH₄|C₂H₆|CO₂|C₃H₈
+Quel est le gaz responsable de l'odeur des œufs pourris ?|Le sulfure d'hydrogène|L'ammoniac|Le méthane|Le dioxyde de soufre
+Quelle molécule porte l'information génétique chez la plupart des êtres vivants ?|L'ADN|L'ARN seulement|L'ATP|La chlorophylle
+Quelle molécule est la « monnaie énergétique » de la cellule ?|L'ATP|L'ADN|Le glucose seul|L'insuline
+Quelle structure de la cellule est le siège de la respiration cellulaire ?|La mitochondrie|Le ribosome|Le lysosome|L'appareil de Golgi
+Quelle organite synthétise les protéines ?|Le ribosome|La mitochondrie|Le noyau|Le lysosome
+Quelle technique de 2012 permet d'éditer le génome avec précision ?|CRISPR-Cas9|PCR|ELISA|Western blot
+Quelle technique amplifie un fragment d'ADN ?|La PCR|Le séquençage Sanger|L'électrophorèse|La chromatographie
+Qui a découvert la structure en double hélice de l'ADN en 1953, avec Crick ?|James Watson|Linus Pauling|Rosalind Franklin seule|Gregor Mendel
+Qui est considéré comme le père de la génétique ?|Gregor Mendel|Charles Darwin|Louis Pasteur|Thomas Morgan
+Quel naturaliste a publié « L'Origine des espèces » en 1859 ?|Charles Darwin|Alfred Wallace|Jean-Baptiste Lamarck|Carl von Linné
+Qui a établi la classification binomiale des espèces ?|Carl von Linné|Georges Cuvier|Buffon|Jean-Baptiste Lamarck
+Quel virus provoque le sida ?|Le VIH|Le virus de la dengue|Le virus Ebola|Le papillomavirus
+Quel parasite provoque le paludisme ?|Plasmodium|Trypanosoma|Leishmania|Schistosoma
+Quel moustique transmet le paludisme ?|L'anophèle|L'aedes|Le culex|La mouche tsé-tsé
+Quel insecte transmet la maladie du sommeil ?|La mouche tsé-tsé|L'anophèle|Le phlébotome|La puce
+Quelle maladie est causée par une carence en vitamine C ?|Le scorbut|Le rachitisme|Le béribéri|La pellagre
+Quelle vitamine est produite par la peau sous l'effet du soleil ?|La vitamine D|La vitamine C|La vitamine A|La vitamine K
+Quel organe produit l'insuline ?|Le pancréas|Le foie|Le rein|La rate
+Quel organe filtre le sang pour produire l'urine ?|Le rein|Le foie|La vessie|La rate
+Combien de chromosomes compte une cellule humaine ?|46|23|44|48
+Quel est le plus grand organe du corps humain ?|La peau|Le foie|L'intestin|Le poumon
+Quel est l'os le plus long du corps humain ?|Le fémur|Le tibia|L'humérus|Le péroné
+Quel type de sang est donneur universel pour les globules rouges ?|O négatif|AB positif|A négatif|B positif
+Quel est le principal composant des étoiles de la séquence principale ?|L'hydrogène|L'hélium|Le carbone|Le fer
+Quelle réaction alimente le Soleil ?|La fusion nucléaire|La fission nucléaire|La combustion chimique|La désintégration alpha
+Quel est le nom de notre galaxie ?|La Voie lactée|Andromède|Le Triangle|Magellan
+Quelle galaxie est la plus proche de la nôtre parmi les grandes spirales ?|Andromède|Le Triangle|Sombrero|Tourbillon
+Quelle planète a le jour le plus long du système solaire ?|Vénus|Mercure|Mars|Neptune
+Quelle planète est la plus chaude du système solaire ?|Vénus|Mercure|Mars|Jupiter
+Quelle planète possède le plus grand volcan du système solaire, l'Olympus Mons ?|Mars|Vénus|Terre|Mercure
+Quelle lune de Jupiter est la plus grande du système solaire ?|Ganymède|Europe|Io|Callisto
+Quelle lune de Saturne a une atmosphère épaisse ?|Titan|Encelade|Rhéa|Mimas
+Quelle lune de Jupiter est soupçonnée de cacher un océan sous sa glace ?|Europe|Io|Callisto|Amalthée
+Quelle sonde a quitté l'héliosphère en 2012 ?|Voyager 1|Pioneer 10|Voyager 2|New Horizons
+Quel télescope spatial lancé fin 2021 observe en infrarouge ?|James Webb|Hubble|Kepler|Spitzer
+Quel physicien a découvert les lois du mouvement des planètes (ellipses) ?|Johannes Kepler|Galilée|Copernic|Tycho Brahe
+Quel savant a observé les satellites de Jupiter avec sa lunette en 1610 ?|Galilée|Newton|Kepler|Huygens
+Quel scientifique a découvert l'expansion de l'Univers en 1929 ?|Edwin Hubble|Georges Lemaître seul|Fred Hoyle|Carl Sagan
+Quel prêtre belge a proposé l'hypothèse de l'atome primitif ?|Georges Lemaître|Pierre Teilhard de Chardin|Gregor Mendel|Abbé Pierre
+Que désigne la « matière noire » ?|Une matière invisible détectée par ses effets gravitationnels|Un trou noir géant|La poussière interstellaire|Une antimatière
+Quel est le phénomène à l'origine de la lumière rouge du coucher de soleil ?|La diffusion de la lumière par l'atmosphère|La réfraction par les nuages|L'effet Doppler|La polarisation
+Quelle loi relie tension, intensité et résistance ?|La loi d'Ohm|La loi de Joule|La loi de Faraday|La loi de Coulomb
+Quelle unité mesure la résistance électrique ?|L'ohm|Le siemens|Le volt|Le henry
+Quel scientifique a donné son nom à l'unité de force ?|Newton|Pascal|Joule|Watt
+Quel physicien a inventé la pile électrique ?|Alessandro Volta|Luigi Galvani|André-Marie Ampère|Michael Faraday
+Quelle loi affirme que tout corps plongé dans un fluide subit une poussée égale au poids du fluide déplacé ?|Le principe d'Archimède|La loi de Pascal|Le théorème de Bernoulli|La loi de Boyle
+Quel est le point d'ébullition de l'eau au niveau de la mer ?|100 °C|90 °C|110 °C|80 °C
+Quel est le zéro absolu en degrés Celsius ?|−273,15 °C|−200 °C|−100 °C|−459,67 °C
+Quel mathématicien a démontré le dernier théorème de Fermat en 1994 ?|Andrew Wiles|Grigori Perelman|Terence Tao|Pierre Deligne
+Quelle conjecture a été démontrée par Grigori Perelman ?|La conjecture de Poincaré|La conjecture de Goldbach|L'hypothèse de Riemann|La conjecture des nombres premiers jumeaux
+Quel est le nom du plus petit nombre premier pair ?|2|1|0|4
+Quelle valeur approchée a le nombre d'or ?|1,618|3,141|2,718|1,414
+Quelle valeur approchée a le nombre e ?|2,718|3,141|1,618|1,414
+Que vaut la somme des angles d'un triangle euclidien ?|180°|360°|90°|270°
+Qui a écrit les Éléments, traité fondateur de la géométrie ?|Euclide|Archimède|Pythagore|Thalès
+Quel mathématicien a introduit la notion de zéro dans la tradition indienne ?|Brahmagupta|Al-Khwârizmî|Fibonacci|Euler
+Quel savant perse est à l'origine du mot « algorithme » ?|Al-Khwârizmî|Avicenne|Averroès|Omar Khayyam
+Quel mathématicien a donné son nom à une suite où chaque terme est la somme des deux précédents ?|Fibonacci|Euler|Gauss|Pascal
+Quel mathématicien est surnommé le « prince des mathématiciens » ?|Carl Friedrich Gauss|Leonhard Euler|Bernhard Riemann|Henri Poincaré
+Quelle médaille est l'équivalent du prix Nobel en mathématiques ?|La médaille Fields|La médaille Turing|Le prix Abel seulement|La médaille Lorentz
+Quel prix est considéré comme le « Nobel de l'informatique » ?|Le prix Turing|Le prix Fields|Le prix Knuth|Le prix Gödel
+Quelle femme a reçu la médaille Fields en 2014, première de l'histoire ?|Maryam Mirzakhani|Emmy Noether|Sofia Kovalevskaïa|Maryna Viazovska
+Quelle découverte de 1895 de Röntgen a révolutionné la médecine ?|Les rayons X|Les rayons gamma|Les ultrasons|La radioactivité
+Quel scientifique a inventé le paratonnerre ?|Benjamin Franklin|Thomas Edison|Nikola Tesla|Alessandro Volta
+Qui a inventé le courant alternatif polyphasé et le moteur à induction ?|Nikola Tesla|Thomas Edison|George Westinghouse|Michael Faraday
+Qui a inventé le téléphone en 1876 (brevet) ?|Alexander Graham Bell|Thomas Edison|Guglielmo Marconi|Samuel Morse
+Qui a inventé le premier moteur à quatre temps pratique ?|Nikolaus Otto|Rudolf Diesel|Karl Benz|Gottlieb Daimler
+Qui a construit la première automobile à moteur à essence brevetée en 1886 ?|Karl Benz|Henry Ford|Rudolf Diesel|Louis Renault
+Qui a inventé l'imprimerie à caractères mobiles en Europe ?|Gutenberg|Caxton|Aldo Manuce|Plantin
+Quel savant est considéré comme le père de la chimie moderne et a été guillotiné ?|Antoine Lavoisier|Marcelin Berthelot|Louis Pasteur|Joseph Gay-Lussac
+Qui a dressé le tableau périodique des éléments en 1869 ?|Dmitri Mendeleïev|Antoine Lavoisier|Marie Curie|John Dalton
+Quel est le nom de l'élément de numéro atomique 118 ?|L'oganesson|Le tennessine|Le copernicium|Le flérovium
+Quelle échelle mesure la force des vents ?|L'échelle de Beaufort|L'échelle de Richter|L'échelle de Mohs|L'échelle de Saffir-Simpson seule
+Quelle échelle mesure la dureté des minéraux ?|L'échelle de Mohs|L'échelle de Richter|L'échelle de Kelvin|L'échelle de Beaufort
+Quel minéral est le plus dur sur l'échelle de Mohs ?|Le diamant|Le corindon|Le quartz|La topaze
+Quelle ère géologique a vu disparaître les dinosaures non aviens ?|La fin du Crétacé|La fin du Jurassique|La fin du Trias|La fin du Permien
+Quelle extinction massive, il y a environ 252 millions d'années, a anéanti la majorité des espèces ?|La crise du Permien-Trias|La crise du Crétacé-Paléogène|La crise du Trias-Jurassique|La crise de l'Ordovicien
+Quelle espèce humaine éteinte a coexisté avec Homo sapiens en Europe ?|Néandertal|Homo erectus|Australopithecus afarensis|Homo habilis
+Quel fossile d'hominidé de 3,2 millions d'années a été découvert en Éthiopie en 1974 ?|Lucy|Toumaï|Ardi|Little Foot
+Quel fossile d'hominidé a été découvert au Tchad en 2001 ?|Toumaï|Lucy|Ardi|Mrs Ples

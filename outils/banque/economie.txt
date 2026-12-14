@@ -1,0 +1,44 @@
+Quelle banque centrale émet le franc CFA de l'Afrique de l'Ouest ?|La BCEAO|La BEAC|La Banque de France|La BAD
+Quelle institution a son siège à Abidjan et finance le développement de l'Afrique ?|La Banque africaine de développement|La BEAC|Afreximbank|La Banque mondiale
+Qu'est-ce que le PIB ?|La valeur de la production de biens et services d'un pays sur une période|La dette publique totale|Le solde de la balance commerciale|La masse monétaire
+Que mesure l'indice de Gini ?|Les inégalités de revenus|La croissance économique|L'inflation|Le chômage
+Que mesure l'IDH ?|Santé, éducation et niveau de vie|Le PIB par habitant seul|La dette extérieure|L'espérance de vie seule
+Que désigne l'inflation ?|La hausse générale et durable des prix|La baisse des prix|La hausse du chômage|La hausse du taux de change
+Que désigne la déflation ?|La baisse générale et durable des prix|La hausse des prix|La baisse du chômage|La hausse du PIB
+Que désigne la stagflation ?|Stagnation économique avec inflation|Croissance avec déflation|Baisse du chômage avec déflation|Hausse du PIB avec inflation nulle
+Que désigne une balance commerciale excédentaire ?|Les exportations dépassent les importations|Les importations dépassent les exportations|Le budget de l'État est équilibré|La monnaie est dévaluée
+Qu'est-ce qu'une dévaluation ?|Une baisse officielle de la valeur d'une monnaie à parité fixe|Une hausse des taux directeurs|Une hausse du PIB|Une baisse des impôts
+En quelle année le franc CFA a-t-il été dévalué de 50 % ?|1994|1984|2002|1999
+Quel économiste est associé à l'intervention de l'État pour soutenir la demande ?|John Maynard Keynes|Milton Friedman|Friedrich Hayek|Adam Smith
+Quel économiste est associé au monétarisme ?|Milton Friedman|John Keynes|Karl Marx|Joseph Schumpeter
+Quel économiste a parlé de « destruction créatrice » ?|Joseph Schumpeter|David Ricardo|Alfred Marshall|Thomas Malthus
+Quelle théorie de Ricardo explique le commerce international ?|Les avantages comparatifs|La main invisible|La demande effective|Le cycle des affaires
+Quel concept d'Adam Smith décrit les marchés qui s'autorégulent ?|La main invisible|La destruction créatrice|La courbe de Laffer|La loi de Say
+Quel économiste a écrit « Le Capital au XXIᵉ siècle » ?|Thomas Piketty|Esther Duflo|Joseph Stiglitz|Amartya Sen
+Quelle économiste franco-américaine a reçu le Nobel d'économie en 2019 ?|Esther Duflo|Elinor Ostrom|Christine Lagarde|Claudia Goldin
+Quel économiste indien a reçu le Nobel en 1998 pour ses travaux sur la pauvreté ?|Amartya Sen|Abhijit Banerjee|Raghuram Rajan|Jagdish Bhagwati
+Quel économiste sénégalais a écrit « Afrotopia » ?|Felwine Sarr|Samir Amin|Achille Mbembe|Kako Nubukpo
+Quel pays africain a la plus grande économie en PIB nominal (2025) ?|Le Nigeria|L'Afrique du Sud|L'Égypte|L'Algérie
+Quelle est la première économie du monde en PIB nominal ?|Les États-Unis|La Chine|L'Allemagne|Le Japon
+Quel pays est le premier producteur mondial de cacao ?|La Côte d'Ivoire|Le Ghana|L'Indonésie|Le Cameroun
+Quel pays est le premier producteur mondial de café ?|Le Brésil|La Colombie|L'Éthiopie|Le Vietnam
+Quel pays est le premier producteur mondial de cobalt ?|La RDC|L'Indonésie|La Russie|L'Australie
+Quel pays africain est le premier producteur de pétrole ?|Le Nigeria|L'Angola|La Libye|L'Algérie
+Quel port est le premier du Cameroun ?|Douala|Kribi|Limbé|Garoua
+Quel port en eau profonde a été inauguré à Kribi en 2018 ?|Le port de Kribi|Le port de Limbé|Le port de Douala-Bonabéri|Le port de Garoua
+Quel barrage chinois sur le Yangzi est le plus puissant du monde ?|Les Trois-Gorges|Xiaowan|Baihetan|Itaipu
+Quelle entreprise a été fondée par Jeff Bezos en 1994 ?|Amazon|Alibaba|eBay|Google
+Qui a cofondé Microsoft en 1975 ?|Bill Gates et Paul Allen|Steve Jobs et Steve Wozniak|Larry Page et Sergey Brin|Mark Zuckerberg et Eduardo Saverin
+Quelle institution créée en 1944 a posé les bases du système monétaire international ?|Bretton Woods|La conférence de Gênes|Le plan Marshall|Le consensus de Washington
+Quel plan de 1947 a aidé la reconstruction de l'Europe ?|Le plan Marshall|Le plan Schuman|Le plan Dawes|Le plan Young
+Quelle crise de 2008 a démarré avec les subprimes aux États-Unis ?|La crise financière mondiale|La crise de 1929|La crise de la dette grecque|La crise pétrolière de 1973
+Quelle banque américaine a fait faillite en septembre 2008 ?|Lehman Brothers|Goldman Sachs|JPMorgan|Citigroup
+Quel type de monnaie numérique a été créé en 2009 par Satoshi Nakamoto ?|Le Bitcoin|L'Ethereum|Le Ripple|Le Litecoin
+Quelle technologie sous-tend la plupart des cryptomonnaies ?|La blockchain|Le cloud computing|Le NFC|Le big data
+Qu'est-ce qu'un NFT ?|Un jeton non fongible|Un nouveau format de fichier|Un type de contrat bancaire|Un protocole de paiement
+Qu'est-ce que le microcrédit ?|De petits prêts aux personnes exclues du système bancaire|Un prêt immobilier de longue durée|Un prêt à taux zéro de l'État|Un crédit sans intérêt de la BEAC
+Quel économiste du Bangladesh a fondé la Grameen Bank et reçu le Nobel de la paix 2006 ?|Muhammad Yunus|Amartya Sen|Abhijit Banerjee|Fazle Abed
+Quelle application kényane de paiement mobile lancée en 2007 est un modèle mondial ?|M-Pesa|Orange Money|MTN MoMo|Wave
+Quelle bourse régionale est située à Abidjan ?|La BRVM|La BVMAC|La JSE|La NSE
+Quelle bourse centrale de la CEMAC est basée à Libreville ?|La BVMAC|La DSX|La BRVM|La JSE
+Quelle est la parité fixe du franc CFA avec l'euro ?|655,957 F CFA pour 1 €|500 F CFA pour 1 €|1 000 F CFA pour 1 €|600 F CFA pour 1 €
