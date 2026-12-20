@@ -1,0 +1,4910 @@
+{
+ "exposes": [
+  {
+   "numero": 1,
+   "titre": "Auth0 et administration réseau",
+   "titre_court": "Auth0 et administration réseau",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "01-01",
+     "numero": 1,
+     "enonce": "Auth0 est souvent décrite comme une solution de type :",
+     "options": [
+      "CRM",
+      "IDaaS (Identity as a Service)",
+      "CDN",
+      "SIEM"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Auth0 est une plateforme d'identité infonuagique (cloud) qui fournit l'authentification et la gestion d'accès sous forme de service managé."
+    },
+    {
+     "id": "01-02",
+     "numero": 2,
+     "enonce": "Quels sont les trois piliers de la gestion de l'identité ?",
+     "options": [
+      "DNS, TLS et pare-feu",
+      "OAuth, SAML et SCIM",
+      "Authentification, autorisation et gestion du cycle de vie",
+      "ID token, access token et refresh token"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Ces trois axes couvrent la vérification de l'identité, le contrôle des droits et la gestion des comptes (création, mise à jour, révocation)."
+    },
+    {
+     "id": "01-03",
+     "numero": 3,
+     "enonce": "L'authentification répond principalement à la question :",
+     "options": [
+      "« Que pouvez-vous faire ? »",
+      "« Qui êtes-vous ? »",
+      "« Combien consommez-vous ? »",
+      "« Où stocker les données ? »"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'authentification consiste à prouver et vérifier l'identité d'un utilisateur ou d'un système avant de lui accorder l'accès."
+    },
+    {
+     "id": "01-04",
+     "numero": 4,
+     "enonce": "L'autorisation répond principalement à la question :",
+     "options": [
+      "« Qui êtes-vous ? »",
+      "« Que pouvez-vous faire ? »",
+      "« Comment chiffrer le trafic ? »",
+      "« Quand renouveler le DNS ? »"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Une fois l'identité établie, l'autorisation détermine les ressources accessibles et les opérations permises."
+    },
+    {
+     "id": "01-05",
+     "numero": 5,
+     "enonce": "Parmi les propositions suivantes, laquelle constitue réellement du MFA ?",
+     "options": [
+      "Deux mots de passe successifs",
+      "Un mot de passe complété par un code envoyé par SMS",
+      "Un mot de passe et un identifiant",
+      "Deux adresses e-mail"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'authentification multifacteur (MFA) combine au moins deux facteurs de nature différente (ici ce que l'on sait et ce que l'on possède)."
+    },
+    {
+     "id": "01-06",
+     "numero": 6,
+     "enonce": "OAuth 2.0 est avant tout :",
+     "options": [
+      "Un protocole d'autorisation",
+      "Un annuaire d'entreprise",
+      "Un format de jeton",
+      "Un protocole d'authentification Wi-Fi"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "OAuth 2.0 encadre la délégation d'accès via des jetons (access tokens), sans définir à lui seul l'authentification de l'utilisateur."
+    },
+    {
+     "id": "01-07",
+     "numero": 7,
+     "enonce": "OpenID Connect (OIDC) :",
+     "options": [
+      "Ajoute une couche d'identité au-dessus d'OAuth 2.0 et introduit l'ID token",
+      "Remplace TLS",
+      "Est un protocole de provisionnement",
+      "Est un serveur DNS"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "OIDC s'appuie sur OAuth 2.0 pour permettre l'authentification et transmettre des informations d'identité dans un jeton dédié (ID token)."
+    },
+    {
+     "id": "01-08",
+     "numero": 8,
+     "enonce": "Un JWT est composé de :",
+     "options": [
+      "Deux parties",
+      "Trois parties : en-tête, charge utile et signature",
+      "Uniquement d'un fichier XML",
+      "D'un mot de passe haché"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Un JSON Web Token (JWT) se compose d'un header, d'un payload (revendications/claims) et d'une signature garantissant son intégrité."
+    },
+    {
+     "id": "01-09",
+     "numero": 9,
+     "enonce": "Pour qu'un navigateur puisse joindre le domaine du tenant Auth0, quel service réseau est indispensable ?",
+     "options": [
+      "Le DNS",
+      "Le protocole SMTP",
+      "Le protocole FTP",
+      "Le protocole DHCP"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La résolution de noms de domaine est indispensable pour traduire l'adresse du tenant Auth0 en adresse IP joignable sur le réseau."
+    },
+    {
+     "id": "01-10",
+     "numero": 10,
+     "enonce": "Quel protocole sécurise les échanges HTTPS entre le navigateur et Auth0 ?",
+     "options": [
+      "TLS",
+      "Telnet",
+      "SNMP",
+      "ICMP"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "HTTPS repose sur TLS (Transport Layer Security) pour chiffrer les échanges et authentifier le serveur auprès du client."
+    },
+    {
+     "id": "01-11",
+     "numero": 11,
+     "enonce": "Quel port TCP est généralement utilisé pour joindre les endpoints Auth0 en HTTPS ?",
+     "options": [
+      "Le port 80",
+      "Le port 443",
+      "Le port 25",
+      "Le port 53"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le trafic HTTPS utilise par défaut le port TCP 443, indispensable pour joindre les points d'entrée (endpoints) d'Auth0."
+    },
+    {
+     "id": "01-12",
+     "numero": 12,
+     "enonce": "Dans Auth0, un tenant désigne :",
+     "options": [
+      "Un espace logique de configuration de l'environnement Auth0",
+      "Une base MySQL obligatoire",
+      "Un pare-feu physique",
+      "Un SDK mobile"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Le tenant isole les paramètres, connexions, applications, utilisateurs et journaux propres à un environnement ou une organisation."
+    },
+    {
+     "id": "01-13",
+     "numero": 13,
+     "enonce": "Quel modèle d'autorisation attache les droits à des rôles, par exemple administrateur, éditeur ou lecteur ?",
+     "options": [
+      "RBAC (Role-Based Access Control)",
+      "DNS",
+      "TLS",
+      "SCIM"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Dans le modèle RBAC, les permissions sont associées à des rôles (administrateur, éditeur, lecteur) puis attribuées aux utilisateurs."
+    },
+    {
+     "id": "01-14",
+     "numero": 14,
+     "enonce": "Quelle est la principale différence entre l'IAM et le CIAM ?",
+     "options": [
+      "L'IAM vise les utilisateurs internes d'une organisation ; le CIAM est orienté vers les utilisateurs externes comme les clients, prospects ou partenaires",
+      "L'IAM remplace OAuth 2.0 ; le CIAM remplace TLS",
+      "L'IAM ne concerne que le Wi-Fi ; le CIAM ne concerne que le DNS",
+      "L'IAM et le CIAM sont exactement identiques en tout point"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'IAM gère l'accès aux ressources internes de l'entreprise, tandis que le CIAM gère l'identité à grande échelle des publics externes."
+    },
+    {
+     "id": "01-15",
+     "numero": 15,
+     "enonce": "Dans le processus d'authentification avec Auth0, que fait l'application après avoir reçu le code d'autorisation ?",
+     "options": [
+      "Elle échange ce code contre des jetons via un appel HTTPS sécurisé",
+      "Elle désactive TLS",
+      "Elle supprime le tenant",
+      "Elle modifie directement le mot de passe de l'utilisateur"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Dans les flux sécurisés (comme le code d'autorisation), l'application échange le code reçu contre les jetons (ID token, access token) sur un canal HTTPS chiffré."
+    },
+    {
+     "id": "01-16",
+     "numero": 16,
+     "enonce": "Parmi les inconvénients d'Auth0, lequel est directement lié à son fonctionnement en SaaS ?",
+     "options": [
+      "Une indisponibilité du lien Internet ou du service peut empêcher l'authentification, sans mode dégradé hors ligne par défaut",
+      "Auth0 ne prend pas en charge OAuth 2.0",
+      "Auth0 ne permet pas d'utiliser le MFA",
+      "Auth0 ne fournit aucun journal"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Étant hébergé en SaaS externe, Auth0 dépend de la connectivité réseau et de la disponibilité du service cloud."
+    },
+    {
+     "id": "01-17",
+     "numero": 17,
+     "enonce": "Parmi les avantages d'Auth0, lequel concerne l'exploitation ?",
+     "options": [
+      "L'équipe réseau n'a pas de serveur d'authentification à dimensionner ni de correctif de sécurité à déployer",
+      "Auth0 oblige à développer tous les protocoles d'authentification soi-même",
+      "Auth0 supprime la nécessité de vérifier les jetons côté API",
+      "Auth0 interdit l'usage de domaines personnalisés"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'externalisation en IDaaS allège la charge d'administration d'infrastructure et de maintenance du service d'identité."
+    },
+    {
+     "id": "01-18",
+     "numero": 18,
+     "enonce": "Quelle mesure de protection offerte par Auth0 permet de vérifier si un mot de passe utilisé figure dans des bases de données de fuites connues ?",
+     "options": [
+      "La détection des mots de passe compromis",
+      "Le protocole DHCP",
+      "Le protocole FTP",
+      "La suppression du DNS"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Auth0 peut alerter ou bloquer l'usage de mots de passe déjà exposés lors de fuites de données connues."
+    },
+    {
+     "id": "01-19",
+     "numero": 19,
+     "enonce": "Quelle mesure de protection d'Auth0 déclenche une vérification supplémentaire uniquement lorsque la connexion paraît suspecte ?",
+     "options": [
+      "L'Adaptive MFA",
+      "Le protocole SMTP",
+      "Le protocole ICMP",
+      "La désactivation de TLS"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'Adaptive MFA évalue le contexte de connexion (risque, localisation, comportement) pour n'exiger un second facteur qu'en cas de suspicion."
+    },
+    {
+     "id": "01-20",
+     "numero": 20,
+     "enonce": "Parmi les inconvénients d'Auth0, lequel concerne la sortie de la plateforme ?",
+     "options": [
+      "La migration peut être lourde, car les flux, règles, Actions et mécanismes d'extension sont propres à la plateforme",
+      "Auth0 ne permet aucune journalisation",
+      "Auth0 ne prend pas en charge les JWT",
+      "Auth0 ne peut pas utiliser de certificat TLS"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Le recours à des règles, Actions ou configurations spécifiques à Auth0 crée une forme d'adhérence technique lors d'un changement de fournisseur."
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "titre": "FreeRADIUS",
+   "titre_court": "FreeRADIUS",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "02-01",
+     "numero": 1,
+     "enonce": "Quel est le rôle principal de FreeRADIUS dans un réseau ?",
+     "options": [
+      "Créer le réseau Wi-Fi et réparer les équipements.",
+      "Centraliser la vérification des connexions et la décision d'accès des utilisateurs.",
+      "Remplacer tous les équipements réseau.",
+      "Fournir directement l'accès à Internet."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "FreeRADIUS est un serveur RADIUS qui centralise les demandes d'accès réseau et applique une politique unique."
+    },
+    {
+     "id": "02-02",
+     "numero": 2,
+     "enonce": "Que signifie AAA ?",
+     "options": [
+      "Authentification, autorisation et comptabilisation.",
+      "Adresse, accès et administration.",
+      "Application, agent et adresse.",
+      "Autorisation, analyse et archivage."
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "AAA désigne les trois fonctions fondamentales du contrôle d'accès réseau : Authentication, Authorization et Accounting."
+    },
+    {
+     "id": "02-03",
+     "numero": 3,
+     "enonce": "Que cherche-t-on à vérifier lors de l'authentification ?",
+     "options": [
+      "La quantité de données consommées.",
+      "Les droits accordés à l'utilisateur.",
+      "L'identité de la personne qui demande l'accès.",
+      "La marque de son équipement."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "L'authentification valide l'identité déclarée à partir des informations ou méthodes d'authentification fournies."
+    },
+    {
+     "id": "02-04",
+     "numero": 4,
+     "enonce": "À quelle question répond principalement l'autorisation ?",
+     "options": [
+      "Quelle est l'identité de l'utilisateur ?",
+      "Combien de données l'utilisateur a-t-il consommées ?",
+      "Quel équipement est le plus rapide ?",
+      "À quelles ressources ou actions l'utilisateur a-t-il droit ?"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "L'autorisation définit ce que l'utilisateur authentifié peut faire ou atteindre sur le réseau (VLAN, droits, profil)."
+    },
+    {
+     "id": "02-05",
+     "numero": 5,
+     "enonce": "À quoi sert la comptabilisation ?",
+     "options": [
+      "À vérifier l'identité avant la connexion.",
+      "À garder des informations sur la session et l'utilisation du réseau.",
+      "À attribuer un mot de passe à chaque équipement.",
+      "À remplacer le serveur RADIUS."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La comptabilisation (accounting) enregistre le suivi des sessions et de leur consommation pour l'audit ou le suivi d'usage."
+    },
+    {
+     "id": "02-06",
+     "numero": 6,
+     "enonce": "Dans une connexion RADIUS, qu'est-ce que le NAS ?",
+     "options": [
+      "Le mot de passe de l'utilisateur.",
+      "La base de données qui contient tous les comptes.",
+      "L'équipement d'accès qui relaie la demande entre l'utilisateur et le serveur.",
+      "Un type de réponse indiquant que l'accès est refusé."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le NAS (Network Access Server) est l'équipement (commutateur, borne Wi-Fi, passerelle VPN) qui reçoit la demande et interroge RADIUS."
+    },
+    {
+     "id": "02-07",
+     "numero": 7,
+     "enonce": "Que fait principalement le serveur FreeRADIUS lorsqu'il reçoit une demande ?",
+     "options": [
+      "Il examine les informations reçues et renvoie une décision au NAS.",
+      "Il remplace l'équipement d'accès.",
+      "Il choisit lui-même le site Web que l'utilisateur doit visiter.",
+      "Il enregistre uniquement les pannes électriques."
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Le serveur FreeRADIUS évalue la requête selon ses règles et sa base puis retourne une décision au NAS."
+    },
+    {
+     "id": "02-08",
+     "numero": 8,
+     "enonce": "Quel est le déroulement général d'une demande d'accès ?",
+     "options": [
+      "Le serveur demande d'abord à l'utilisateur de configurer le routeur.",
+      "La base de données ouvre directement la connexion sans équipement d'accès.",
+      "L'utilisateur contacte le serveur RADIUS sans passer par aucun équipement.",
+      "L'utilisateur passe par un équipement d'accès, qui transmet la demande au serveur et reçoit sa réponse."
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Le NAS sert d'intermédiaire entre le client/équipement demandeur et le serveur RADIUS."
+    },
+    {
+     "id": "02-09",
+     "numero": 9,
+     "enonce": "Que signifie une réponse Access-Accept ?",
+     "options": [
+      "Le serveur est arrêté.",
+      "L'accès est accepté, et l'équipement d'accès peut appliquer la réponse.",
+      "La session est terminée.",
+      "Le serveur demande toujours un nouveau mot de passe."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Access- Accept indique que l'authentification et l'autorisation sont validées, souvent accompagné d'attributs à appliquer par le NAS."
+    },
+    {
+     "id": "02-10",
+     "numero": 10,
+     "enonce": "Que signifie une réponse Access-Reject ?",
+     "options": [
+      "La connexion est automatiquement prolongée.",
+      "L'utilisateur est invité à consulter ses statistiques.",
+      "L'accès est refusé.",
+      "Le NAS est devenu le serveur."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Access-Reject signifie que la demande d'accès est rejetée par le serveur RADIUS."
+    },
+    {
+     "id": "02-11",
+     "numero": 11,
+     "enonce": "Pourquoi le serveur peut-il demander des informations supplémentaires avant de répondre ?",
+     "options": [
+      "Parce qu'il lui manque un élément pour terminer la vérification.",
+      "Parce que la comptabilisation est toujours désactivée.",
+      "Parce que l'équipement d'accès ne peut pas envoyer de demande.",
+      "Parce qu'il veut remplacer la base de données."
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Lorsqu'un échange en plusieurs étapes est nécessaire, le serveur peut demander un complément d'information avant de conclure."
+    },
+    {
+     "id": "02-12",
+     "numero": 12,
+     "enonce": "Quelles informations la comptabilisation peut-elle aider à suivre ?",
+     "options": [
+      "Le contenu de chaque message privé de l'utilisateur.",
+      "La marque de tous les appareils du réseau.",
+      "Les pages Web exactes consultées par chaque utilisateur.",
+      "Le début et la fin d'une session, sa durée et les volumes échangés."
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Les messages de comptabilisation portent principalement sur l'état de session (début, arrêt, durée, octets/paquets)."
+    },
+    {
+     "id": "02-13",
+     "numero": 13,
+     "enonce": "La comptabilisation RADIUS donne-t-elle automatiquement la liste détaillée des sites visités ?",
+     "options": [
+      "Oui, chaque site est enregistré dans la réponse d'authentification.",
+      "Oui, mais seulement si l'utilisateur est administrateur.",
+      "Non, elle donne surtout des informations résumées sur la session.",
+      "Non, car RADIUS ne peut jamais suivre une session."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "RADIUS n'est pas un journaliseur de navigation web ; il fournit des indicateurs de session et de volume."
+    },
+    {
+     "id": "02-14",
+     "numero": 14,
+     "enonce": "Quel est l'avantage principal de centraliser les comptes ?",
+     "options": [
+      "Chaque équipement utilise un mot de passe différent pour la même personne.",
+      "Une modification de compte peut être faite en un seul endroit et appliquée de façon cohérente.",
+      "Il n'est plus nécessaire de vérifier l'identité des utilisateurs.",
+      "Les utilisateurs n'ont plus besoin d'équipement d'accès."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La centralisation évite de dupliquer manuellement les comptes sur chaque borne Wi-Fi ou commutateur."
+    },
+    {
+     "id": "02-15",
+     "numero": 15,
+     "enonce": "À quoi sert une base de données ou un annuaire utilisé par FreeRADIUS ?",
+     "options": [
+      "À stocker des informations sur les utilisateurs que FreeRADIUS peut consulter.",
+      "À décider seul de toutes les règles d'accès, sans serveur.",
+      "À remplacer le NAS dans le réseau.",
+      "À mesurer la vitesse de chaque câble."
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La base ou l'annuaire contient les identités, attributs ou droits interrogés par FreeRADIUS pour prendre sa décision."
+    },
+    {
+     "id": "02-16",
+     "numero": 16,
+     "enonce": "À quoi sert le secret partagé entre le NAS et le serveur ?",
+     "options": [
+      "À donner le même mot de passe à tous les utilisateurs.",
+      "À créer un réseau Wi-Fi.",
+      "À aider à authentifier les échanges entre le NAS et le serveur et à protéger certains attributs ; il doit rester confidentiel.",
+      "À mesurer la durée d'une session."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le secret partagé (shared secret) est configuré des deux côtés pour sécuriser les échanges RADIUS entre NAS et serveur."
+    },
+    {
+     "id": "02-17",
+     "numero": 17,
+     "enonce": "Faut-il toujours utiliser les trois fonctions AAA ensemble ?",
+     "options": [
+      "Oui, elles doivent toujours être activées simultanément.",
+      "Non, une organisation peut utiliser l'authentification et l'autorisation sans activer la comptabilisation.",
+      "Non, mais seule la comptabilisation peut être utilisée.",
+      "Oui, sinon FreeRADIUS ne peut pas répondre."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Les trois briques AAA sont modulaires et peuvent être activées selon les besoins de l'organisation."
+    },
+    {
+     "id": "02-18",
+     "numero": 18,
+     "enonce": "Qui applique concrètement la décision d'accès renvoyée par le serveur ?",
+     "options": [
+      "L'utilisateur lui-même.",
+      "La base de données uniquement.",
+      "Le serveur RADIUS, en modifiant directement l'appareil de l'utilisateur.",
+      "L'équipement d'accès, par exemple le point d'accès ou le commutateur."
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "C'est le NAS qui ouvre, ferme ou paramètre l'accès réseau de l'utilisateur selon la réponse reçue."
+    },
+    {
+     "id": "02-19",
+     "numero": 19,
+     "enonce": "Le serveur RADIUS peut-il demander au NAS des renseignements supplémentaires après avoir reçu sa demande ?",
+     "options": [
+      "Non, il doit décider à partir des informations contenues dans la demande reçue.",
+      "Oui, il peut interroger le NAS autant de fois qu'il le souhaite.",
+      "Oui, mais seulement après la fin de la session.",
+      "Non, parce que le NAS ne communique jamais avec le serveur."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Grâce à des échanges interactifs (comme Access-Challenge), le serveur peut solliciter l'utilisateur via le NAS avant de trancher."
+    },
+    {
+     "id": "02-20",
+     "numero": 20,
+     "enonce": "Lequel de ces équipements peut jouer le rôle de NAS ?",
+     "options": [
+      "Un annuaire d'utilisateurs uniquement.",
+      "Un logiciel de traitement de texte.",
+      "Un écran d'ordinateur.",
+      "Un point d'accès Wi-Fi, un commutateur ou un concentrateur VPN."
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Tout équipement contrôlant l'accès réseau d'un client et parlant RADIUS peut jouer le rôle de NAS."
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "titre": "gNMI (gRPC Network Management Interface)",
+   "titre_court": "gNMI (gRPC Network Management Interface)",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "03-01",
+     "numero": 1,
+     "enonce": "Quelles sont les quatre opérations (procédures) du service gNMI ?",
+     "options": [
+      "Get, GetNext, GetBulk et Set",
+      "Capabilities, Get, Set et Subscribe",
+      "get-config, edit-config, commit et notify",
+      "Connect, Read, Write et Close"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Ces quatre RPC définissent le service gNMI : consulter les capacités, lire l'état/configuration, modifier la configuration et s'abonner à la télémétrie."
+    },
+    {
+     "id": "03-02",
+     "numero": 2,
+     "enonce": "Quel groupe a défini le protocole gNMI ?",
+     "options": [
+      "L'IETF",
+      "Le consortium W3C",
+      "Le groupe de travail OpenConfig",
+      "L'IEEE"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "gNMI a été développé au sein de l'écosystème OpenConfig pour standardiser l'accès et la télémétrie pilotés par modèles."
+    },
+    {
+     "id": "03-03",
+     "numero": 3,
+     "enonce": "Sur quel transport repose gNMI ?",
+     "options": [
+      "gRPC sur HTTP/2",
+      "UDP, comme SNMP",
+      "SSH sur le port 830",
+      "HTTP/1.1 avec des requêtes REST"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "gNMI s'appuie sur gRPC transporté sur HTTP/2, offrant le multiplexage et le streaming natif."
+    },
+    {
+     "id": "03-04",
+     "numero": 4,
+     "enonce": "Quels ports utilise SNMP pour les requêtes et pour les traps ?",
+     "options": [
+      "TCP 830 et TCP 831",
+      "TCP 57400 et TCP 57401",
+      "UDP 9090 et UDP 9273",
+      "UDP 161 et UDP 162"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "SNMP utilise traditionnellement le port UDP 161 pour les requêtes/réponses et le port UDP 162 pour les traps/notifications."
+    },
+    {
+     "id": "03-05",
+     "numero": 5,
+     "enonce": "Quel format de sérialisation binaire est utilisé pour les messages gRPC de gNMI ?",
+     "options": [
+      "XML",
+      "Protocol Buffers (protobuf)",
+      "YAML",
+      "ASN.1 BER"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "gRPC sérialise les messages à l'aide de Protocol Buffers, un format binaire compact et typé."
+    },
+    {
+     "id": "03-06",
+     "numero": 6,
+     "enonce": "Quel est le rôle du langage YANG ?",
+     "options": [
+      "Décrire la structure arborescente des données exposées par un équipement",
+      "Chiffrer les échanges entre le client et l'équipement",
+      "Multiplexer plusieurs flux sur une même connexion TCP",
+      "Stocker les séries temporelles collectées"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "YANG est un langage de modélisation de données qui structure la configuration et l'état d'un équipement sous forme d'arbre hiérarchique."
+    },
+    {
+     "id": "03-07",
+     "numero": 7,
+     "enonce": "Quel type d'appel gRPC est utilisé par l'opération Subscribe ?",
+     "options": [
+      "Un appel unaire",
+      "Un flux client uniquement",
+      "Un flux bidirectionnel",
+      "Un flux serveur uniquement"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Subscribe utilise un flux gRPC bidirectionnel permettant d'envoyer des demandes d'abonnement/interrogation et de recevoir les mises à jour en continu."
+    },
+    {
+     "id": "03-08",
+     "numero": 8,
+     "enonce": "Quel sous-mode du mode STREAM est le plus adapté pour suivre l'état d'un lien (actif / inactif) ?",
+     "options": [
+      "SAMPLE",
+      "POLL",
+      "ONCE",
+      "ON_CHANGE"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Le mode STREAM avec sous-mode ON_CHANGE n'émet d'événement que lorsque la valeur observée change, ce qui est idéal pour l'état opérationnel d'un lien."
+    },
+    {
+     "id": "03-09",
+     "numero": 9,
+     "enonce": "Que signifie le message sync_response dans une session Subscribe ?",
+     "options": [
+      "Que l'abonnement a été refusé par l'équipement",
+      "Que l'état initial complet a été transmis et que la suite sera faite de mises à jour",
+      "Que les horloges du client et de l'équipement sont synchronisées",
+      "Que le client doit renvoyer sa requête d'abonnement"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le drapeau sync_response signale la fin de la synchronisation initiale des données demandées."
+    },
+    {
+     "id": "03-10",
+     "numero": 10,
+     "enonce": "Dans quel ordre la cible doit-elle traiter les opérations d'une même requête Set ?",
+     "options": [
+      "delete, puis replace, puis update",
+      "update, puis replace, puis delete",
+      "replace, puis update, puis delete",
+      "Dans l'ordre choisi librement par l'équipement"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La spécification gNMI impose l'ordre d'exécution delete, replace puis update au sein d'une requête Set."
+    },
+    {
+     "id": "03-11",
+     "numero": 11,
+     "enonce": "Quelle est la différence entre update et replace dans une requête Set ?",
+     "options": [
+      "update crée des éléments, replace ne fait que les supprimer",
+      "Il n'y a aucune différence, ce sont deux noms pour la même opération",
+      "update fusionne avec l'existant, replace écrase tout le sous-arbre désigné",
+      "replace n'est disponible qu'en encodage PROTO"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "update met à jour ou ajoute les nœuds fournis, tandis que replace remplace l'ensemble du sous-arbre ciblé."
+    },
+    {
+     "id": "03-12",
+     "numero": 12,
+     "enonce": "Que fait l'option --skip-verify de gNMIc ?",
+     "options": [
+      "Elle supprime complètement TLS",
+      "Elle désactive l'authentification par nom d'utilisateur et mot de passe",
+      "Elle ignore les erreurs de chemin inexistant",
+      "Elle conserve le chiffrement TLS mais ne vérifie pas le certificat du serveur"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "-- skip-verify contourne la validation de la chaîne/nom du certificat TLS (pratique en laboratoire avec certificats auto-signés), sans désactiver TLS."
+    },
+    {
+     "id": "03-13",
+     "numero": 13,
+     "enonce": "Lorsqu'un même paramètre est défini à plusieurs endroits, quel est l'ordre de priorité dans gNMIc (du plus fort au plus faible) ?",
+     "options": [
+      "Fichier de configuration, variables d'environnement, ligne de commande",
+      "Ligne de commande, variables d'environnement, fichier de configuration",
+      "Variables d'environnement, fichier de configuration, ligne de commande",
+      "Ligne de commande, fichier de configuration, variables d'environnement"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Dans gNMIc, les options passées en ligne de commande priment sur les variables d'environnement, elles-mêmes prioritaires sur le fichier de configuration."
+    },
+    {
+     "id": "03-14",
+     "numero": 14,
+     "enonce": "Quel préfixe portent les variables d'environnement reconnues par gNMIc ?",
+     "options": [
+      "GNMIC_",
+      "GNMI_CLIENT_",
+      "OPENCONFIG_",
+      "CLAB_"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "gNMIc lit les paramètres d'environnement préfixés par GNMIC_."
+    },
+    {
+     "id": "03-15",
+     "numero": 15,
+     "enonce": "Dans le laboratoire, la relecture sur les trois commutateurs échoue sans option d'encodage. Quel encodage faut-il préciser pour SR Linux ?",
+     "options": [
+      "BYTES",
+      "JSON",
+      "JSON_IETF",
+      "XML"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Dans le laboratoire, l'encodage JSON_IETF est requis pour la relecture sur les commutateurs SR Linux."
+    },
+    {
+     "id": "03-16",
+     "numero": 16,
+     "enonce": "Pourquoi le collecteur du laboratoire utilise-t-il l'encodage proto ?",
+     "options": [
+      "Parce que c'est le seul encodage chiffré",
+      "Parce qu'il est plus lisible à l'œil que JSON",
+      "Parce qu'il est obligatoire pour le mode ON_CHANGE",
+      "Pour que les compteurs restent des nombres, ce qu'attend Prometheus"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "L'encodage proto conserve le typage numérique des valeurs, indispensable pour que Prometheus exploite directement les métriques."
+    },
+    {
+     "id": "03-17",
+     "numero": 17,
+     "enonce": "Sur une liaison à 10 Gbit/s, en combien de temps environ le compteur SNMP historique de 32 bits des octets reçus déborde-t-il ?",
+     "options": [
+      "Environ une heure",
+      "Moins de quatre secondes",
+      "Environ cinq minutes",
+      "Il ne déborde jamais"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Un compteur non signé de 32 bits (max ~4,29 × 10⁹ octets, soit ~34,36 milliards de bits) est saturé en moins de 4 secondes à 10 Gbit/s."
+    },
+    {
+     "id": "03-18",
+     "numero": 18,
+     "enonce": "En quelle année Nokia a-t-il fait don de gNMIc au projet OpenConfig ?",
+     "options": [
+      "2022",
+      "2016",
+      "2018",
+      "2024"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Nokia a fait don de gNMIc à la communauté OpenConfig en 2022."
+    },
+    {
+     "id": "03-19",
+     "numero": 19,
+     "enonce": "En télémétrie dial-out, qui établit la connexion ?",
+     "options": [
+      "Le collecteur, qui contacte l'équipement",
+      "Prometheus, qui contacte gNMIc",
+      "L'équipement, qui contacte le collecteur",
+      "Grafana, qui contacte l'équipement"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "En télémétrie dial-out, c'est l'équipement réseau qui initie la connexion sortante vers le système collecteur."
+    },
+    {
+     "id": "03-20",
+     "numero": 20,
+     "enonce": "Comment se comporte un abonnement en mode ONCE ?",
+     "options": [
+      "La cible envoie les valeurs à chaque relance du client",
+      "La cible envoie les valeurs en continu tant que le flux est ouvert",
+      "La cible n'envoie une valeur que lorsqu'elle change",
+      "La cible envoie les valeurs une seule fois, puis termine le flux"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Le mode ONCE envoie un instantané complet des données demandées puis clôt la session d'abonnement."
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "titre": "Supervision réseau avec Grafana",
+   "titre_court": "Grafana (Supervision réseau)",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "04-01",
+     "numero": 1,
+     "enonce": "Quel est le rôle principal de Grafana dans une chaîne complète de supervision réseau ?",
+     "options": [
+      "Collecter les métriques brutes sur les équipements et les stocker sur le disque de l'hôte.",
+      "Visualiser et alerter à partir de données issues de sources variées et centralisées.",
+      "Remplacer entièrement les agents de collecte tels que Node Exporter ou SNMP Exporter.",
+      "Indexer et analyser exclusivement les fichiers de journaux (logs) textuels."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Grafana sert de couche de visualisation, d'analyse et d'alerte branchée sur des bases de métriques, journaux ou traces."
+    },
+    {
+     "id": "04-02",
+     "numero": 2,
+     "enonce": "Par qui et en quelle année Grafana a-t-il été créé à l'origine ?",
+     "options": [
+      "Linus Torvalds en 2008.",
+      "Julien Vehent en 2017.",
+      "Torkel Ödegaard en 2014.",
+      "Fabrice Bellard en 2011."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Grafana a été créé par Torkel Ödegaard en 2014."
+    },
+    {
+     "id": "04-03",
+     "numero": 3,
+     "enonce": "Quelle est la particularité d'indexation du composant Loki au sein de l'écosystème LGTM ?",
+     "options": [
+      "Il indexe l'intégralité du contenu textuel de chaque ligne de log pour des recherches rapides.",
+      "Il indexe uniquement les labels (paires clé-valeur) et parcourt le contenu des logs à la volée.",
+      "Il stocke uniquement des métriques numériques de type séries temporelles sans gérer les journaux.",
+      "Il impose de déclarer au moins 100 labels distincts par flux de logs pour fonctionner."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Loki indexe uniquement les métadonnées (labels) pour réduire le coût de stockage et d'indexation, puis filtre le texte à la lecture."
+    },
+    {
+     "id": "04-04",
+     "numero": 4,
+     "enonce": "Quel collecteur unifié remplace progressivement les anciens agents séparés (Promtail, exporters) dans l'écosystème Grafana ?",
+     "options": [
+      "Grafana Agent Legacy",
+      "Fluent Bit Pro",
+      "Grafana Alloy",
+      "Prometheus Daemon v3"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Grafana Alloy est le collecteur de télémétrie unifié qui succède notamment à Grafana Agent."
+    },
+    {
+     "id": "04-05",
+     "numero": 5,
+     "enonce": "Quelle distinction fondamentale la documentation officielle de Grafana fait-elle entre un plugin et une data source ?",
+     "options": [
+      "On installe un plugin, mais on configure une data source.",
+      "Une data source est payante dans l'édition Enterprise, alors que le plugin est toujours gratuit.",
+      "Un plugin ne peut interroger que Prometheus, alors qu'une data source interroge uniquement Loki.",
+      "Il n'y a aucune différence technique, ce sont deux termes synonymes."
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Un plugin est un composant logiciel installé dans Grafana, tandis qu'une data source est une instance configurée pointant vers une source de données."
+    },
+    {
+     "id": "04-06",
+     "numero": 6,
+     "enonce": "Quel est le port réseau standard par défaut utilisé par Node Exporter pour exposer les métriques système d'un hôte Linux ?",
+     "options": [
+      "9090",
+      "3000",
+      "9100",
+      "9182"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Node Exporter expose par défaut ses métriques système sur le port TCP 9100."
+    },
+    {
+     "id": "04-07",
+     "numero": 7,
+     "enonce": "À quoi sert une variable de type « Query variable » dans Grafana ?",
+     "options": [
+      "À figer définitivement une adresse IP ou un nom de serveur dans les fichiers YAML.",
+      "À extraire dynamiquement les valeurs d'un menu déroulant à partir d'une source de données.",
+      "À imposer une résolution temporelle fixe de 24 heures sur tous les graphiques.",
+      "À chiffrer les mots de passe des utilisateurs LDAP connectés à Grafana."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Les variables de requête peuplent dynamiquement les filtres d'un tableau de bord (ex. hôte, interface, job)."
+    },
+    {
+     "id": "04-08",
+     "numero": 8,
+     "enonce": "Dans le système d'alerte unifié de Grafana, que représente la « pending period » ?",
+     "options": [
+      "Le délai d'attente avant que l'administrateur ne puisse acquitter manuellement une alarme.",
+      "La durée pendant laquelle la condition doit rester vraie de façon continue avant de passer à l'état Firing.",
+      "Le temps de rétention des historiques d'alertes dans la base de données SQLite.",
+      "La fréquence à laquelle le serveur SMTP réessaie d'envoyer un e-mail en cas d'échec."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La période d'attente (pending period / for) évite les alertes fugaces en exigeant que le seuil reste dépassé pendant la durée définie."
+    },
+    {
+     "id": "04-09",
+     "numero": 9,
+     "enonce": "En supervision réseau, que permet de détecter la requête PromQL up{job=\"mon- service\"} lorsqu'elle renvoie la valeur 0 ?",
+     "options": [
+      "Que le disque dur de la machine est saturé à plus de 100 %.",
+      "Que Prometheus ne parvient pas à joindre ou à scraper la cible associée (cible injoignable).",
+      "Que le processeur est en mode veille (idle) depuis plus d'une heure.",
+      "Que le nombre d'utilisateurs connectés à Grafana a dépassé le seuil autorisé."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La métrique synthétique up vaut 1 lorsque le dernier scrape a réussi et 0 lorsqu'il a échoué."
+    },
+    {
+     "id": "04-10",
+     "numero": 10,
+     "enonce": "Quels sont les trois rôles principaux disponibles par défaut au niveau d'une organisation dans Grafana OSS ?",
+     "options": [
+      "Guest, Operator, Root",
+      "Viewer, Editor, Admin",
+      "Reader, Writer, Superuser",
+      "User, Manager, Director"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Ces trois rôles organisationnels de base déterminent les droits de lecture, d'édition et d'administration dans Grafana OSS."
+    },
+    {
+     "id": "04-11",
+     "numero": 11,
+     "enonce": "Quelle fonctionnalité majeure liée aux permissions est introduite dans les éditions Grafana Enterprise et Cloud ?",
+     "options": [
+      "Le chiffrement RSA automatique de tous les mots de passe de la base SQLite.",
+      "L'interdiction absolue pour tout utilisateur de modifier un dashboard existant.",
+      "Le RBAC (Role-Based Access Control) pour des permissions fines sur des ressources individuelles.",
+      "La suppression du rôle Admin au profit d'un compte unique root."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le RBAC granulaire permet d'attribuer des rôles et permissions précises sur des dossiers, tableaux de bord ou sources."
+    },
+    {
+     "id": "04-12",
+     "numero": 12,
+     "enonce": "Quelles sont les trois grandes catégories de plugins reconnues par Grafana ?",
+     "options": [
+      "Data source plugins, Panel plugins, App plugins",
+      "SQL plugins, NoSQL plugins, Cloud plugins",
+      "System plugins, User plugins, Network plugins",
+      "Frontend plugins, Backend plugins, API plugins"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Grafana classe ses extensions principales en sources de données, panneaux de visualisation et applications."
+    },
+    {
+     "id": "04-13",
+     "numero": 13,
+     "enonce": "Pour un déploiement Grafana de palier « Small » (< 25 utilisateurs concurrents, < 100 règles d'alerte), quelles sont les ressources matérielles recommandées ?",
+     "options": [
+      "16 cœurs CPU et 64 Go de mémoire vive.",
+      "0,5 cœur CPU et 512 Mo de mémoire vive uniquement.",
+      "Minimum 2 cœurs CPU et 2 à 4 Go de mémoire vive.",
+      "8 cœurs CPU et 16 Go de mémoire vive."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Ce dimensionnement correspond aux recommandations d'entrée/petit périmètre pour un usage courant sans charge lourde."
+    },
+    {
+     "id": "04-14",
+     "numero": 14,
+     "enonce": "Quels sont les identifiants de connexion initiaux par défaut après une première installation fraîche de Grafana via systemd ?",
+     "options": [
+      "admin / admin",
+      "root / root",
+      "grafana / grafana123",
+      "Aucun mot de passe requis (accès libre anonyme)."
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Le compte administrateur initial par défaut est admin avec le mot de passe admin (à modifier immédiatement)."
+    },
+    {
+     "id": "04-15",
+     "numero": 15,
+     "enonce": "Pourquoi est-il indispensable de monter un volume (comme grafana-storage ) sur /var/lib/grafana lors d'un déploiement avec Docker ?",
+     "options": [
+      "Pour permettre à Grafana d'accéder au port 3000 de l'hôte Linux.",
+      "Pour conserver la base SQLite de Grafana et les configurations, qui sinon disparaîtraient à l'arrêt du conteneur.",
+      "Pour accélérer le téléchargement de l'image Docker grafana/grafana-enterprise.",
+      "Pour activer obligatoirement le support de l'édition Enterprise avec licence payante."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "/var/lib/grafana contient les données persistantes (base de données, plugins, clés) ; sans volume persistant, elles sont perdues."
+    },
+    {
+     "id": "04-16",
+     "numero": 16,
+     "enonce": "Quel préfixe portent les métriques générées par Windows Exporter sur un poste Windows ?",
+     "options": [
+      "win_",
+      "microsoft_",
+      "windows_",
+      "nt_"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Windows Exporter nomme ses métriques avec le préfixe windows_."
+    },
+    {
+     "id": "04-17",
+     "numero": 17,
+     "enonce": "Quelle expression PromQL permet de calculer le pourcentage d'utilisation du CPU à partir du temps d'inactivité ( mode=\"idle\" ) sur 5 minutes ?",
+     "options": [
+      "100 - (avg(rate(node_cpu_seconds_total{mode=\"idle\"}[5m])) * 100)",
+      "sum(node_memory_MemTotal_bytes) / 1024",
+      "rate(node_network_receive_bytes_total[1h])",
+      "up{job=\"node_exporter\"} == 1"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "On calcule le taux d'inactivité moyen sur 5 minutes via rate() puis on le soustrait à 100 % pour obtenir l'utilisation CPU."
+    },
+    {
+     "id": "04-18",
+     "numero": 18,
+     "enonce": "Pourquoi Node Exporter doit-il impérativement partager le réseau et les processus de l'hôte lorsqu'il est exécuté via Docker Compose ?",
+     "options": [
+      "Pour réduire la consommation de mémoire RAM du conteneur Prometheus.",
+      "Sinon il mesurerait les métriques isolées du conteneur lui-même et non celles de la machine hôte.",
+      "Parce que Node Exporter ne sait pas communiquer via TCP/IP standard.",
+      "Pour contourner obligatoirement le pare-feu Windows Defender."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'accès aux espaces de noms hôte (PID/réseau/proc/sys) est nécessaire pour refléter l'état réel du système hôte."
+    },
+    {
+     "id": "04-19",
+     "numero": 19,
+     "enonce": "Laquelle des propositions suivantes désigne une data source « spéciale » intégrée à Grafana pour les tests ou la combinaison de flux ?",
+     "options": [
+      "SupervisionSQL",
+      "TestData (ou Mixed, ou Dashboard)",
+      "SuperNode",
+      "OmniLog"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "TestData génère des séries de test, Mixed combine plusieurs sources dans un panneau et Dashboard réutilise des panneaux."
+    },
+    {
+     "id": "04-20",
+     "numero": 20,
+     "enonce": "Pourquoi privilégie-t-on souvent une installation locale de Grafana (sur VM ou conteneur) plutôt que Grafana Cloud dans des environnements sensibles ou industriels ?",
+     "options": [
+      "Pour des raisons de souveraineté des données, de confidentialité et pour ne pas exposer la topologie interne.",
+      "Parce que Grafana Cloud ne supporte absolument pas Prometheus comme source de données.",
+      "Parce que l'installation locale est le seul moyen technique d'afficher des graphiques en couleur.",
+      "Parce que les navigateurs web récents bloquent l'accès aux interfaces hébergées sur le cloud."
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'hébergement interne garde la télémétrie et la cartographie des équipements sur le réseau maîtrisé de l'organisation."
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "titre": "Graylog",
+   "titre_court": "Graylog",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "05-01",
+     "numero": 1,
+     "enonce": "Sous quelle licence Graylog Open est-il publié depuis la version 4.0 ?",
+     "options": [
+      "GPLv3",
+      "SSPL",
+      "MIT",
+      "Apache 2.0"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Depuis la version 4.0, Graylog Open est distribué sous licence Apache 2.0."
+    },
+    {
+     "id": "05-02",
+     "numero": 2,
+     "enonce": "Quelle édition de Graylog est gratuite et s'installe sur ses propres serveurs ?",
+     "options": [
+      "Graylog Enterprise",
+      "Graylog Cloud",
+      "Graylog Security",
+      "Graylog Open"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Graylog Open est l'édition gratuite auto-hébergée sur sa propre infrastructure."
+    },
+    {
+     "id": "05-03",
+     "numero": 3,
+     "enonce": "Qu'est-ce qui caractérise Graylog Cloud ?",
+     "options": [
+      "C'est une version gratuite sous licence GPLv3",
+      "Graylog est hébergé et maintenu par l'éditeur",
+      "C'est un module réservé aux règles Sigma",
+      "C'est un outil de sauvegarde de MongoDB"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Graylog Cloud est l'offre managée (SaaS) opérée par l'éditeur Graylog."
+    },
+    {
+     "id": "05-04",
+     "numero": 4,
+     "enonce": "Une alerte se déclenche après plus de cinq « Failed password » en cinq minutes depuis la même IP. De quel cas d'usage s'agit-il ?",
+     "options": [
+      "Supervision",
+      "Dépannage",
+      "Sécurité",
+      "Conformité"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "La détection répétée d'échecs d'authentification depuis une même source relève de la surveillance de sécurité (tentatives d'intrusion / force brute)."
+    },
+    {
+     "id": "05-05",
+     "numero": 5,
+     "enonce": "Parmi les trois composants de l'architecture de Graylog, lequel stocke et indexe les messages de logs ?",
+     "options": [
+      "MongoDB",
+      "OpenSearch / Data Node",
+      "Graylog Server",
+      "Le journal disque (disk journal)"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le moteur d'indexation et de stockage des messages de logs est assuré par OpenSearch (ou Elasticsearch) / le Data Node."
+    },
+    {
+     "id": "05-06",
+     "numero": 6,
+     "enonce": "Quel est le rôle de MongoDB dans l'architecture de Graylog ?",
+     "options": [
+      "Stocker l'ensemble des messages de logs",
+      "Recevoir les messages envoyés par les équipements",
+      "Conserver la configuration et les métadonnées (comptes, rôles, inputs, streams, pipelines, tableaux de bord, alertes)",
+      "Exécuter les recherches en texte intégral"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "MongoDB stocke la configuration applicative et les métadonnées de Graylog, pas le volume massif des messages indexés."
+    },
+    {
+     "id": "05-07",
+     "numero": 7,
+     "enonce": "Sur quel port Graylog Server écoute-t-il par défaut pour l'interface web et l'API REST ?",
+     "options": [
+      "514",
+      "9000",
+      "9200",
+      "27017"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Graylog Server expose par défaut l'interface web et l'API REST sur le port TCP 9000."
+    },
+    {
+     "id": "05-08",
+     "numero": 8,
+     "enonce": "Que change le Data Node, fourni par Graylog à partir de la série 7, par rapport à une installation de la série 5.x ?",
+     "options": [
+      "Il remplace MongoDB pour le stockage de la configuration",
+      "Il remplace l'installation manuelle d'Elasticsearch ou d'OpenSearch et gère automatiquement certificats et cluster",
+      "Il supprime le besoin d'un serveur Graylog",
+      "Il ajoute un input SNMP natif"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le Data Node simplifie l'exploitation du stockage en automatisant la configuration, la sécurité TLS et la gestion du cluster."
+    },
+    {
+     "id": "05-09",
+     "numero": 9,
+     "enonce": "Quels ports ne doivent jamais être accessibles depuis le réseau des utilisateurs ni depuis Internet ?",
+     "options": [
+      "9000 et 514",
+      "12201 et 5044",
+      "9200, 9300 et 27017",
+      "Aucun, tous les ports doivent être ouverts"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Les ports internes d'indexation/cluster (9200, 9300) et de MongoDB (27017) doivent rester isolés des réseaux utilisateurs et d'Internet."
+    },
+    {
+     "id": "05-10",
+     "numero": 10,
+     "enonce": "Qu'est-ce qu'un input dans Graylog ?",
+     "options": [
+      "Un tableau de bord qui affiche le nombre de messages reçus",
+      "Le point d'entrée de Graylog, qui écoute sur un port réseau pour recevoir les messages des sources",
+      "Une règle qui transforme un message brut en champs structurés",
+      "Une notification envoyée à l'administrateur en cas d'anomalie"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Un Input définit le protocole et le port d'écoute permettant à Graylog d'ingérer les journaux envoyés par les équipements."
+    },
+    {
+     "id": "05-11",
+     "numero": 11,
+     "enonce": "Quels sont les trois principaux types d'inputs présentés dans l'exposé ?",
+     "options": [
+      "Syslog, SNMP, FTP",
+      "GELF, HTTP, SMTP",
+      "Syslog, GELF, Beats",
+      "Beats, SSH, Syslog"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Syslog, GELF (Graylog Extended Log Format) et Beats figurent parmi les principaux types d'inputs présentés."
+    },
+    {
+     "id": "05-12",
+     "numero": 12,
+     "enonce": "À quoi servent les extracteurs et les pipelines ?",
+     "options": [
+      "À stocker les messages dans OpenSearch",
+      "À envoyer des alertes par e-mail ou par webhook",
+      "À ouvrir les ports nécessaires sur le serveur",
+      "À transformer un message brut en champs structurés exploitables pour la recherche"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "L'extraction et les pipelines découpent, normalisent ou enrichissent le texte brut en champs clé-valeur indexés."
+    },
+    {
+     "id": "05-13",
+     "numero": 13,
+     "enonce": "Qu'est-ce qu'un stream dans Graylog, et dans quel stream arrive un message qui ne correspond à aucune règle ?",
+     "options": [
+      "Un stream classe et oriente les messages en temps réel selon des critères de filtrage ; sans règle, le message va dans le Default Stream",
+      "Un stream est un port d'écoute du serveur ; sans règle, le message est supprimé",
+      "Un stream est un tableau de bord ; sans règle, le message va dans le stream « Sécurité »",
+      "Un stream transforme le texte brut en champs ; sans règle, le message va dans MongoDB"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Les streams routent les messages selon des règles et servent aussi de base aux droits d'accès et aux alertes ; le reste va dans Default Stream."
+    },
+    {
+     "id": "05-14",
+     "numero": 14,
+     "enonce": "Quels sont les trois outils qui permettent d'exploiter les logs une fois stockés ?",
+     "options": [
+      "Inputs, extracteurs, streams",
+      "Recherche textuelle, tableaux de bord, alertes",
+      "Pipelines, index sets, rôles",
+      "Syslog, GELF, Beats"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Une fois indexés, les journaux sont exploités pour l'investigation par recherche, la visualisation sur tableaux de bord et l'alerte."
+    },
+    {
+     "id": "05-15",
+     "numero": 15,
+     "enonce": "Quel est le setup recommandé pour Graylog en production ?",
+     "options": [
+      "Graylog Server et Data Node installés sur le même serveur",
+      "Graylog Server sur un serveur et le Data Node sur un autre serveur",
+      "Graylog Server uniquement, sans Data Node",
+      "MongoDB sur le même port que Graylog"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Séparer le serveur applicatif et le nœud de données améliore l'isolation des ressources (CPU/mémoire/disque) et la résilience en production."
+    },
+    {
+     "id": "05-16",
+     "numero": 16,
+     "enonce": "Quel service de gestion de logs est généralement présent sur Debian/Ubuntu ?",
+     "options": [
+      "Apache",
+      "rsyslog",
+      "MySQL",
+      "Nginx"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "rsyslog est le démon standard de gestion et de transfert de journaux syslog sur de nombreuses distributions Debian/Ubuntu."
+    },
+    {
+     "id": "05-17",
+     "numero": 17,
+     "enonce": "Que désigne la configuration kernel.warning dans rsyslog ?",
+     "options": [
+      "Facilité kernel et sévérité warning",
+      "Facilité warning et sévérité kernel",
+      "Le nom du serveur et le port",
+      "Un type d'authentification"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Dans la syntaxe facilité.sévérité de rsyslog, kernel correspond à la source noyau et warning au niveau de gravité."
+    },
+    {
+     "id": "05-18",
+     "numero": 18,
+     "enonce": "Comment faire écouter Graylog sur un port pour recevoir des logs ?",
+     "options": [
+      "En modifiant le fichier /etc/hostname",
+      "En créant un Input dans Graylog",
+      "En installant MongoDB",
+      "En redémarrant uniquement le Data Node"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'ouverture d'un port d'ingestion et la réception des messages passent par la création et le démarrage d'un Input."
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "titre": "Keycloak",
+   "titre_court": "Keycloak",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "06-01",
+     "numero": 1,
+     "enonce": "Quel est le rôle principal de Keycloak ?",
+     "options": [
+      "Un outil de gestion de bases de données",
+      "Une solution de gestion des identités et des accès (IAM)",
+      "Un système d'exploitation",
+      "Un serveur de messagerie"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Keycloak centralise l'authentification, l'autorisation et la gestion des identités pour les applications et services."
+    },
+    {
+     "id": "06-02",
+     "numero": 2,
+     "enonce": "Keycloak est principalement développé et soutenu par :",
+     "options": [
+      "Google",
+      "Microsoft",
+      "Red Hat",
+      "Oracle"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Keycloak a été initié chez JBoss/Red Hat et s'est imposé comme solution IAM open source de référence."
+    },
+    {
+     "id": "06-03",
+     "numero": 3,
+     "enonce": "Que représente un « realm » dans Keycloak ?",
+     "options": [
+      "Un espace isolé qui regroupe des utilisateurs, clients et rôles",
+      "Un type de jeton d'accès",
+      "Un langage de programmation",
+      "Un serveur de base de données"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Un realm (royaume) constitue un périmètre administratif et d'identité indépendant au sein de Keycloak."
+    },
+    {
+     "id": "06-04",
+     "numero": 4,
+     "enonce": "À quoi sert un client dans Keycloak ?",
+     "options": [
+      "À représenter une application ou un service qui utilise Keycloak",
+      "À stocker les mots de passe des administrateurs du système",
+      "À remplacer un realm",
+      "À créer un protocole réseau"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Un client est une application web, mobile ou un service/API configuré dans le realm pour déléguer l'authentification à Keycloak."
+    },
+    {
+     "id": "06-05",
+     "numero": 5,
+     "enonce": "Quel est le rôle d'un utilisateur dans Keycloak ?",
+     "options": [
+      "Représenter une identité pouvant s'authentifier",
+      "Définir le protocole HTTP",
+      "Créer automatiquement des applications",
+      "Remplacer le serveur d'authentification"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'objet utilisateur (user) décrit un compte (identifiant, attributs, identifiants de connexion) qui s'authentifie auprès du realm."
+    },
+    {
+     "id": "06-06",
+     "numero": 6,
+     "enonce": "Dans Keycloak, à quoi servent les rôles ?",
+     "options": [
+      "À définir les permissions ou niveaux d'accès attribués aux utilisateurs",
+      "À chiffrer les connexions réseau",
+      "À remplacer les clients",
+      "À stocker les journaux système"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Les rôles permettent de structurer les habilitations fonctionnelles ou applicatives accordées aux comptes ou groupes."
+    },
+    {
+     "id": "06-07",
+     "numero": 7,
+     "enonce": "Quelle différence générale existe entre authentification et autorisation ?",
+     "options": [
+      "L'authentification vérifie l'identité ; l'autorisation détermine les accès permis",
+      "L'authentification attribue les rôles ; l'autorisation crée les utilisateurs",
+      "Les deux notions désignent exactement la même opération",
+      "L'autorisation vérifie uniquement les mots de passe"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'authentification établit qui est l'utilisateur ; l'autorisation décide quelles ressources ou actions lui sont ouvertes."
+    },
+    {
+     "id": "06-08",
+     "numero": 8,
+     "enonce": "Quel est l'objectif du Single Sign-On (SSO) ?",
+     "options": [
+      "Permettre à un utilisateur de se connecter une fois pour accéder à plusieurs applications",
+      "Obliger l'utilisateur à créer un compte pour chaque application",
+      "Supprimer les mécanismes d'authentification",
+      "Remplacer tous les mots de passe par des certificats"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Le Single Sign-On (SSO) évite de ressaisir ses identifiants sur chaque application reliée au même fournisseur d'identité."
+    },
+    {
+     "id": "06-09",
+     "numero": 9,
+     "enonce": "Quel protocole est utilisé par Keycloak pour l'authentification basée sur OpenID Connect ?",
+     "options": [
+      "FTP",
+      "OIDC",
+      "SMTP",
+      "DHCP"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "OpenID Connect (OIDC) est l'un des protocoles standards d'authentification pris en charge nativement par Keycloak."
+    },
+    {
+     "id": "06-10",
+     "numero": 10,
+     "enonce": "OpenID Connect (OIDC) est construit au-dessus de quel protocole ?",
+     "options": [
+      "OAuth 2.0",
+      "FTP",
+      "SSH",
+      "DNS"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "OIDC est une extension d'identité bâtie au-dessus du cadre d'autorisation OAuth 2.0."
+    },
+    {
+     "id": "06-11",
+     "numero": 11,
+     "enonce": "Quel protocole d'authentification et de fédération peut également être utilisé avec Keycloak ?",
+     "options": [
+      "SAML 2.0",
+      "Telnet",
+      "POP3",
+      "SNMP"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Keycloak prend également en charge SAML 2.0, très utilisé dans les environnements d'entreprise et la fédération."
+    },
+    {
+     "id": "06-12",
+     "numero": 12,
+     "enonce": "À quoi sert principalement un jeton d'accès (access token) ?",
+     "options": [
+      "À transmettre des informations permettant d'accéder à une ressource protégée",
+      "À créer un nouveau realm",
+      "À sauvegarder les fichiers de configuration",
+      "À remplacer la base de données"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'access token est présenté par le client aux API/ressources protégées pour prouver l'autorisation accordée."
+    },
+    {
+     "id": "06-13",
+     "numero": 13,
+     "enonce": "Quel type de jeton contient généralement des informations sur l'identité de l'utilisateur dans OpenID Connect ?",
+     "options": [
+      "ID token",
+      "Refresh token",
+      "Access token uniquement",
+      "Jeton de session FTP"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "En OIDC, l'ID token atteste de l'authentification de l'utilisateur et transporte des informations d'identité (claims)."
+    },
+    {
+     "id": "06-14",
+     "numero": 14,
+     "enonce": "À quoi sert un refresh token ?",
+     "options": [
+      "À obtenir de nouveaux jetons sans demander systématiquement une nouvelle authentification",
+      "À supprimer un utilisateur",
+      "À modifier le nom d'un realm",
+      "À créer un rôle administrateur"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Le refresh token permet de renouveler un access token expiré de manière contrôlée sans réouvrir le formulaire de connexion."
+    },
+    {
+     "id": "06-15",
+     "numero": 15,
+     "enonce": "Quel est l'intérêt de la fédération d'identités dans Keycloak ?",
+     "options": [
+      "Permettre de s'appuyer sur des fournisseurs d'identité externes",
+      "Remplacer les clients par des bases de données",
+      "Empêcher toute connexion externe",
+      "Supprimer les rôles des utilisateurs"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La fédération permet d'intégrer des annuaires existants (LDAP/Active Directory) ou des fournisseurs d'identité tiers."
+    },
+    {
+     "id": "06-16",
+     "numero": 16,
+     "enonce": "Quel est le rôle de la console d'administration Keycloak ?",
+     "options": [
+      "Configurer et administrer les realms, utilisateurs, clients et rôles",
+      "Écrire automatiquement le code source des applications",
+      "Remplacer les navigateurs web",
+      "Analyser uniquement les performances matérielles"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La console d'administration est l'interface de gestion permettant de paramétrer l'ensemble du realm et de ses politiques."
+    },
+    {
+     "id": "06-17",
+     "numero": 17,
+     "enonce": "Pourquoi les groupes sont-ils utiles dans Keycloak ?",
+     "options": [
+      "Pour organiser les utilisateurs et faciliter l'attribution de rôles ou d'attributs",
+      "Pour remplacer les protocoles OIDC et SAML",
+      "Pour stocker les jetons d'accès de façon permanente",
+      "Pour créer des serveurs physiques"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Les groupes simplifient l'administration des droits en regroupant des utilisateurs partageant un même rattachement."
+    },
+    {
+     "id": "06-18",
+     "numero": 18,
+     "enonce": "Quel principe de sécurité consiste à accorder uniquement les droits nécessaires ?",
+     "options": [
+      "Le principe du moindre privilège",
+      "Le partage universel des droits",
+      "Le privilège maximal",
+      "La réplication des sessions"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Ce principe limite strictement les droits de chaque compte au strict nécessaire pour accomplir sa mission."
+    },
+    {
+     "id": "06-19",
+     "numero": 19,
+     "enonce": "Quel est l'objectif des politiques de mot de passe dans Keycloak ?",
+     "options": [
+      "Renforcer la sécurité des mots de passe en imposant des règles",
+      "Créer automatiquement des clients",
+      "Définir les adresses IP des utilisateurs",
+      "Remplacer les mécanismes de connexion"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Les politiques de mot de passe encadrent la robustesse (longueur, complexité, rotation, etc.) des secrets d'authentification."
+    },
+    {
+     "id": "06-20",
+     "numero": 20,
+     "enonce": "Pourquoi la gestion des sessions est-elle importante dans Keycloak ?",
+     "options": [
+      "Pour contrôler la durée et l'état des connexions des utilisateurs",
+      "Pour convertir les rôles en clients",
+      "Pour remplacer les jetons par des mots de passe",
+      "Pour créer des protocoles de communication"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La gestion des sessions encadre l'inactivité, la durée de vie des sessions SSO et la déconnexion."
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "titre": "Supervision des Ressources Réseau avec Munin",
+   "titre_court": "Munin (Supervision des ressources réseau)",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "07-01",
+     "numero": 1,
+     "enonce": "Munin est un outil de supervision :",
+     "options": [
+      "Propriétaire et payant",
+      "Open source",
+      "Uniquement disponible sous Windows",
+      "Fermé et non modifiable"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Munin est un logiciel libre de supervision système et réseau."
+    },
+    {
+     "id": "07-02",
+     "numero": 2,
+     "enonce": "Quelle est la particularité du nom « Munin » ?",
+     "options": [
+      "C'est un acronyme technique",
+      "C'est le nom d'un dieu grec",
+      "C'est le nom d'un corbeau d'Odin dans la mythologie nordique",
+      "C'est le nom de son créateur"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Avec Hugin, Munin est l'un des deux corbeaux qui accompagnent Odin dans la mythologie nordique."
+    },
+    {
+     "id": "07-03",
+     "numero": 3,
+     "enonce": "Le nom « Munin » signifie en vieux norrois :",
+     "options": [
+      "Pensée",
+      "Mémoire",
+      "Rapidité",
+      "Lumière"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "En vieux norrois, Munin signifie la mémoire (tandis que Hugin signifie la pensée)."
+    },
+    {
+     "id": "07-04",
+     "numero": 4,
+     "enonce": "En quelle année le projet Munin a-t-il été créé sous le nom LRRD ?",
+     "options": [
+      "1998",
+      "2002",
+      "2012",
+      "2020"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le projet a vu le jour en 2002 sous le nom de LRRD (Linux RRD)."
+    },
+    {
+     "id": "07-05",
+     "numero": 5,
+     "enonce": "Munin repose sur une architecture de type :",
+     "options": [
+      "Pair à pair",
+      "Maître / nœud",
+      "Client/serveur web uniquement",
+      "Cloud uniquement"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Un serveur maître (munin) interroge régulièrement les agents installés sur les nœuds surveillés (munin-node)."
+    },
+    {
+     "id": "07-06",
+     "numero": 6,
+     "enonce": "Quel port TCP utilise par défaut munin-node ?",
+     "options": [
+      "80",
+      "443",
+      "4949",
+      "8080"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le démon munin-node écoute par défaut sur le port TCP 4949."
+    },
+    {
+     "id": "07-07",
+     "numero": 7,
+     "enonce": "À quelle fréquence Munin collecte-t-il les données par défaut ?",
+     "options": [
+      "Toutes les secondes",
+      "Toutes les 5 minutes",
+      "Toutes les heures",
+      "Une fois par jour"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La collecte planifiée de Munin s'exécute par défaut à un pas de 5 minutes."
+    },
+    {
+     "id": "07-08",
+     "numero": 8,
+     "enonce": "Quel outil Munin utilise-t-il pour stocker les données historiques ?",
+     "options": [
+      "MySQL",
+      "PostgreSQL",
+      "RRDtool",
+      "MongoDB"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Munin s'appuie sur RRDtool pour enregistrer les séries temporelles et générer les graphiques."
+    },
+    {
+     "id": "07-09",
+     "numero": 9,
+     "enonce": "Une base RRD :",
+     "options": [
+      "Grossit indéfiniment avec le temps",
+      "A une taille fixe et remplace les anciennes valeurs par les nouvelles",
+      "Ne peut stocker qu'une seule valeur",
+      "Est un simple fichier texte"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Une base Round-Robin Database (RRD) consolide et remplace les anciennes données selon des archives de taille bornée."
+    },
+    {
+     "id": "07-10",
+     "numero": 10,
+     "enonce": "Combien de graphiques différents Munin propose-t-il pour chaque mesure ?",
+     "options": [
+      "Un seul",
+      "Deux",
+      "Quatre",
+      "Dix"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Munin génère classiquement quatre vues temporelles par métrique : jour, semaine, mois et année."
+    },
+    {
+     "id": "07-11",
+     "numero": 11,
+     "enonce": "Parmi ces propositions, quel type de mesure existe dans Munin ?",
+     "options": [
+      "GAUGE",
+      "COUNTER",
+      "DERIVE",
+      "Toutes ces réponses"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Les types de données RRD/Munin incluent notamment GAUGE (valeur instantanée), COUNTER et DERIVE."
+    },
+    {
+     "id": "07-12",
+     "numero": 12,
+     "enonce": "Quels sont les deux appels fondamentaux d'un plugin Munin ?",
+     "options": [
+      "config et fetch",
+      "start et stop",
+      "open et close",
+      "read et write"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Un plugin est invoqué avec config pour déclarer ses métriques/seuils et avec fetch pour renvoyer les valeurs courantes."
+    },
+    {
+     "id": "07-13",
+     "numero": 13,
+     "enonce": "Dans quel répertoire se trouvent les liens symboliques des plugins actifs ?",
+     "options": [
+      "/usr/share/munin/plugins/",
+      "/etc/munin/plugins/",
+      "/var/lib/munin/",
+      "/var/log/munin/"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Les liens symboliques pointant vers les plugins disponibles (/usr/share/munin/plugins/) sont placés dans /etc/munin/plugins/."
+    },
+    {
+     "id": "07-14",
+     "numero": 14,
+     "enonce": "Comment se nomme le programme qui compare les valeurs aux seuils d'alerte ?",
+     "options": [
+      "munin-graph",
+      "munin-html",
+      "munin-limits",
+      "munin-update"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "munin-limits évalue les mesures collectées par rapport aux seuils définis pour détecter les dépassements."
+    },
+    {
+     "id": "07-15",
+     "numero": 15,
+     "enonce": "Quels sont les deux niveaux d'alerte dans Munin ?",
+     "options": [
+      "Low et High",
+      "Warning et Critical",
+      "Info et Error",
+      "OK et KO"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Munin distingue deux niveaux de seuils d'alerte : warning (avertissement) et critical (critique)."
+    },
+    {
+     "id": "07-16",
+     "numero": 16,
+     "enonce": "Quel serveur web est le plus simple à intégrer avec Munin sous Ubuntu selon le rapport ?",
+     "options": [
+      "Nginx",
+      "Apache2",
+      "IIS",
+      "Lighttpd"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Apache2 est directement mis en avant pour l'intégration simple de l'interface web générée sous Ubuntu."
+    },
+    {
+     "id": "07-17",
+     "numero": 17,
+     "enonce": "Par défaut, les échanges entre le maître et les nœuds sont :",
+     "options": [
+      "Chiffrés avec TLS",
+      "En texte brut, non authentifiés et non chiffrés",
+      "Protégés par mot de passe",
+      "Inaccessibles sans VPN"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Par défaut, le protocole texte sur le port 4949 ne chiffre pas les échanges et repose sur le filtrage d'adresses/accès."
+    },
+    {
+     "id": "07-18",
+     "numero": 18,
+     "enonce": "Quel mécanisme permet de sécuriser les échanges entre le maître et les nœuds ?",
+     "options": [
+      "Un mot de passe partagé",
+      "Le chiffrement TLS/SSL",
+      "Une clé USB",
+      "Un fichier texte"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'activation de TLS permet de chiffrer et d'authentifier les échanges entre maître et nœuds."
+    },
+    {
+     "id": "07-19",
+     "numero": 19,
+     "enonce": "Quelles sont les limites de Munin ?",
+     "options": [
+      "Pas de supervision en temps réel (cycle de 5 minutes)",
+      "Passage à l'échelle limité",
+      "Moteur d'alerte rudimentaire",
+      "Toutes ces réponses"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Le pas de 5 minutes, la montée en charge limitée et la simplicité du système d'alerte figurent parmi ses limites connues."
+    },
+    {
+     "id": "07-20",
+     "numero": 20,
+     "enonce": "Dans quel cas Munin est-il le plus adapté ?",
+     "options": [
+      "Infrastructures critiques nécessitant du temps réel à la seconde",
+      "Petites et moyennes infrastructures et analyse de tendances",
+      "Environnements cloud avec des conteneurs éphémères",
+      "Infrastructures de milliers de nœuds"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Munin convient bien au suivi historique léger de parcs de taille modérée plutôt qu'à la réactivité à la seconde."
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "titre": "Netdata & Observabilité",
+   "titre_court": "Netdata & Observabilité",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "08-01",
+     "numero": 1,
+     "enonce": "Quel est l'intervalle de collecte de métriques par défaut offert par Netdata pour observer les variations système en temps réel ?",
+     "options": [
+      "10 à 60 secondes",
+      "1 seconde",
+      "5 minutes",
+      "30 secondes"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Netdata collecte les métriques à haute granularité, par défaut chaque seconde."
+    },
+    {
+     "id": "08-02",
+     "numero": 2,
+     "enonce": "En quel langage le démon principal de Netdata Agent est-il programmé et optimisé afin de garantir des performances maximales avec une empreinte ressource minimale ?",
+     "options": [
+      "Go",
+      "Python",
+      "Rust",
+      "C"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Le démon principal de l'agent Netdata est écrit en C pour obtenir une faible consommation CPU/RAM et une grande rapidité."
+    },
+    {
+     "id": "08-03",
+     "numero": 3,
+     "enonce": "Qui a fondé le projet Netdata en 2013 à la suite de pannes de transactions dans son entreprise fintech ?",
+     "options": [
+      "Linus Torvalds",
+      "Costa Tsaousis",
+      "Thomas Djotio Ndié",
+      "Martin Casado"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Costa Tsaousis a créé Netdata en 2013."
+    },
+    {
+     "id": "08-04",
+     "numero": 4,
+     "enonce": "Quelle est l'architecture adoptée par Netdata, où les métriques sont collectées, indexées et évaluées localement à la source sans point unique de défaillance (No SPOF) ?",
+     "options": [
+      "Centralisée monolithique",
+      "Client-Serveur traditionnel à base SQL",
+      "Edge-Native distribuée",
+      "Peer-to-Peer non hiérarchisée"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Chaque agent traite localement ses métriques à la source, évitant la dépendance à un collecteur central unique."
+    },
+    {
+     "id": "08-05",
+     "numero": 5,
+     "enonce": "Dans l'architecture distribuée de Netdata, quel est le rôle attribué à un nœud « Parent » ?",
+     "options": [
+      "Collecter les métriques et les expédier obligatoirement vers un compte Datadog",
+      "Recevoir, centraliser, agréger et stocker les métriques transmises en streaming par les agents enfants (Child)",
+      "Reconfigurer dynamiquement le pare-feu du cluster",
+      "Compiler le noyau du système d'exploitation à la volée"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Un nœud Parent agrège les flux envoyés par des agents Child pour centraliser l'historique et l'accès."
+    },
+    {
+     "id": "08-06",
+     "numero": 6,
+     "enonce": "Quel moteur interne de séries temporelles Netdata utilise-t-il pour stocker les métriques à plusieurs niveaux de résolution ?",
+     "options": [
+      "SQLite",
+      "InnoDB",
+      "dbengine",
+      "RocksDB"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "dbengine est le moteur de stockage de séries temporelles propre à Netdata."
+    },
+    {
+     "id": "08-07",
+     "numero": 7,
+     "enonce": "Quel est le numéro de port d'écoute réseau par défaut du tableau de bord Web interactif de Netdata ?",
+     "options": [
+      "8080",
+      "3000",
+      "9090",
+      "19999"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "L'interface web locale de Netdata écoute par défaut sur le port TCP 19999."
+    },
+    {
+     "id": "08-08",
+     "numero": 8,
+     "enonce": "Quel protocole permet d'interroger Netdata en langage naturel et de connecter des assistants IA externes (ex. Claude, Cursor, VS Code) ?",
+     "options": [
+      "SNMP",
+      "MCP (Model Context Protocol)",
+      "gRPC",
+      "NetFlow"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le support MCP permet d'exposer les données d'observabilité de Netdata à des clients/assistants compatibles."
+    },
+    {
+     "id": "08-09",
+     "numero": 9,
+     "enonce": "Dans le pipeline interne modulaire en 9 étapes exécuté par l'Agent, quelle étape suit immédiatement l'étape « Collect » ?",
+     "options": [
+      "Store",
+      "Learn",
+      "Stream",
+      "Check"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Après la collecte (Collect) des échantillons, le pipeline procède au stockage (Store) dans la base temporelle."
+    },
+    {
+     "id": "08-10",
+     "numero": 10,
+     "enonce": "Quel script universel d'installation est officiellement recommandé par le projet Netdata pour déployer l'agent sous Linux ?",
+     "options": [
+      "netdata-installer.bin",
+      "setup.py",
+      "kickstart.sh",
+      "install-agent.sh"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le script kickstart.sh est le script officiel de déploiement automatisé de l'agent Netdata sous Linux."
+    },
+    {
+     "id": "08-11",
+     "numero": 11,
+     "enonce": "Dans quel répertoire système sont placés les fichiers de configuration des alertes et alarmes personnalisées ?",
+     "options": [
+      "/var/log/netdata/alerts/",
+      "/etc/netdata/health.d/",
+      "/opt/netdata/rules/",
+      "/usr/share/netdata/config/"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Les définitions d'alarmes personnalisées sont placées dans /etc/netdata/health.d/."
+    },
+    {
+     "id": "08-12",
+     "numero": 12,
+     "enonce": "Quelle commande en ligne de commande permet de recharger la configuration des alertes sans devoir redémarrer le démon Netdata ?",
+     "options": [
+      "sudo systemctl restart netdata",
+      "sudo netdata reload",
+      "sudo netdatacli reload-health",
+      "sudo killall -HUP netdata"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "netdatacli reload-health recharge les règles d'alerte à chaud sans interrompre le service."
+    },
+    {
+     "id": "08-13",
+     "numero": 13,
+     "enonce": "Dans la définition d'une alarme Netdata, à quoi sert le paramètre « delay » (exemple : delay: up 30s down 5m ) ?",
+     "options": [
+      "À différer l'arrêt de la machine virtuelle",
+      "À introduire un effet d'hystérésis pour éviter les déclenchements d'alertes intempestifs ou intermittents",
+      "À brider temporairement l'utilisation du processeur",
+      "À synchroniser l'horloge système avec un serveur NTP"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le délai temporise les transitions d'état pour lisser les micro- oscillations autour d'un seuil."
+    },
+    {
+     "id": "08-14",
+     "numero": 14,
+     "enonce": "Quel type d'identifiant unique est requis pour sécuriser et autoriser le flux de streaming entre un Child et un Parent ?",
+     "options": [
+      "Un certificat SSL auto-signé",
+      "Une empreinte SHA-256",
+      "Un identifiant UUID (généré via uuidgen )",
+      "Une clé publique RSA 4096 bits"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Un identifiant UUID (généré via uuidgen). Le streaming entre Child et Parent s'appuie sur un identifiant UUID unique (clé/stream ID)."
+    },
+    {
+     "id": "08-15",
+     "numero": 15,
+     "enonce": "Quel outil Linux a été employé lors de la simulation pratique pour saturer le CPU et faire passer l'alarme aux états WARNING puis CRITICAL ?",
+     "options": [
+      "htop",
+      "stress-ng",
+      "ping -f",
+      "dd if=/dev/urandom"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "stress-ng permet de générer une charge contrôlée sur le processeur pour tester les seuils WARNING puis CRITICAL."
+    },
+    {
+     "id": "08-16",
+     "numero": 16,
+     "enonce": "Quel rôle précis joue la plateforme SaaS Netdata Cloud vis-à-vis des métriques brutes des infrastructures surveillées ?",
+     "options": [
+      "Elle stocke l'ensemble des données brutes sur des disques distants propriétaires",
+      "Elle agit comme un courtier d'affichage unifié sans rapatrier ni stocker les échantillons de métriques brutes",
+      "Elle remplace complètement l'installation d'agents sur les serveurs",
+      "Elle convertit les métriques en requêtes SQL relationnelles"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Netdata Cloud fédère l'accès aux agents tout en laissant les séries temporelles brutes sur les nœuds ou parents."
+    },
+    {
+     "id": "08-17",
+     "numero": 17,
+     "enonce": "Sur quel système d'exploitation le périmètre de supervision matérielle, noyau (kernel) et conteneurs est-il le plus complet ?",
+     "options": [
+      "Windows Server",
+      "macOS",
+      "FreeBSD",
+      "Linux"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Sous Linux, Netdata dispose de l'accès le plus riche aux compteurs noyau, matériels et conteneurs."
+    },
+    {
+     "id": "08-18",
+     "numero": 18,
+     "enonce": "Comment est encadré l'usage des fonctionnalités d'investigation avancées de Netdata AI (telles qu'Insights) dans Netdata Cloud ?",
+     "options": [
+      "Par un système de crédits (avec un quota initial de 10 crédits gratuits accordé aux espaces éligibles)",
+      "Par un abonnement matériel forfaitaire mensuel obligatoire",
+      "Sans aucune restriction ni limite de requêtes pour tous les comptes",
+      "Par un calcul basé sur le nombre de sockets CPU surveillés"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'utilisation des fonctions d'investigation avancées AI Insights dans Netdata Cloud est encadrée par un quota de crédits."
+    },
+    {
+     "id": "08-19",
+     "numero": 19,
+     "enonce": "D'après l'analyse comparative de l'état de l'art, quel goulot d'étranglement majeur rencontre Zabbix lors d'une surveillance haute fréquence à la seconde ?",
+     "options": [
+      "L'absence complète de support SNMP",
+      "L'effondrement de sa base de données relationnelle centrale sous l'avalanche d'écritures (E/S disques)",
+      "Une incompatibilité totale avec les distributions Linux récentes",
+      "L'impossibilité d'émettre des notifications par e-mail"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Une collecte très fréquente centralisée sur une base SQL unique peut saturer les entrées/sorties et l'écriture."
+    },
+    {
+     "id": "08-20",
+     "numero": 20,
+     "enonce": "Quelle caractéristique fait partie des limites et points de vigilance soulignés dans le document d'étude ?",
+     "options": [
+      "L'agent refuse de collecter les données de mémoire vive",
+      "Si l'agent reste open source, Netdata Cloud et certaines composantes d'IA sont sous licence fermée (propriétaire)",
+      "Netdata ne prend en charge aucun conteneur Docker ou Kubernetes",
+      "L'outil nécessite obligatoirement une connexion Internet permanente pour surveiller un hôte local"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La distinction entre l'agent open source et les services cloud/IA propriétaires constitue un point d'attention important."
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "titre": "OpenLDAP (Administration des réseaux)",
+   "titre_court": "OpenLDAP (Administration des réseaux)",
+   "multiple": true,
+   "questions": [
+    {
+     "id": "09-01",
+     "numero": 1,
+     "enonce": "Les règles olcAccess ordonnées suivantes protègent la base : {0} to attrs=userPassword by self write by anonymous auth by * none ; {1} to * by * read . Un utilisateur authentifié tente de lire l'attribut userPassword d'un autre utilisateur. Que se passe-t-il ?",
+     "options": [
+      "Il est refusé : la règle {0} correspond en premier et la règle {1} n'est jamais évaluée pour cet attribut",
+      "Il est autorisé : la règle {1} donne la lecture à tout le monde",
+      "Il est refusé uniquement parce que l'attribut est haché",
+      "Il est autorisé : les droits de plusieurs règles s'additionnent"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "OpenLDAP évalue les règles olcAccess dans l'ordre numérique ; dès qu'une règle correspond à la cible (attrs=userPassword), l'évaluation s'arrête."
+    },
+    {
+     "id": "09-02",
+     "numero": 2,
+     "enonce": "À propos de la commande ldapsearch -x -ZZ -H ldap://ldap.enspy.local -b dc=enspy,dc=local , quelles affirmations sont exactes ?",
+     "options": [
+      "L'option -ZZ ouvre la connexion sur le port 636",
+      "L'option -x active le chiffrement de la connexion",
+      "L'option -ZZ impose le succès de StartTLS : si la négociation échoue, la commande s'arrête",
+      "L'option -x demande une authentification simple (bind simple) et non SASL"
+     ],
+     "bonnes": [
+      2,
+      3
+     ],
+     "explication": "-ZZ impose StartTLS ; -x utilise le bind simple (non SASL). -ZZ exige que StartTLS réussisse avant de poursuivre ; -x sélectionne l'authentification simple plutôt que SASL."
+    },
+    {
+     "id": "09-03",
+     "numero": 3,
+     "enonce": "Quelles affirmations sur StartTLS sont exactes ?",
+     "options": [
+      "Si le client ne l'exige pas (pas de -ZZ ), un attaquant actif peut faire échouer la négociation et provoquer un retour en clair",
+      "Sans vérification du certificat par le client, il protège de l'écoute passive mais pas d'un homme du milieu",
+      "Il nécessite obligatoirement un port dédié (636)",
+      "Il est négocié sur une connexion déjà ouverte au port 389"
+     ],
+     "bonnes": [
+      0,
+      1,
+      3
+     ],
+     "explication": "Retour en clair possible sans -ZZ ; sans vérification du certificat, risque MITM ; négocié sur la connexion du port 389. StartTLS démarre en clair sur le port 389 puis bascule en TLS ; sans exigence (-ZZ) ni vérification d'identité du serveur, l'échange reste vulnérable."
+    },
+    {
+     "id": "09-04",
+     "numero": 4,
+     "enonce": "La commande ldapmodify -Y EXTERNAL -H ldapi:/// permet de modifier cn=config sans mot de passe. Sur quoi repose l'authentification ?",
+     "options": [
+      "Sur une connexion anonyme à laquelle les ACL donnent tous les droits",
+      "Sur l'identité ( uid/gid ) du processus appelant, obtenue via la socket locale Unix",
+      "Sur le mot de passe rootdn stocké dans /etc/ldap/ldap.conf",
+      "Sur un certificat client présenté en TLS"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Sur l'identité (uid/gid) du processus appelant, obtenue via la socket locale Unix. Avec ldapi:/// et SASL EXTERNAL, le noyau/système fournit l'UID/GID de l'appelant local (typiquement root)."
+    },
+    {
+     "id": "09-05",
+     "numero": 5,
+     "enonce": "À propos de l'overlay memberof , quelles affirmations sont exactes ?",
+     "options": [
+      "Par défaut, il s'applique aux groupes de classe groupOfNames et à leur attribut member",
+      "Il tient à jour memberOf quand l'attribut member d'un groupe est modifié ensuite",
+      "Chargé après l'import des groupes, il renseigne rétroactivement memberOf pour les utilisateurs déjà présents",
+      "Il rend l'attribut member inutile dans les groupes"
+     ],
+     "bonnes": [
+      0,
+      1
+     ],
+     "explication": "S'applique par défaut à groupOfNames (member) et maintient memberOf lors des modifications ultérieures. memberof met à jour l'attribut memberOf des entrées membres lorsque le groupe est modifié, mais ne rejoue pas rétroactivement les ajouts antérieurs à son activation."
+    },
+    {
+     "id": "09-06",
+     "numero": 6,
+     "enonce": "Dans une configuration syncrepl , quelle est la différence entre type=refreshOnly et type=refreshAndPersist ?",
+     "options": [
+      "refreshOnly exige deux fournisseurs, refreshAndPersist un seul",
+      "refreshOnly est chiffré, refreshAndPersist ne l'est pas",
+      "refreshOnly interroge le fournisseur à intervalle régulier ; refreshAndPersist garde la session ouverte et reçoit les changements au fil de l'eau",
+      "refreshOnly réplique uniquement la configuration, refreshAndPersist les données"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "refreshOnly interroge périodiquement ; refreshAndPersist garde la session ouverte et reçoit les changements au fil de l'eau. refreshOnly effectue une synchronisation planifiée à intervalle donné, alors que refreshAndPersist maintient un flux continu de mises à jour."
+    },
+    {
+     "id": "09-07",
+     "numero": 7,
+     "enonce": "Parmi les éléments suivants, lesquels sont nécessaires pour qu'un consommateur syncrepl puisse répliquer un annuaire ?",
+     "options": [
+      "La directive olcSyncrepl dans la configuration du fournisseur",
+      "L'overlay syncprov chargé et configuré sur le fournisseur",
+      "Un compte autorisé (ACL, limites) à lire toutes les entrées à répliquer",
+      "L'arrêt de slapd sur le consommateur pendant la synchronisation"
+     ],
+     "bonnes": [
+      1,
+      2
+     ],
+     "explication": "Overlay syncprov sur le fournisseur et compte autorisé en lecture sur les entrées à répliquer. Le fournisseur a besoin de syncprov et d'une identité disposant des droits de lecture nécessaires ; olcSyncrepl est configuré côté consommateur."
+    },
+    {
+     "id": "09-08",
+     "numero": 8,
+     "enonce": "Pourquoi slapcat est-il préféré à ldapsearch pour réaliser une sauvegarde complète ?",
+     "options": [
+      "Il chiffre automatiquement le fichier LDIF produit",
+      "ldapsearch ne sait pas produire de LDIF",
+      "Il lit directement la base, sans passer par les ACL, et exporte aussi les attributs opérationnels ( entryUUID , pwdChangedTime , etc.)",
+      "Il fonctionne à distance, ce qui évite de se connecter au serveur"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Lecture directe de la base hors ACL et export des attributs opérationnels (entryUUID, pwdChangedTime, etc.). slapcat lit directement la base de données hors ligne/hors ACL et préserve les attributs opérationnels utiles à une restauration fidèle."
+    },
+    {
+     "id": "09-09",
+     "numero": 9,
+     "enonce": "Avec ppolicy , une politique définit pwdMaxFailure: 3 et pwdFailureCountInterval: 0 . Que signifie pwdFailureCountInterval: 0 ?",
+     "options": [
+      "Les échecs ne sont effacés du compteur que par une authentification réussie (ils n'expirent pas avec le temps)",
+      "Le compteur est remis à zéro à chaque tentative",
+      "Le compte est verrouillé définitivement",
+      "Les échecs ne sont comptés que pendant 0 seconde : le verrouillage est impossible"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Lorsque pwdFailureCountInterval vaut 0, le compteur d'échecs ne s'efface pas automatiquement par expiration temporelle, uniquement après un succès."
+    },
+    {
+     "id": "09-10",
+     "numero": 10,
+     "enonce": "Après olcSecurity: ssf=1 dans cn=config , quelles connexions sont encore acceptées ?",
+     "options": [
+      "ldap:// en clair, sans StartTLS",
+      "ldapi:/// avec SASL EXTERNAL (socket Unix locale)",
+      "ldap:// avec StartTLS réussi",
+      "ldaps://"
+     ],
+     "bonnes": [
+      1,
+      2,
+      3
+     ],
+     "explication": "ldapi:/// avec SASL EXTERNAL, ldap:// avec StartTLS réussi, et ldaps://. ssf=1 exige un facteur de sécurité d'au moins 1 ; une connexion ldap:// en clair (SSF=0) est rejetée."
+    },
+    {
+     "id": "09-11",
+     "numero": 11,
+     "enonce": "Un utilisateur anonyme lance ldapsearch -x -b dc=enspy,dc=local -s base et obtient « No such object (32) » alors que la racine existe. Pourquoi ?",
+     "options": [
+      "La base de données est vide",
+      "Le suffixe est mal orthographié dans cn=config",
+      "slapd exige TLS avant toute recherche",
+      "Il n'a pas le droit disclose sur l'entrée : slapd ne révèle pas son existence"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "En l'absence de droit disclose, OpenLDAP masque l'existence de l'entrée plutôt que de renvoyer une erreur d'accès explicite."
+    },
+    {
+     "id": "09-12",
+     "numero": 12,
+     "enonce": "Un portail construit le filtre (uid=$identifiant) avec la saisie de l'utilisateur. Quelles mesures réduisent réellement le risque d'injection LDAP ?",
+     "options": [
+      "Ne pas comparer le mot de passe dans le filtre, mais le vérifier par un bind avec le DN trouvé",
+      "Chiffrer la connexion avec TLS",
+      "Valider la saisie par une liste blanche de caractères",
+      "Échapper les caractères spéciaux du filtre ( * , ( , ) , \\ et NUL ) selon la RFC 4515"
+     ],
+     "bonnes": [
+      0,
+      2,
+      3
+     ],
+     "explication": "Vérification par bind avec le DN trouvé, liste blanche de caractères, et échappement selon la RFC 4515. L'échappement RFC 4515, la validation stricte des entrées et l'authentification par bind (plutôt que la comparaison de mot de passe dans un filtre) préviennent l'injection."
+    },
+    {
+     "id": "09-13",
+     "numero": 13,
+     "enonce": "Pour accélérer à la fois (uid=a.ngono) et (uid=a*) , quels index olcDbIndex faut-il définir ?",
+     "options": [
+      "uid sub (sous-chaîne)",
+      "objectClass eq seul",
+      "uid eq (égalité)",
+      "uid pres (présence) seul"
+     ],
+     "bonnes": [
+      0,
+      2
+     ],
+     "explication": "uid sub (sous-chaîne) et uid eq (égalité). L'index eq accélère la recherche exacte (uid=a.ngono) et l'index sub accélère les recherches par motif/sous-chaîne (uid=a*)."
+    },
+    {
+     "id": "09-14",
+     "numero": 14,
+     "enonce": "Par rapport à une base relationnelle, quelles caractéristiques décrivent un annuaire LDAP ?",
+     "options": [
+      "Des transactions ACID portant sur plusieurs entrées arbitraires",
+      "Un schéma extensible fondé sur des classes d'objets et des attributs",
+      "Des jointures entre tables comme en SQL",
+      "Une organisation hiérarchique optimisée pour la lecture"
+     ],
+     "bonnes": [
+      1,
+      3
+     ],
+     "explication": "Schéma extensible (classes d'objets et attributs) et organisation hiérarchique optimisée pour la lecture. Un annuaire LDAP est structuré en arbre (DIT) selon un schéma typé et privilégie la rapidité de lecture/recherche."
+    },
+    {
+     "id": "09-15",
+     "numero": 15,
+     "enonce": "Dans une topologie fournisseur → consommateur, un client envoie une écriture au consommateur. Que se passe-t-il normalement ?",
+     "options": [
+      "Elle est appliquée localement et perdue à la prochaine synchronisation",
+      "Elle est refusée ou renvoyée vers le fournisseur par un referral ( olcUpdateRef ), mais pas appliquée localement",
+      "Elle est appliquée localement puis propagée vers le fournisseur",
+      "Le consommateur devient automatiquement le nouveau fournisseur"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Elle est refusée ou renvoyée vers le fournisseur par un referral (olcUpdateRef), mais pas appliquée localement. Un nœud consommateur en réplication simple ne traite pas directement les écritures locales : il les refuse ou renvoie un referral."
+    },
+    {
+     "id": "09-16",
+     "numero": 16,
+     "enonce": "Le serveur est installé, mais un poste client sur le même point d'accès Wi-Fi n'atteint pas l'annuaire. Quelles causes sont plausibles ?",
+     "options": [
+      "Le port 80 est fermé sur le serveur",
+      "L'isolation des clients (AP isolation) est activée sur le point d'accès",
+      "slapd n'écoute que sur 127.0.0.1",
+      "Le pare-feu du serveur n'ouvre pas les ports 389 et 636"
+     ],
+     "bonnes": [
+      1,
+      2,
+      3
+     ],
+     "explication": "AP isolation activée, écoute limitée à 127.0.0.1, ou ports 389/636 bloqués par le pare-feu. L'isolation Wi-Fi, l'écoute uniquement sur loopback ou un blocage pare- feu empêchent l'accès distant à slapd."
+    },
+    {
+     "id": "09-17",
+     "numero": 17,
+     "enonce": "Le certificat du serveur contient les noms ldap.enspy.local , localhost et 127.0.0.1 (SAN). Depuis un poste distant, que donne ldapsearch -ZZ -H ldap://10.0.2.5 ( 10.0.2.5 adresse du serveur) ?",
+     "options": [
+      "Un succès, mais sans chiffrement",
+      "Un échec : l'adresse utilisée ne figure pas dans le certificat, la vérification du nom échoue",
+      "Un échec uniquement parce que le port 636 est fermé",
+      "Un succès, car le client fait confiance à la CA"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La vérification d'identité du serveur TLS échoue si l'IP 10.0.2.5 n'est pas présente dans les SAN du certificat."
+    },
+    {
+     "id": "09-18",
+     "numero": 18,
+     "enonce": "Dans une clause by , quelle est la différence entre dn.subtree=\"ou=people,dc=enspy,dc=local\" et dn.children=\"ou=people,dc=enspy,dc=local\" ?",
+     "options": [
+      "Il n'y a aucune différence, ce sont des synonymes",
+      "subtree inclut l'entrée ou=people elle-même et tous ses descendants ; children ne désigne que les descendants",
+      "subtree ne désigne que les enfants directs ; children désigne tous les descendants",
+      "subtree s'applique aux groupes, children aux utilisateurs"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "dn.subtree englobe la base indiquée et tout son sous- arbre, tandis que dn.children cible uniquement les entrées situées sous elle."
+    },
+    {
+     "id": "09-19",
+     "numero": 19,
+     "enonce": "Un utilisateur obtient « Invalid credentials (49) » alors qu'il pense saisir le bon mot de passe. Quelles causes sont possibles ?",
+     "options": [
+      "Le certificat du serveur a expiré",
+      "Le DN utilisé pour le bind est incorrect (OpenLDAP répond aussi 49 pour un DN inexistant)",
+      "Son compte est verrouillé par ppolicy",
+      "Son entrée ne contient aucun attribut userPassword"
+     ],
+     "bonnes": [
+      1,
+      2,
+      3
+     ],
+     "explication": "DN incorrect (ou inexistant), compte verrouillé par ppolicy, ou absence d'attribut userPassword. OpenLDAP renvoie le code 49 (Invalid credentials) dans plusieurs situations d'échec d'authentification ou de compte non valide."
+    },
+    {
+     "id": "09-20",
+     "numero": 20,
+     "enonce": "Deux utilisateurs choisissent exactement le même mot de passe, stocké au format {SSHA} . Que peut-on dire des valeurs userPassword enregistrées ?",
+     "options": [
+      "Elles sont différentes, car un sel aléatoire est ajouté avant le hachage",
+      "Elles sont réversibles avec la clé du serveur",
+      "Connaître l'une des deux valeurs ne permet pas de déduire directement l'autre",
+      "Elles sont identiques, puisque le mot de passe est identique"
+     ],
+     "bonnes": [
+      0,
+      2
+     ],
+     "explication": "Valeurs différentes grâce au sel aléatoire, et impossible de déduire directement l'une à partir de l'autre. Le format {SSHA} (Salted SHA) associe un sel aléatoire unique à chaque hachage, rendant deux mots de passe identiques visuellement distincts."
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "titre": "OpenVAS — Analyse de vulnérabilités",
+   "titre_court": "OpenVAS (Analyse de vulnérabilités)",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "10-01",
+     "numero": 1,
+     "enonce": "Que signifie l'acronyme OpenVAS ?",
+     "options": [
+      "Open Virtual Access Server",
+      "Open Vulnerability Assessment System",
+      "Open Virus Analysis Software",
+      "Open Vulnerability Attack Simulator"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "OpenVAS désigne l'Open Vulnerability Assessment System, composant central d'analyse de vulnérabilités de Greenbone."
+    },
+    {
+     "id": "10-02",
+     "numero": 2,
+     "enonce": "Quels sont les trois principes fondamentaux de la sécurité réseau, connus sous le nom de triade CIA ?",
+     "options": [
+      "Confidentialité, Intégrité, Disponibilité",
+      "Contrôle, Identification, Authentification",
+      "Confidentialité, Identification, Accessibilité",
+      "Chiffrement, Intégrité, Authenticité"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La triade CIA (Confidentiality, Integrity, Availability) résume les trois propriétés essentielles de la sécurité de l'information."
+    },
+    {
+     "id": "10-03",
+     "numero": 3,
+     "enonce": "Quel standard attribue à une vulnérabilité une note de sévérité de 0,0 à 10,0 ?",
+     "options": [
+      "CVE",
+      "CPE",
+      "CVSS",
+      "NVT"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le Common Vulnerability Scoring System (CVSS) évalue la gravité d'une vulnérabilité sur une échelle de 0,0 à 10,0."
+    },
+    {
+     "id": "10-04",
+     "numero": 4,
+     "enonce": "Sous quel type de licence OpenVAS est-il distribué ?",
+     "options": [
+      "Licence propriétaire, réservée aux clients de Tenable",
+      "Licence commerciale par abonnement annuel",
+      "Licence shareware limitée à 30 jours d'essai",
+      "Licence libre GPL (open source)"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "OpenVAS est distribué sous licence libre GPL."
+    },
+    {
+     "id": "10-05",
+     "numero": 5,
+     "enonce": "De quel logiciel OpenVAS est-il issu (par fork) après la fermeture de son code source en 2005 ?",
+     "options": [
+      "Nmap",
+      "Nessus",
+      "Metasploit",
+      "Wireshark"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "OpenVAS est issu d'un fork de Nessus lorsque ce dernier est passé sous licence propriétaire en 2005."
+    },
+    {
+     "id": "10-06",
+     "numero": 6,
+     "enonce": "Une faille a un score CVSS (version 3) de 7,5. Quel est son niveau de sévérité ?",
+     "options": [
+      "Faible (Low)",
+      "Moyen (Medium)",
+      "Élevé (High)",
+      "Critique (Critical)"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Dans l'échelle qualitative CVSS v3, un score compris entre 7,0 et 8,9 correspond à la sévérité Élevée (High)."
+    },
+    {
+     "id": "10-07",
+     "numero": 7,
+     "enonce": "Dans l'architecture de GVM, quel est le rôle du composant gvmd ?",
+     "options": [
+      "Gestionnaire central : il orchestre les tâches, gère les utilisateurs et stocke les rapports",
+      "Moteur de scan qui exécute les NVT contre les cibles",
+      "Interface web par laquelle l'utilisateur pilote l'outil",
+      "Base de données temporaire des données du scan en cours"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "gvmd (Greenbone Vulnerability Manager daemon) coordonne les scans, la base de gestion et les résultats."
+    },
+    {
+     "id": "10-08",
+     "numero": 8,
+     "enonce": "Quel protocole est utilisé entre le gestionnaire gvmd et le scanner ospd-openvas ?",
+     "options": [
+      "GMP (Greenbone Management Protocol)",
+      "SMTP",
+      "Rsync",
+      "OSP (Open Scanner Protocol)"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "La communication entre gvmd et le démon scanner ospd-openvas s'effectue via le protocole OSP."
+    },
+    {
+     "id": "10-09",
+     "numero": 9,
+     "enonce": "Quel est l'usage du profil de scan « Full and fast » ?",
+     "options": [
+      "Détecter uniquement les hôtes actifs, sans chercher de vulnérabilités",
+      "Exécuter une batterie complète de tests conçue pour être « sûre », avec un bon compromis entre couverture et durée",
+      "Lister seulement les ports ouverts",
+      "Réaliser une analyse exhaustive, plus lente mais plus complète que tous les autres profils"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le profil Full and fast lance un large ensemble de NVT sans tests jugés trop intrusifs ou excessivement longs."
+    },
+    {
+     "id": "10-10",
+     "numero": 10,
+     "enonce": "Quelle est la différence entre une note (Note) et une correction (Override) dans OpenVAS ?",
+     "options": [
+      "La note supprime définitivement un résultat, l'override ajoute seulement un commentaire",
+      "Les deux modifient la gravité d'un résultat, mais la note est réservée à l'administrateur",
+      "La note ajoute un commentaire sans changer la gravité, tandis que l'override peut modifier la gravité (par exemple marquer un faux positif)",
+      "La note s'applique aux hôtes, l'override uniquement aux ports"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Une Note annote un résultat à titre informatif, alors qu'un Override permet d'ajuster la sévérité affichée (y compris Log / faux positif)."
+    },
+    {
+     "id": "10-11",
+     "numero": 11,
+     "enonce": "Dans la fenêtre New Task, quelle est la valeur par défaut du paramètre Min QoD, et quel est son effet ?",
+     "options": [
+      "50 % : les résultats dont la certitude de détection est inférieure à ce seuil sont affichés en gris",
+      "70 % : un résultat dont la certitude de détection est inférieure à ce seuil n'est pas retenu, ce qui limite les faux positifs",
+      "30 % : seules les détections par simple lecture de bannière sont conservées",
+      "99 % : seuls les résultats confirmés par un test d'exploitation sont affichés"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Min QoD (Quality of Detection) filtre les résultats selon leur niveau de fiabilité/certitude pour réduire le bruit."
+    },
+    {
+     "id": "10-12",
+     "numero": 12,
+     "enonce": "Dans la simulation 1 (Apache 2.4.52 obsolète sur la machine analyseur), quelle affirmation est exacte ?",
+     "options": [
+      "Les deux scans ont détecté le logiciel obsolète, mais le scan non authentifié a été plus rapide",
+      "Le scan non authentifié a relevé plus de résultats que le scan authentifié",
+      "Le scan authentifié a duré 7 minutes contre 26 minutes pour le scan non authentifié",
+      "Le scan authentifié a relevé 299 résultats dont 30 critiques et 83 élevés, alors que le scan non authentifié n'en a relevé aucun critique ni élevé"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "L'accès authentifié au système permet d'inspecter les paquets et configurations internes invisibles depuis le réseau externe."
+    },
+    {
+     "id": "10-13",
+     "numero": 13,
+     "enonce": "Dans la simulation 3, trois machines du réseau ont chacune un compte SSH différent. Comment réaliser un scan authentifié de toutes ces machines ?",
+     "options": [
+      "Créer des cibles distinctes, chacune avec son propre identifiant, car une cible n'accepte qu'un seul identifiant par type",
+      "Associer les trois identifiants SSH à une seule cible, qui les essaiera tour à tour",
+      "Utiliser le compte admin d'OpenVAS comme identifiant SSH sur les trois machines",
+      "Se contenter du scan non authentifié, car l'authentification est impossible sur un réseau"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Chaque définition de cible associe un jeu d'identifiants donné ; des comptes distincts impliquent donc des cibles dédiées."
+    },
+    {
+     "id": "10-14",
+     "numero": 14,
+     "enonce": "Un éditeur a décidé de ne pas corriger une vulnérabilité parce que son produit est en fin de vie. Quel type de solution OpenVAS indique-t-il, et que faut-il faire ?",
+     "options": [
+      "Workaround : désactiver temporairement une fonctionnalité",
+      "Mitigation : bloquer le port concerné et ne rien changer d'autre",
+      "WillNotFix : la seule solution durable est de migrer vers un produit ou une version supportée",
+      "VendorFix : appliquer simplement la mise à jour de l'éditeur"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Lorsqu'aucun correctif n'est prévu par l'éditeur (fin de vie), le remplacement ou la montée de version supportée est nécessaire."
+    },
+    {
+     "id": "10-15",
+     "numero": 15,
+     "enonce": "Selon l'étude comparative citée dans le rapport entre OpenVAS et Nessus, quelle part des CVE n'apparaît que dans OpenVAS ?",
+     "options": [
+      "11,72 %",
+      "32,75 %",
+      "44,02 %",
+      "55,98 %"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "C'est la proportion spécifique aux CVE détectées uniquement par OpenVAS dans l'étude citée."
+    },
+    {
+     "id": "10-16",
+     "numero": 16,
+     "enonce": "Sur une installation Linux ou Kali, à quelle adresse accède-t-on à l'interface web GSA ?",
+     "options": [
+      "https://127.0.0.1:443",
+      "http://127.0.0.1:8080",
+      "https://127.0.0.1:9392",
+      "ssh://127.0.0.1:22"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "L'interface web GSA (Greenbone Security Assistant) écoute par défaut en HTTPS sur le port 9392."
+    },
+    {
+     "id": "10-17",
+     "numero": 17,
+     "enonce": "Parmi les éléments suivants, lequel un scan non authentifié ne peut généralement pas détecter ?",
+     "options": [
+      "Un paquet logiciel obsolète installé qui n'écoute sur aucun port",
+      "Un port ouvert sur la machine cible",
+      "Un pare-feu mal configuré",
+      "Une version de service affichée dans une bannière"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Sans authentification locale, un scanner réseau ne voit pas les paquets installés inactifs ou non exposés sur le réseau."
+    },
+    {
+     "id": "10-18",
+     "numero": 18,
+     "enonce": "Pourquoi choisit-on le test de disponibilité « Consider Alive » dans la simulation 3 ?",
+     "options": [
+      "Pour accélérer le scan authentifié en sautant l'étape SSH",
+      "Parce que le protocole ARP ne fonctionne pas sur un réseau Wi-Fi",
+      "Pour forcer OpenVAS à utiliser le profil Host Discovery",
+      "Parce que le pare-feu de certains appareils bloque le ping par défaut"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Consider Alive évite qu'un hôte bloquant les requêtes ICMP/ping soit ignoré lors de la phase de découverte."
+    },
+    {
+     "id": "10-19",
+     "numero": 19,
+     "enonce": "Dans l'organisation actuelle de Greenbone, que désigne précisément le nom « OpenVAS » ?",
+     "options": [
+      "La suite complète, y compris l'interface web et les flux de données",
+      "Uniquement le moteur de scan, la suite complète s'appelant GVM",
+      "Le gestionnaire central, à la place de gvmd",
+      "La société éditrice, à la place de Greenbone Networks"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "OpenVAS désigne le moteur d'analyse de vulnérabilités intégré à la suite globale Greenbone Vulnerability Management (GVM)."
+    },
+    {
+     "id": "10-20",
+     "numero": 20,
+     "enonce": "Sur l'installation du rapport (190 429 NVT), quelle classe de gravité est la plus nombreuse ?",
+     "options": [
+      "High (élevée), avec 73 383 NVT",
+      "Medium (moyenne), avec 72 249 NVT",
+      "Critical (critique), avec 35 315 NVT",
+      "Log (information), avec 5 263 NVT"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La catégorie High regroupe le plus grand nombre de tests (73 383 NVT) dans les chiffres relevés du rapport."
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "titre": "pfSense",
+   "titre_court": "pfSense",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "11-01",
+     "numero": 1,
+     "enonce": "pfSense est :",
+     "options": [
+      "une application à installer sous Windows",
+      "un switch manageable",
+      "une distribution basée sur FreeBSD faisant office de pare-feu et de routeur",
+      "un antivirus réseau"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "pfSense est un système pare-feu/routeur open source bâti sur FreeBSD."
+    },
+    {
+     "id": "11-02",
+     "numero": 2,
+     "enonce": "Dans « pfSense », les lettres « pf » signifient :",
+     "options": [
+      "Packet Filter",
+      "Port Forwarding",
+      "Private Firewall",
+      "Public Filter"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "« pf » signifie Packet Filter, le moteur de filtrage et de translation d'adresses."
+    },
+    {
+     "id": "11-03",
+     "numero": 3,
+     "enonce": "Le moteur de filtrage pf provient à l'origine de :",
+     "options": [
+      "Linux",
+      "Windows Server",
+      "macOS",
+      "OpenBSD"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Packet Filter (pf) a été développé à l'origine pour OpenBSD."
+    },
+    {
+     "id": "11-04",
+     "numero": 4,
+     "enonce": "L'édition libre et gratuite de pfSense s'appelle :",
+     "options": [
+      "pfSense Plus",
+      "pfSense CE",
+      "pfSense Pro",
+      "pfSense Lite"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "pfSense CE (Community Edition) est l'édition communautaire gratuite."
+    },
+    {
+     "id": "11-05",
+     "numero": 5,
+     "enonce": "Toute la configuration de pfSense est enregistrée dans le fichier :",
+     "options": [
+      "config.xml",
+      "/etc/pf.conf",
+      "settings.ini",
+      "rules.json"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'ensemble de la configuration de pfSense est centralisé dans le fichier XML config.xml."
+    },
+    {
+     "id": "11-06",
+     "numero": 6,
+     "enonce": "Pour servir de passerelle entre un LAN et Internet, pfSense a besoin au minimum :",
+     "options": [
+      "d'une seule carte réseau",
+      "de deux interfaces (WAN et LAN)",
+      "de quatre cartes réseau",
+      "d'une carte Wi-Fi"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Il faut au minimum une interface côté réseau externe (WAN) et une interface côté réseau local (LAN)."
+    },
+    {
+     "id": "11-07",
+     "numero": 7,
+     "enonce": "Sous VMware, une carte réseau Intel émulée apparaît dans pfSense sous le nom :",
+     "options": [
+      "eth0",
+      "wlan0",
+      "enp0s3",
+      "em0"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Sous FreeBSD/pfSense, les interfaces Intel émulées (e1000) apparaissent sous le préfixe em (em0, em1…)."
+    },
+    {
+     "id": "11-08",
+     "numero": 8,
+     "enonce": "Le principe fondamental du pare-feu pfSense est :",
+     "options": [
+      "tout est autorisé sauf ce qui est interdit",
+      "seul le WAN est filtré",
+      "seul le trafic web est filtré",
+      "tout ce qui n'est pas explicitement autorisé est bloqué"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "pfSense applique une politique par défaut restrictive (refus implicite de tout trafic non autorisé)."
+    },
+    {
+     "id": "11-09",
+     "numero": 9,
+     "enonce": "Un pare-feu à états :",
+     "options": [
+      "juge chaque paquet indépendamment",
+      "mémorise les connexions et autorise automatiquement leur trafic de retour",
+      "ne filtre que le protocole UDP",
+      "fonctionne sans règles"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Un pare-feu à états (stateful) suit les sessions actives dans sa table d'états et laisse passer les réponses légitimes."
+    },
+    {
+     "id": "11-10",
+     "numero": 10,
+     "enonce": "Avec un pare-feu sans état, autoriser la navigation web nécessite :",
+     "options": [
+      "une seule règle",
+      "aucune règle",
+      "une règle pour l'aller et une pour le retour",
+      "une règle de NAT"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Sans suivi d'état, chaque sens de circulation doit être explicitement autorisé par des règles distinctes."
+    },
+    {
+     "id": "11-11",
+     "numero": 11,
+     "enonce": "Les règles de l'onglet LAN s'appliquent au trafic :",
+     "options": [
+      "entrant dans pfSense par l'interface LAN",
+      "sortant de pfSense vers le LAN",
+      "venant d'Internet",
+      "échangé entre deux VLAN uniquement"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Les règles d'interface dans pfSense filtrent le trafic entrant (inbound) sur l'interface sélectionnée."
+    },
+    {
+     "id": "11-12",
+     "numero": 12,
+     "enonce": "Lorsque plusieurs règles correspondent à un paquet, pfSense applique :",
+     "options": [
+      "la dernière de la liste",
+      "la plus restrictive",
+      "la première, en lisant de haut en bas",
+      "toutes à la fois"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "L'évaluation des règles s'effectue séquentiellement de haut en bas (sauf action particulière comme quick/match selon le cas) ; la première règle correspondante s'applique."
+    },
+    {
+     "id": "11-13",
+     "numero": 13,
+     "enonce": "Une règle « Block 10.0.10.25 → any » placée sous « Pass LAN net → any » :",
+     "options": [
+      "bloque bien ce poste",
+      "n'a aucun effet sur ce poste",
+      "bloque tout le LAN",
+      "provoque une erreur de configuration"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Placée après une règle autorisant déjà tout le réseau LAN (LAN net → any), la règle de blocage ne sera jamais atteinte pour ce trafic."
+    },
+    {
+     "id": "11-14",
+     "numero": 14,
+     "enonce": "Sans aucune règle ajoutée, l'onglet WAN :",
+     "options": [
+      "autorise tout le trafic",
+      "n'existe pas",
+      "autorise seulement le web",
+      "bloque tout le trafic entrant non sollicité"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Par défaut, aucune règle n'autorise l'accès entrant depuis le WAN vers le pare-feu ou le LAN."
+    },
+    {
+     "id": "11-15",
+     "numero": 15,
+     "enonce": "La règle « Anti-Lockout » sert à :",
+     "options": [
+      "bloquer les attaques par force brute",
+      "garantir l'accès à l'interface web depuis le LAN",
+      "chiffrer le trafic du LAN",
+      "limiter le débit"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La règle Anti-Lockout protège l'administrateur contre un blocage accidentel de l'accès à l'interface d'administration depuis le LAN."
+    },
+    {
+     "id": "11-16",
+     "numero": 16,
+     "enonce": "La différence entre les actions Block et Reject est :",
+     "options": [
+      "Reject jette le paquet en silence",
+      "Block renvoie un message d'erreur",
+      "Block jette en silence, Reject répond immédiatement à l'émetteur",
+      "il n'y en a aucune"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Block abandonne le paquet silencieusement, tandis que Reject renvoie un refus (ex. TCP RST ou ICMP unreachable)."
+    },
+    {
+     "id": "11-17",
+     "numero": 17,
+     "enonce": "Un alias dans pfSense est :",
+     "options": [
+      "un nom regroupant plusieurs adresses, réseaux ou ports",
+      "un compte administrateur",
+      "une interface virtuelle",
+      "une sauvegarde de la configuration"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Un alias regroupe des IP, sous-réseaux, noms de domaine ou ports sous un nom unique réutilisable dans les règles."
+    },
+    {
+     "id": "11-18",
+     "numero": 18,
+     "enonce": "Après l'ajout d'une règle de blocage, un utilisateur continue de regarder sa vidéo. La cause est :",
+     "options": [
+      "une règle mal écrite",
+      "un problème de DNS",
+      "un problème de NAT",
+      "l'état de sa connexion existait déjà"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Un pare-feu à états laisse passer les paquets appartenant à une session déjà établie tant que l'état n'est pas supprimé ou expiré."
+    },
+    {
+     "id": "11-19",
+     "numero": 19,
+     "enonce": "Pour supprimer uniquement les connexions d'un poste, on utilise :",
+     "options": [
+      "Reset States",
+      "un redémarrage de pfSense",
+      "Diagnostics → States, filtre sur son IP, puis Kill States",
+      "la suppression de la règle"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Cela permet de purger uniquement les états correspondant à l'adresse IP visée sans couper tout le pare-feu."
+    },
+    {
+     "id": "11-20",
+     "numero": 20,
+     "enonce": "Dans la table d'états, ESTABLISHED:ESTABLISHED indique :",
+     "options": [
+      "une connexion TCP active dans les deux sens",
+      "une connexion refusée",
+      "une requête UDP sans réponse",
+      "une connexion en cours de fermeture"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "ESTABLISHED:ESTABLISHED indique que la session TCP est établie pour l'aller et pour le retour."
+    },
+    {
+     "id": "11-21",
+     "numero": 21,
+     "enonce": "Le NAT sortant consiste à :",
+     "options": [
+      "rediriger un port vers un serveur interne",
+      "remplacer l'adresse privée des postes par l'adresse WAN",
+      "chiffrer le trafic sortant",
+      "bloquer le trafic sortant"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le NAT sortant (SNAT/masquerade) substitue l'adresse IP privée source par l'adresse IP publique/WAN."
+    },
+    {
+     "id": "11-22",
+     "numero": 22,
+     "enonce": "Le PAT permet à plusieurs postes de partager une adresse publique en modifiant aussi :",
+     "options": [
+      "l'adresse MAC",
+      "le TTL",
+      "le port source",
+      "le numéro de VLAN"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le PAT (Port Address Translation) associe une même adresse publique à plusieurs postes en distinguant les ports sources."
+    },
+    {
+     "id": "11-23",
+     "numero": 23,
+     "enonce": "Le mode par défaut du NAT sortant dans pfSense est :",
+     "options": [
+      "Manual",
+      "Hybrid",
+      "Disabled",
+      "Automatic"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Par défaut, pfSense génère automatiquement les règles de NAT sortant (mode Automatic)."
+    },
+    {
+     "id": "11-24",
+     "numero": 24,
+     "enonce": "Une redirection de port (Port Forward) sert à :",
+     "options": [
+      "publier un serveur interne pour qu'il soit joignable depuis Internet",
+      "bloquer un port",
+      "donner Internet au LAN",
+      "créer un VLAN"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La redirection de port (DNAT / Port Forward) dirige un port externe vers un service hébergé sur le réseau privé."
+    },
+    {
+     "id": "11-25",
+     "numero": 25,
+     "enonce": "La règle WAN associée à une redirection de port vise l'adresse privée du serveur parce que :",
+     "options": [
+      "c'est une erreur de pfSense",
+      "le NAT est appliqué avant le filtrage",
+      "l'adresse publique change sans cesse",
+      "c'est obligatoire en IPv6"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La translation de destination modifie l'adresse cible avant l'évaluation de la règle de filtrage entrante."
+    },
+    {
+     "id": "11-26",
+     "numero": 26,
+     "enonce": "Laquelle de ces plages est une plage privée (RFC 1918) ?",
+     "options": [
+      "8.8.0.0/16",
+      "41.202.0.0/16",
+      "10.0.0.0/8",
+      "100.0.0.0/8"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "10.0.0.0/8 fait partie des blocs d'adresses IPv4 privées définis par la RFC 1918."
+    },
+    {
+     "id": "11-27",
+     "numero": 27,
+     "enonce": "Un VLAN est :",
+     "options": [
+      "un VPN local",
+      "un réseau local logique créé sur un même switch physique",
+      "un type de câble",
+      "une adresse IP réservée"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Un VLAN (Virtual LAN) segmente logiquement le niveau liaison/réseau en domaines de broadcast distincts."
+    },
+    {
+     "id": "11-28",
+     "numero": 28,
+     "enonce": "La norme qui ajoute une étiquette de VLAN aux trames Ethernet est :",
+     "options": [
+      "IEEE 802.11",
+      "IEEE 802.3af",
+      "IEEE 802.1Q",
+      "IEEE 802.1X"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "La norme IEEE 802.1Q définit l'étiquetage (tagging) des trames Ethernet pour transporter plusieurs VLAN."
+    },
+    {
+     "id": "11-29",
+     "numero": 29,
+     "enonce": "Un port « trunk » d'un switch :",
+     "options": [
+      "transporte plusieurs VLAN étiquetés sur un seul câble",
+      "appartient à un seul VLAN",
+      "est toujours désactivé",
+      "est réservé au Wi-Fi"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Un lien trunk véhicule le trafic de plusieurs VLAN marqués 802.1Q entre équipements réseau."
+    },
+    {
+     "id": "11-30",
+     "numero": 30,
+     "enonce": "Les postes d'un VLAN qui vient d'être créé dans pfSense ne joignent rien. La cause la plus probable est :",
+     "options": [
+      "un switch défectueux",
+      "un problème d'IPv6",
+      "un serveur DNS en panne",
+      "l'onglet de règles de ce VLAN est vide, donc tout est bloqué"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Chaque nouvelle interface/VLAN dispose par défaut d'aucune règle d'autorisation, ce qui bloque tout trafic entrant."
+    },
+    {
+     "id": "11-31",
+     "numero": 31,
+     "enonce": "Le résolveur DNS activé par défaut dans pfSense repose sur :",
+     "options": [
+      "BIND",
+      "dnsmasq",
+      "Kea",
+      "Unbound"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Le service DNS Resolver activé par défaut dans pfSense repose sur Unbound."
+    },
+    {
+     "id": "11-32",
+     "numero": 32,
+     "enonce": "Un « Static Mapping » du serveur DHCP permet :",
+     "options": [
+      "d'attribuer toujours la même IP à une machine selon son adresse MAC",
+      "de bloquer une machine",
+      "de changer la passerelle du LAN",
+      "de créer un VLAN"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Le Static Mapping (bail statique DHCP) réserve une adresse IP fixe à une adresse MAC donnée."
+    },
+    {
+     "id": "11-33",
+     "numero": 33,
+     "enonce": "Un « Host Override » du DNS Resolver permet :",
+     "options": [
+      "de bloquer un domaine",
+      "de faire pointer un nom choisi vers une adresse interne",
+      "de changer le DNS du WAN",
+      "de chiffrer les requêtes DNS"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Un Host Override permet de définir une résolution DNS locale personnalisée vers l'adresse souhaitée."
+    },
+    {
+     "id": "11-34",
+     "numero": 34,
+     "enonce": "Le VPN le plus utilisé pour l'accès distant, sur le port UDP 1194 par défaut, est :",
+     "options": [
+      "IPsec",
+      "WireGuard",
+      "OpenVPN",
+      "PPTP"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "OpenVPN utilise historiquement le port UDP 1194 par défaut pour l'accès distant."
+    },
+    {
+     "id": "11-35",
+     "numero": 35,
+     "enonce": "Un portail captif :",
+     "options": [
+      "cache le trafic web",
+      "est un type de VPN",
+      "bloque tout le WAN",
+      "impose une page d'authentification avant l'accès à Internet"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Un portail captif intercepte la navigation initiale afin d'exiger une authentification ou l'acceptation de conditions."
+    },
+    {
+     "id": "11-36",
+     "numero": 36,
+     "enonce": "Pour bloquer efficacement YouTube sur le LAN, on préfère :",
+     "options": [
+      "bloquer les adresses IP de YouTube",
+      "filtrer le nom de domaine par le DNS et interdire les DNS externes",
+      "bloquer le port 80",
+      "désactiver le NAT"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Filtrer le domaine via le résolveur local tout en empêchant le contournement vers des résolveurs DNS externes est plus fiable que de bloquer des IP changeantes."
+    },
+    {
+     "id": "11-37",
+     "numero": 37,
+     "enonce": "La directive local-zone: \"youtube.com\" always_nxdomain fait répondre au résolveur :",
+     "options": [
+      "NXDOMAIN (domaine inexistant)",
+      "SERVFAIL",
+      "l'adresse de pfSense",
+      "rien (délai dépassé)"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La zone locale always_nxdomain fait répondre NXDOMAIN pour le domaine ciblé et ses sous-domaines."
+    },
+    {
+     "id": "11-38",
+     "numero": 38,
+     "enonce": "Le DNS over TLS (DoT) utilise le port :",
+     "options": [
+      "53",
+      "443",
+      "853",
+      "8080"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "DNS over TLS (DoT) utilise par défaut le port TCP 853."
+    },
+    {
+     "id": "11-39",
+     "numero": 39,
+     "enonce": "Le résolveur renvoie SERVFAIL pour tous les domaines et l'heure de pfSense est fausse. La cause est :",
+     "options": [
+      "un câble débranché",
+      "l'échec de la validation DNSSEC",
+      "une erreur de NAT",
+      "un VLAN mal configuré"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La validation cryptographique DNSSEC dépend d'une horloge système exacte ; une date/heure incorrecte provoque des échecs de validation (SERVFAIL)."
+    },
+    {
+     "id": "11-40",
+     "numero": 40,
+     "enonce": "Dans VMware, le mode réseau qui relie la VM directement au réseau physique de la box est :",
+     "options": [
+      "Host-only",
+      "NAT",
+      "Bridged",
+      "LAN Segment"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le mode Bridged (pont) connecte la machine virtuelle directement sur le réseau physique de l'hôte."
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "titre": "PRTG Network Monitor",
+   "titre_court": "PRTG Network Monitor",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "12-01",
+     "numero": 1,
+     "enonce": "Que signifie l'acronyme PRTG ?",
+     "options": [
+      "Protocol Routing Traffic Gateway",
+      "Paessler Router Traffic Grapher",
+      "Paessler Remote Telemetry Gateway",
+      "Performance Reporting & Traffic Grapher"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "PRTG signifie à l'origine Paessler Router Traffic Grapher."
+    },
+    {
+     "id": "12-02",
+     "numero": 2,
+     "enonce": "Quel éditeur publie PRTG, et dans quelle ville est-il établi ?",
+     "options": [
+      "Zabbix LLC, à Riga",
+      "Paessler, à Munich",
+      "Paessler, à Nuremberg",
+      "SolarWinds, à Austin"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "L'éditeur Paessler est basé à Nuremberg, en Allemagne."
+    },
+    {
+     "id": "12-03",
+     "numero": 3,
+     "enonce": "Quand la version 1.0 de PRTG a-t-elle été publiée ?",
+     "options": [
+      "En 1995",
+      "Le 29 mai 2003",
+      "À l'été 2008",
+      "En 2017"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La version 1.0 de PRTG a été publiée le 29 mai 2003."
+    },
+    {
+     "id": "12-04",
+     "numero": 4,
+     "enonce": "Sur quel système d'exploitation le serveur central (core server) de PRTG s'exécute-t-il ?",
+     "options": [
+      "Linux uniquement",
+      "Windows uniquement",
+      "Windows, Linux ou macOS au choix",
+      "Dans un conteneur Docker uniquement"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le serveur central (Core Server) de PRTG s'exécute sous Windows."
+    },
+    {
+     "id": "12-05",
+     "numero": 5,
+     "enonce": "Quel est l'avantage pratique du fait que la connexion entre une sonde distante et le serveur central soit initiée par la sonde (en SSL/TLS) ?",
+     "options": [
+      "La sonde n'a pas besoin d'ouvrir de port entrant sur son réseau",
+      "La sonde peut fonctionner sans configuration",
+      "Le trafic SNMP n'a plus besoin d'être chiffré",
+      "Le serveur central peut interroger directement les équipements distants"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'initiation sortante en SSL/TLS depuis la sonde vers le serveur central facilite la traversée des pare-feu et du NAT."
+    },
+    {
+     "id": "12-06",
+     "numero": 6,
+     "enonce": "Que fait une sonde lorsqu'elle perd la connexion avec le serveur central ?",
+     "options": [
+      "Elle s'arrête jusqu'au rétablissement de la liaison",
+      "Elle supprime les mesures en attente",
+      "Elle continue à superviser et garde jusqu'à 500 000 mesures en mémoire tampon",
+      "Elle transmet ses mesures à une autre sonde"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "La sonde met en cache les résultats localement lors d'une coupure réseau puis les renvoie dès la reconnexion."
+    },
+    {
+     "id": "12-07",
+     "numero": 7,
+     "enonce": "Par quel intermédiaire la sonde multi-plateformes (Linux) transmet-elle ses résultats au serveur central ?",
+     "options": [
+      "Un serveur de messages NATS",
+      "Un serveur Syslog",
+      "Des traps SNMP",
+      "Un partage de fichiers SMB"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "La sonde multi-plateformes (Linux) communique via une infrastructure de messagerie NATS."
+    },
+    {
+     "id": "12-08",
+     "numero": 8,
+     "enonce": "Quel est le bon ordre de la hiérarchie des objets dans PRTG, du haut vers le bas ?",
+     "options": [
+      "Sonde → Groupe racine → Équipement → Groupe → Canal → Capteur",
+      "Groupe racine → Sonde → Groupe → Équipement → Capteur → Canal",
+      "Groupe racine → Équipement → Sonde → Capteur → Groupe → Canal",
+      "Équipement → Groupe → Sonde → Capteur → Canal → Groupe racine"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "C'est la hiérarchie arborescente standard de PRTG, du niveau le plus haut (Root) jusqu'aux canaux de mesure du capteur."
+    },
+    {
+     "id": "12-09",
+     "numero": 9,
+     "enonce": "Dans PRTG, comment appelle-t-on un flux de données élémentaire à l'intérieur d'un capteur, comme « Traffic In » ou « Traffic Out » ?",
+     "options": [
+      "Une sonde",
+      "Un groupe",
+      "Un canal",
+      "Un déclencheur"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Un capteur peut contenir un ou plusieurs canaux (par exemple trafic entrant et trafic sortant)."
+    },
+    {
+     "id": "12-10",
+     "numero": 10,
+     "enonce": "Combien de capteurs l'édition gratuite (Freeware) de PRTG permet-elle de superviser ?",
+     "options": [
+      "10 capteurs",
+      "100 capteurs, soit environ 10 équipements",
+      "100 équipements",
+      "500 capteurs"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'édition gratuite limite le nombre de capteurs actifs à 100."
+    },
+    {
+     "id": "12-11",
+     "numero": 11,
+     "enonce": "Par défaut, quand un capteur passe-t-il à l'état Down (rouge) ?",
+     "options": [
+      "Dès le premier échec d'une requête",
+      "Après un second échec consécutif",
+      "Après dix minutes sans réponse",
+      "Seulement après une validation manuelle de l'administrateur"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "PRTG vérifie par un nouvel essai avant de confirmer l'état Down afin d'éviter les fausses alertes ponctuelles."
+    },
+    {
+     "id": "12-12",
+     "numero": 12,
+     "enonce": "De quoi l'état Unusual (orange) a-t-il besoin pour être pertinent ?",
+     "options": [
+      "D'au moins quatre semaines de données historiques",
+      "D'un seuil d'avertissement fixé manuellement",
+      "D'une licence Enterprise",
+      "D'un capteur de flux NetFlow"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'analyse comportementale de l'état Unusual repose sur un historique de référence d'au moins quatre semaines."
+    },
+    {
+     "id": "12-13",
+     "numero": 13,
+     "enonce": "Un capteur à l'état Paused compte-t-il dans le nombre de capteurs autorisé par la licence ?",
+     "options": [
+      "Oui, toujours",
+      "Non, il ne compte pas",
+      "Oui, mais seulement dans l'édition Freeware",
+      "Seulement s'il est en pause depuis plus de 30 jours"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Les capteurs mis en pause ne consomment pas de quota de capteurs surveillés."
+    },
+    {
+     "id": "12-14",
+     "numero": 14,
+     "enonce": "Dans une dépendance parent/enfant, que se passe-t-il quand le capteur maître (par exemple le Ping d'un routeur) passe à l'état Down ?",
+     "options": [
+      "Tous les capteurs enfants passent aussi en Down",
+      "Les objets enfants sont automatiquement mis en pause (Paused)",
+      "Les capteurs enfants sont supprimés",
+      "Le routeur est redémarré automatiquement"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Mettre en pause les dépendants évite de générer une cascade d'alarmes inutiles lorsqu'un équipement maître est hors ligne."
+    },
+    {
+     "id": "12-15",
+     "numero": 15,
+     "enonce": "Quel déclencheur le groupe racine porte-t-il par défaut ?",
+     "options": [
+      "Un SMS dès qu'un capteur passe en Warning",
+      "Un e-mail et une notification push si un capteur reste en Down pendant au moins 10 minutes",
+      "Un trap SNMP à chaque changement d'état",
+      "Aucun déclencheur : tout est à configurer"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le groupe racine porte une notification par défaut différée d'au moins 10 minutes d'indisponibilité continue."
+    },
+    {
+     "id": "12-16",
+     "numero": 16,
+     "enonce": "Quelle famille de capteurs a le niveau d'impact « très élevé » sur le serveur ?",
+     "options": [
+      "Les capteurs Ping",
+      "Les capteurs SNMP Traffic",
+      "Les capteurs de flux (NetFlow, IPFIX, sFlow, Packet Sniffer)",
+      "Les capteurs Port TCP"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "L'analyse de flux et de paquets traite un volume élevé de données et sollicite fortement les ressources."
+    },
+    {
+     "id": "12-17",
+     "numero": 17,
+     "enonce": "Pour produire des rapports de conformité SLA à valeur contractuelle, que propose Paessler ?",
+     "options": [
+      "Les rapports natifs, qui suffisent",
+      "Le capteur Sensor Factory",
+      "L'extension distincte PRTG SLA Reporter",
+      "L'application PRTG Desktop"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "PRTG SLA Reporter est dédié aux rapports de disponibilité et de conformité SLA."
+    },
+    {
+     "id": "12-18",
+     "numero": 18,
+     "enonce": "Lors de l'expérience de panne, pourquoi le capteur Ping est-il resté vert alors que la machine cible était injoignable ?",
+     "options": [
+      "La machine cible répondait encore par une autre interface",
+      "L'hôte 192.168.56.1 renvoyait un ICMP « Destination Host Unreachable », compté comme une réponse",
+      "L'intervalle d'analyse était trop long pour détecter la panne",
+      "Le capteur Ping était en pause"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La réception d'un message ICMP d'erreur de la passerelle/hôte peut être interprétée comme une réponse réseau par le test Ping."
+    },
+    {
+     "id": "12-19",
+     "numero": 19,
+     "enonce": "Selon l'analyse FCAPS du rapport, quels domaines PRTG couvre-t-il fortement ?",
+     "options": [
+      "Configuration et Accounting",
+      "Security et Configuration",
+      "Fault et Performance",
+      "Les cinq domaines de façon égale"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "PRTG excelle particulièrement dans la gestion des pannes (Fault) et le suivi des performances (Performance)."
+    },
+    {
+     "id": "12-20",
+     "numero": 20,
+     "enonce": "Quels sont les identifiants par défaut de l'interface web de PRTG, à changer dès la première connexion ?",
+     "options": [
+      "admin / admin",
+      "prtgadmin / prtgadmin",
+      "root / paessler",
+      "administrator / prtg"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Les identifiants initiaux par défaut de PRTG sont prtgadmin / prtgadmin."
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "titre": "redBorder",
+   "titre_court": "redBorder",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "13-01",
+     "numero": 1,
+     "enonce": "redBorder est principalement une plateforme de :",
+     "options": [
+      "sauvegarde de données",
+      "détection et réponse réseau (NDR) et supervision",
+      "virtualisation de serveurs",
+      "gestion de bases de données"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "redBorder combine l'analyse du trafic réseau, la détection/réponse aux menaces (NDR) et la supervision."
+    },
+    {
+     "id": "13-02",
+     "numero": 2,
+     "enonce": "Que signifie le sigle « NDR » ?",
+     "options": [
+      "Network Data Recovery",
+      "Network Detection and Response",
+      "New Data Report",
+      "Node Detection Rule"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "NDR désigne la détection et la réponse sur le trafic réseau."
+    },
+    {
+     "id": "13-03",
+     "numero": 3,
+     "enonce": "Historiquement, redBorder est issu de quel moteur de détection d'intrusion ?",
+     "options": [
+      "Suricata",
+      "Snort",
+      "Zeek",
+      "Nagios"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "redBorder s'est historiquement appuyé sur Snort pour l'inspection et la prévention d'intrusion."
+    },
+    {
+     "id": "13-04",
+     "numero": 4,
+     "enonce": "Sous quelle licence le code de redBorder (manager, IPS) est-il publié ?",
+     "options": [
+      "MIT",
+      "Propriétaire fermé",
+      "AGPL-3.0",
+      "Apache 2.0"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Les briques ouvertes de redBorder (manager, IPS) sont publiées sous licence AGPL-3.0."
+    },
+    {
+     "id": "13-05",
+     "numero": 5,
+     "enonce": "Le modèle « open core » signifie que :",
+     "options": [
+      "tout est payant",
+      "tout est gratuit et sans restriction",
+      "un cœur libre coexiste avec des fonctions payantes",
+      "le code est fermé mais gratuit"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le modèle open core associe des composants open source à des modules ou fonctionnalités commerciales."
+    },
+    {
+     "id": "13-06",
+     "numero": 6,
+     "enonce": "Sur quel système d'exploitation le Manager redBorder a-t-il été installé ?",
+     "options": [
+      "Ubuntu Server",
+      "Windows Server",
+      "Rocky Linux 9",
+      "Debian"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le déploiement du Manager dans le cadre présenté repose sur Rocky Linux 9."
+    },
+    {
+     "id": "13-07",
+     "numero": 7,
+     "enonce": "Quel outil en ligne de commande sert à administrer redBorder ?",
+     "options": [
+      "redctl",
+      "rbcli",
+      "systemctl",
+      "nmcli"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "redctl est l'utilitaire en ligne de commande d'administration de redBorder."
+    },
+    {
+     "id": "13-08",
+     "numero": 8,
+     "enonce": "Quel outil automatise la configuration des machines dans redBorder ?",
+     "options": [
+      "Ansible",
+      "Chef",
+      "Puppet",
+      "Terraform"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'automatisation de configuration dans redBorder s'appuie sur Chef."
+    },
+    {
+     "id": "13-09",
+     "numero": 9,
+     "enonce": "Quel composant transporte les événements entre les briques de redBorder ?",
+     "options": [
+      "Apache Druid",
+      "Apache Kafka",
+      "Chef",
+      "nginx"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Apache Kafka sert de bus de transport d'événements en flux entre les différents composants."
+    },
+    {
+     "id": "13-10",
+     "numero": 10,
+     "enonce": "À quoi sert Apache Druid dans redBorder ?",
+     "options": [
+      "au stockage analytique et aux requêtes des tableaux de bord",
+      "à l'envoi de courriels",
+      "à la capture des paquets",
+      "à l'authentification des utilisateurs"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Apache Druid assure l'ingestion analytique et l'interrogation rapide des données pour les tableaux de bord."
+    },
+    {
+     "id": "13-11",
+     "numero": 11,
+     "enonce": "Le sigle CEP signifie :",
+     "options": [
+      "Central Event Processor",
+      "Complex Event Processing",
+      "Correlation Engine Platform",
+      "Cyber Event Protection"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "CEP désigne le traitement d'événements complexes en temps réel."
+    },
+    {
+     "id": "13-12",
+     "numero": 12,
+     "enonce": "Le moteur CEP de redBorder repose sur la bibliothèque :",
+     "options": [
+      "TensorFlow",
+      "Siddhi",
+      "Snort",
+      "Hadoop"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le moteur CEP de redBorder utilise Siddhi pour traiter et corréler les flux d'événements."
+    },
+    {
+     "id": "13-13",
+     "numero": 13,
+     "enonce": "Une règle de corrélation sert à :",
+     "options": [
+      "chiffrer les communications",
+      "déclencher une alerte quand un motif apparaît dans un flux d'événements",
+      "sauvegarder les journaux",
+      "attribuer des adresses IP"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La corrélation d'événements détecte des séquences, fréquences ou combinaisons significatives dans le flux."
+    },
+    {
+     "id": "13-14",
+     "numero": 14,
+     "enonce": "Quel protocole permet d'interroger à distance l'état d'un équipement réseau ?",
+     "options": [
+      "HTTP",
+      "SMTP",
+      "SNMP",
+      "FTP"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "SNMP est le protocole standard d'interrogation et de supervision des équipements réseau."
+    },
+    {
+     "id": "13-15",
+     "numero": 15,
+     "enonce": "Que signifie le sigle « SNMP » ?",
+     "options": [
+      "Secure Network Mail Protocol",
+      "Simple Network Management Protocol",
+      "System Network Monitoring Platform",
+      "Standard Node Messaging Protocol"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "SNMP signifie Simple Network Management Protocol."
+    },
+    {
+     "id": "13-16",
+     "numero": 16,
+     "enonce": "L'OID ssCpuIdle renvoie :",
+     "options": [
+      "le taux d'utilisation du processeur",
+      "le taux d'inactivité du processeur",
+      "la mémoire libre",
+      "l'espace disque"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "ssCpuIdle indique la part du temps CPU inactive (par opposition à l'utilisation active)."
+    },
+    {
+     "id": "13-17",
+     "numero": 17,
+     "enonce": "Que signifie le sigle « IPS » ?",
+     "options": [
+      "Internet Protocol Service",
+      "Intrusion Prevention System",
+      "Information Processing System",
+      "Internal Packet Scanner"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "IPS signifie Intrusion Prevention System (système de prévention d'intrusion)."
+    },
+    {
+     "id": "13-18",
+     "numero": 18,
+     "enonce": "Pour qu'une sonde redBorder puisse bloquer du trafic, elle doit être :",
+     "options": [
+      "en écoute passive",
+      "placée en coupure (inline) avec le module IPS",
+      "installée sur le Manager",
+      "configurée en SNMP"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Pour bloquer ou interrompre le trafic en transit, la sonde doit être insérée en ligne (inline) et non en simple écoute passive."
+    },
+    {
+     "id": "13-19",
+     "numero": 19,
+     "enonce": "redBorder peut-il arrêter un processus qui surcharge un serveur surveillé ?",
+     "options": [
+      "oui, automatiquement",
+      "oui, via SNMP",
+      "non, son action se limite au niveau réseau",
+      "oui, via Druid"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "redBorder agit sur le trafic et la supervision réseau, sans arrêter directement un processus applicatif interne sur l'hôte."
+    },
+    {
+     "id": "13-20",
+     "numero": 20,
+     "enonce": "Quelle est la différence entre un « capteur » SNMP et une « sonde » réseau ?",
+     "options": [
+      "aucune, ce sont des synonymes",
+      "le capteur capture le trafic, la sonde l'interroge",
+      "le capteur est interrogé (lecture), la sonde capture le trafic",
+      "le capteur bloque, la sonde détecte"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le capteur (agent/MIB SNMP) expose des métriques interrogées par le gestionnaire, tandis que la sonde observe/traite le trafic réseau."
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "titre": "Sécurité des réseaux & Snort",
+   "titre_court": "Snort (Sécurité des réseaux)",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "14-01",
+     "numero": 1,
+     "enonce": "Dans la triade CIA des objectifs fondamentaux de la sécurité des systèmes d'information, à quoi correspond l'intégrité ?",
+     "options": [
+      "Garantir que les informations ne sont accessibles qu'aux personnes autorisées.",
+      "Préserver l'exactitude et la cohérence des données contre toute modification non autorisée.",
+      "Assurer l'accès continu aux services pour les utilisateurs légitimes.",
+      "Conserver la trace de toutes les actions réalisées sur le système."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'intégrité garantit que les données n'ont pas été altérées ou falsifiées de manière illégitime."
+    },
+    {
+     "id": "14-02",
+     "numero": 2,
+     "enonce": "Selon le vocabulaire du risque, comment définit-on une « vulnérabilité » ?",
+     "options": [
+      "Un élément ayant de la valeur pour une organisation et nécessitant une protection.",
+      "Une action entreprise dans le but de compromettre un système.",
+      "Une faiblesse présente dans un système, un logiciel ou une configuration, susceptible d'être exploitée.",
+      "Un programme technique permettant de tirer parti d'une faille."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Une vulnérabilité est une faille ou faiblesse potentielle pouvant être exploitée par une menace."
+    },
+    {
+     "id": "14-03",
+     "numero": 3,
+     "enonce": "Quelle est la différence fondamentale entre un IDS et un IPS ?",
+     "options": [
+      "L'IDS analyse uniquement les journaux système alors que l'IPS analyse le trafic réseau.",
+      "L'IDS fonctionne de manière passive (génération d'alertes) tandis que l'IPS est placé en coupure (actif) et peut bloquer le trafic malveillant.",
+      "L'IDS utilise la détection par anomalies tandis que l'IPS utilise uniquement des signatures.",
+      "L'IDS fonctionne uniquement sur les réseaux sans fil et l'IPS sur les réseaux filaires."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'IDS observe et alerte hors du chemin critique, alors que l'IPS agit en ligne pour bloquer ou rejeter le trafic suspect."
+    },
+    {
+     "id": "14-04",
+     "numero": 4,
+     "enonce": "Lors de l'évaluation d'un système de détection, comment qualifie-t-on une situation où une attaque est réellement présente, mais le système ne déclenche aucune alerte ?",
+     "options": [
+      "Un vrai positif (VP).",
+      "Un faux positif (FP).",
+      "Un vrai négatif (VN).",
+      "Un faux négatif (FN)."
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Un faux négatif correspond à une attaque réelle non détectée par le système."
+    },
+    {
+     "id": "14-05",
+     "numero": 5,
+     "enonce": "Quel indicateur d'évaluation mesure la proportion des alertes déclenchées qui correspondent effectivement à de vraies attaques ?",
+     "options": [
+      "Le taux de détection (Recall ou sensibilité).",
+      "Le taux de faux positifs.",
+      "La précision (Precision).",
+      "Le taux de bonne classification (Accuracy)."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "La précision mesure la proportion de vrais positifs parmi l'ensemble des détections positives émises (VP / (VP + FP))."
+    },
+    {
+     "id": "14-06",
+     "numero": 6,
+     "enonce": "Quel document de 1980 est généralement considéré comme le point de départ historique de la détection d'intrusion ?",
+     "options": [
+      "L'article de Martin Roesch présentant Snort à la conférence LISA.",
+      "Le rapport de James P. Anderson sur l'exploitation des journaux d'audit.",
+      "Le modèle statistique publié par Dorothy Denning pour le projet IDES.",
+      "L'analyse technique du ver Morris par le CERT/CC."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le rapport de James P. Anderson (1980) est un texte fondateur sur la surveillance et la détection d'intrusions à partir des journaux."
+    },
+    {
+     "id": "14-07",
+     "numero": 7,
+     "enonce": "Quelle est la principale limite de la détection par signatures par rapport à la détection par anomalies ?",
+     "options": [
+      "Elle génère un nombre beaucoup plus élevé de faux positifs sur le trafic normal.",
+      "Elle est incapable de détecter des attaques inédites (Zero-Day) dont le motif n'est pas encore enregistré dans sa base.",
+      "Elle nécessite un apprentissage statistique long avant de pouvoir fonctionner.",
+      "Elle ne peut analyser que les en-têtes IP sans inspecter la charge utile."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La détection par signatures repose sur des motifs connus ; elle échoue face à des techniques ou failles inconnues non modélisées."
+    },
+    {
+     "id": "14-08",
+     "numero": 8,
+     "enonce": "Sur un réseau moderne relié par un commutateur (switch), pourquoi le simple passage en mode promiscuité de la carte réseau de Snort ne suffit-il pas à voir tout le trafic ?",
+     "options": [
+      "Parce que le mode promiscuité bloque les trames de diffusion générale (broadcast).",
+      "Parce que le commutateur isole les flux entre les ports grâce à sa table d'adresses MAC (CAM table).",
+      "Parce que la bibliothèque libpcap ne fonctionne qu'avec des concentrateurs (hubs).",
+      "Parce que le mode promiscuité chiffre automatiquement les paquets capturés."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Contrairement à un hub, un switch dirige les trames unicast uniquement vers le port de destination connu."
+    },
+    {
+     "id": "14-09",
+     "numero": 9,
+     "enonce": "Quelle fonctionnalité d'un commutateur administrable permet de dupliquer le trafic d'un port ou d'un VLAN vers la sonde Snort ?",
+     "options": [
+      "Le port miroir (SPAN - Switched Port Analyzer).",
+      "Le protocole STP (Spanning Tree Protocol).",
+      "La translation d'adresses réseau (NAT).",
+      "Le routage inter-VLAN (Router-on-a-Stick)."
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "SPAN (port mirroring) copie le trafic d'un ou plusieurs ports/VLAN vers un port d'analyse connecté à la sonde."
+    },
+    {
+     "id": "14-10",
+     "numero": 10,
+     "enonce": "Quel composant interne de Snort a pour rôle de réassembler les fragments IP et les flux TCP, et de normaliser les protocoles applicatifs pour contrer les techniques d'évasion ?",
+     "options": [
+      "Le décodeur de paquets (Packet Decoder).",
+      "Les préprocesseurs (ou Inspecteurs sous Snort 3).",
+      "Le moteur de détection (Detection Engine).",
+      "Les modules de sortie (Output Plugins)."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Ils réassemblent et normalisent les flux/protocoles afin qu'un attaquant ne puisse pas masquer une charge utile par fragmentation ou encodage."
+    },
+    {
+     "id": "14-11",
+     "numero": 11,
+     "enonce": "Quel algorithme le moteur de détection de Snort utilise-t-il pour rechercher simultanément des centaines de chaînes de caractères dans la charge utile en une seule passe ?",
+     "options": [
+      "L'algorithme de Dijkstra.",
+      "L'algorithme d'Aho-Corasick.",
+      "L'algorithme RSA.",
+      "L'algorithme de Kruskal."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Aho-Corasick permet la recherche simultanée efficace d'un ensemble de motifs textuels/octets dans un flux."
+    },
+    {
+     "id": "14-12",
+     "numero": 12,
+     "enonce": "Dans l'en-tête d'une règle Snort, que signifie l'opérateur de direction <> ?",
+     "options": [
+      "Le trafic est analysé uniquement de la source vers la destination.",
+      "Le trafic est ignoré par le moteur de détection.",
+      "Le trafic est analysé de manière bidirectionnelle (dans les deux sens).",
+      "Le paquet doit être rejeté immédiatement sans journalisation."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "L'opérateur <> indique que la règle s'applique aux paquets allant de la source vers la destination et inversement."
+    },
+    {
+     "id": "14-13",
+     "numero": 13,
+     "enonce": "Quelle action d'une règle Snort, utilisée en mode IPS, bloque le paquet et tente en plus d'envoyer un signal de fermeture de connexion (TCP RST ou ICMP Unreachable) à l'émetteur ?",
+     "options": [
+      "drop",
+      "sdrop",
+      "reject",
+      "pass"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "En mode IPS, reject bloque le paquet et envoie une réponse de réinitialisation/refus (TCP RST ou ICMP port unreachable)."
+    },
+    {
+     "id": "14-14",
+     "numero": 14,
+     "enonce": "Pourquoi Snort utilise-t-il le format binaire Unified2 sur les réseaux à fort trafic ?",
+     "options": [
+      "Pour chiffrer les journaux d'alertes avec une clé publique avant leur stockage.",
+      "Pour écrire très rapidement sur le disque en limitant les entrées/sorties (I/O) et déléguer la mise en forme à un agent tiers (comme Barnyard2 ou Filebeat).",
+      "Pour compresser les règles de détection avant de les charger en mémoire vive.",
+      "Pour convertir automatiquement les alertes en pages web HTML."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Unified2 réduit le coût d'écriture du moteur principal en déléguant le traitement et l'export des alertes à un processus dédié."
+    },
+    {
+     "id": "14-15",
+     "numero": 15,
+     "enonce": "Quelle est l'une des limites majeures de Snort face à l'évolution du trafic réseau moderne ?",
+     "options": [
+      "Il ne fonctionne que sous le système d'exploitation Windows.",
+      "Il ne peut pas inspecter le contenu (charge utile) du trafic chiffré de bout en bout (HTTPS/TLS) sans équipement de déchiffrement en amont.",
+      "Il est incapable d'analyser le protocole UDP.",
+      "Il ne permet pas d'écrire des règles personnalisées."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le chiffrement TLS masque la charge utile applicative aux sondes passives qui ne disposent pas des clés ou d'une terminaison TLS."
+    },
+    {
+     "id": "14-16",
+     "numero": 16,
+     "enonce": "Quelle est une différence architecturale et de configuration majeure introduite par Snort 3 par rapport à Snort 2.9 ?",
+     "options": [
+      "Snort 3 est monothread et utilise le fichier snort.conf .",
+      "Snort 3 est nativement multi-thread (écrit en C++) et utilise un fichier de configuration en langage Lua ( snort.lua ).",
+      "Snort 3 supprime totalement le support des règles locales personnalisées.",
+      "Snort 3 s'installe directement via un simple paquet officiel dans les dépôts par défaut d'Ubuntu sans compilation."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Snort 3 est nativement multi-thread (écrit en C++) et utilise un fichier de configuration en langage Lua (snort.lua). Snort 3 modernise l'architecture avec le multi- threading, une syntaxe de configuration en Lua et des inspecteurs modulaires."
+    },
+    {
+     "id": "14-17",
+     "numero": 17,
+     "enonce": "À partir de quelle valeur l'identifiant unique d'une règle ( sid ) est-il réservé aux règles locales créées par l'administrateur ?",
+     "options": [
+      "À partir de 100.",
+      "À partir de 1 000.",
+      "À partir de 100 000.",
+      "À partir de 1 000 000."
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Les identifiants SID à partir de 1 000 000 sont réservés aux règles locales personnalisées."
+    },
+    {
+     "id": "14-18",
+     "numero": 18,
+     "enonce": "Quelle option en ligne de commande permet de vérifier la syntaxe du fichier snort.lua et des règles chargées sans démarrer l'analyse réseau ?",
+     "options": [
+      "-V",
+      "-T",
+      "-U",
+      "-q"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "L'option -T valide la configuration et les règles chargées sans lancer la capture continue."
+    },
+    {
+     "id": "14-19",
+     "numero": 19,
+     "enonce": "Dans le laboratoire expérimental sur réseau Wi-Fi avec une seule carte réseau, comment Snort 3 parvient-il à bloquer une connexion HTTP en mode IPS (Scénario 3) ?",
+     "options": [
+      "En créant un pont réseau matériel (bridge) entre deux cartes Wi-Fi.",
+      "Par injection réseau d'un paquet contrefait de réinitialisation TCP (TCP Reset ou RST) via le module active = {} et l'action reject .",
+      "En désactivant physiquement la carte réseau de la machine attaquante.",
+      "En bloquant les ondes radio du point d'accès Wi-Fi."
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Par injection réseau d'un paquet contrefait de réinitialisation TCP (TCP Reset ou RST) via le module active = {} et l'action reject. L'injection d'un segment TCP RST permet d'interrompre la session TCP lorsque le trafic n'est pas traversé en coupure physique."
+    },
+    {
+     "id": "14-20",
+     "numero": 20,
+     "enonce": "Lors de la mise en pratique de Snort 3, quel problème l'ajout de l'option -U en ligne de commande permet-il de résoudre ?",
+     "options": [
+      "Les conflits de binaires entre Snort 2.9 et Snort 3.",
+      "L'erreur de bibliothèque partagée libdaq.so.3 introuvable.",
+      "Le fichier d'alertes alert_fast.txt restant vide (0 octet) à cause de la mise en mémoire tampon, en forçant le vidage continu sur le disque.",
+      "La duplication des identifiants sid dans le fichier local.rules ."
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "L'option -U force le flush immédiat des sorties (notamment alert_fast.txt) afin de voir les alertes apparaître en temps réel."
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "titre": "Suricata en administration réseau",
+   "titre_court": "Suricata en administration réseau",
+   "multiple": false,
+   "questions": [
+    {
+     "id": "15-01",
+     "numero": 1,
+     "enonce": "Pourquoi un pare-feu classique ne suffit-il pas à protéger un serveur web dont le port 80 est ouvert ?",
+     "options": [
+      "Parce qu'il ne sait pas ouvrir de ports",
+      "Parce qu'il ne regarde que les adresses, les ports et l'état des connexions, pas le contenu du trafic autorisé",
+      "Parce qu'il ne fonctionne qu'en mode IDS",
+      "Parce qu'il chiffre tout le trafic qu'il laisse passer"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Un pare-feu traditionnel filtre selon les en-têtes/états, mais laisse passer des charges malveillantes sur un port ouvert légitime (comme le port 80)."
+    },
+    {
+     "id": "15-02",
+     "numero": 2,
+     "enonce": "Quelle est la différence principale entre un IDS et un IPS ?",
+     "options": [
+      "L'IDS est commercial, l'IPS est gratuit",
+      "L'IDS bloque le trafic, l'IPS se contente d'observer",
+      "L'IDS reçoit une copie du trafic et alerte ; l'IPS est en ligne et peut bloquer",
+      "Il n'y a aucune différence, ce sont deux noms du même mode"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "L'IDS agit en détection/alerte hors flux direct, tandis que l'IPS est inséré sur le chemin du trafic pour intervenir activement."
+    },
+    {
+     "id": "15-03",
+     "numero": 3,
+     "enonce": "Que se passe-t-il si la sonde Suricata en mode IDS tombe en panne ?",
+     "options": [
+      "Le réseau continue de fonctionner normalement",
+      "Tout le trafic est coupé",
+      "Tous les paquets sont détruits",
+      "Le pare-feu s'arrête aussi"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "En écoute passive (IDS), la sonde ne se trouve pas en coupure sur le flux ; sa défaillance n'interrompt pas la connectivité."
+    },
+    {
+     "id": "15-04",
+     "numero": 4,
+     "enonce": "Qui maintient Suricata et sous quelle licence est-il publié ?",
+     "options": [
+      "Cisco, licence MIT",
+      "Elastic, licence Apache",
+      "Le projet Zeek, licence BSD",
+      "L'OISF, licence GPLv2"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Suricata est maintenu par l'Open Information Security Foundation (OISF) sous licence GPLv2."
+    },
+    {
+     "id": "15-05",
+     "numero": 5,
+     "enonce": "Quel mode de Suricata est expérimental dans la version 8 ?",
+     "options": [
+      "Le mode IDS",
+      "Le mode pare-feu (FW)",
+      "Le mode IPS",
+      "Le mode NSM"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le mode pare-feu (FW) est introduit comme mode expérimental dans Suricata 8."
+    },
+    {
+     "id": "15-06",
+     "numero": 6,
+     "enonce": "Quelle est la politique par défaut du mode pare-feu (FW) ?",
+     "options": [
+      "Tout accepter et bloquer l'exception",
+      "Alerter seulement",
+      "Tout bloquer et n'autoriser que ce qui est explicitement permis",
+      "Journaliser sans jamais bloquer"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Le mode pare- feu suit une logique de refus par défaut (allow-listing explicite)."
+    },
+    {
+     "id": "15-07",
+     "numero": 7,
+     "enonce": "En mode IDS, que produit une règle d'action drop ?",
+     "options": [
+      "Une alerte avec l'action allowed , mais aucun paquet n'est bloqué",
+      "Le blocage du paquet",
+      "Une réinitialisation TCP envoyée à l'attaquant",
+      "Rien, la règle est désactivée"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Une alerte avec l'action allowed, mais aucun paquet n'est bloqué. En mode IDS passif, Suricata ne peut pas bloquer le trafic ; il journalise l'alerte et indique que le paquet a été autorisé (allowed)."
+    },
+    {
+     "id": "15-08",
+     "numero": 8,
+     "enonce": "En mode IPS avec NFQUEUE, pour protéger la machine sur laquelle Suricata tourne, quelles chaînes iptables doit-on mettre en file ?",
+     "options": [
+      "FORWARD uniquement",
+      "INPUT uniquement",
+      "PREROUTING uniquement",
+      "INPUT et OUTPUT"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Pour filtrer en ligne le trafic entrant et sortant de l'hôte local lui- même via NFQUEUE, il faut diriger INPUT et OUTPUT vers Suricata."
+    },
+    {
+     "id": "15-09",
+     "numero": 9,
+     "enonce": "Que produit Suricata en mode NSM, même sans aucune règle d'alerte ?",
+     "options": [
+      "Des blocages automatiques",
+      "Des événements de métadonnées dans eve.json (http, dns, tls, flow...)",
+      "Uniquement des alertes",
+      "Rien du tout"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "Le mode NSM (Network Security Monitoring) génère des journaux structurés de protocoles et de flux dans eve.json même sans règles d'alerte."
+    },
+    {
+     "id": "15-10",
+     "numero": 10,
+     "enonce": "Pourquoi Suricata fait-il de la défragmentation IP et du réassemblage TCP avant la détection ?",
+     "options": [
+      "Pour compresser les journaux",
+      "Pour chiffrer le trafic",
+      "Pour reconstituer ce que la cible va réellement recevoir et empêcher l'évasion par découpage de l'attaque",
+      "Pour accélérer le réseau"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "La défragmentation et le réassemblage reconstruisent le flux applicatif réel avant l'application des signatures."
+    },
+    {
+     "id": "15-11",
+     "numero": 11,
+     "enonce": "Comment Suricata reconnaît-il qu'un trafic est du HTTP sur le port 4444 ?",
+     "options": [
+      "En analysant le contenu des premiers octets, indépendamment du port",
+      "En se fiant uniquement au numéro de port",
+      "En interrogeant le serveur DNS",
+      "Grâce à une liste de ports déclarée par l'administrateur"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Suricata identifie les protocoles applicatifs par analyse du contenu/flux (app-layer parser) et non uniquement par le numéro de port."
+    },
+    {
+     "id": "15-12",
+     "numero": 12,
+     "enonce": "Quel fichier contient la journalisation complète au format JSON ?",
+     "options": [
+      "fast.log",
+      "suricata.log",
+      "stats.log",
+      "eve.json"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "eve.json est le fichier de sortie principal au format JSON regroupant alertes, flux et journaux de protocoles."
+    },
+    {
+     "id": "15-13",
+     "numero": 13,
+     "enonce": "À quoi sert le champ flow_id d'un événement EVE ?",
+     "options": [
+      "À mesurer le débit de la connexion",
+      "À identifier la règle déclenchée",
+      "À retrouver tous les événements d'une même connexion",
+      "À indiquer la sévérité de l'alerte"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "flow_id relie les différents enregistrements (flux, requêtes/réponses, alertes) appartenant à une même session réseau."
+    },
+    {
+     "id": "15-14",
+     "numero": 14,
+     "enonce": "Dans une règle, que signifie flow: established,to_server ?",
+     "options": [
+      "Dans une session non établie, du serveur vers le client",
+      "Dans une session déjà établie, du client vers le serveur",
+      "Dans toute connexion, dans les deux sens",
+      "Le serveur est bloqué"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "established restreint l'analyse aux connexions établies et to_server cible le sens client vers serveur."
+    },
+    {
+     "id": "15-15",
+     "numero": 15,
+     "enonce": "Quel est l'effet de flowbits:set,nom;flowbits:noalert; dans une règle ?",
+     "options": [
+      "Il pose un drapeau sur le flux sans produire d'alerte, qu'une règle suivante pourra tester",
+      "Il supprime la règle du moteur",
+      "Il bloque le flux",
+      "Il désactive toutes les alertes"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "flowbits:set pose un état sur le flux et noalert empêche l'émission d'une alerte intermédiaire sur cette étape préparatoire."
+    },
+    {
+     "id": "15-16",
+     "numero": 16,
+     "enonce": "Par défaut, quel est l'ordre de priorité des actions quand plusieurs règles correspondent au même trafic ?",
+     "options": [
+      "alert, reject, drop, pass",
+      "drop, pass, alert, reject",
+      "reject, alert, pass, drop",
+      "pass, drop, reject, alert"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "L'ordre de priorité d'action par défaut de Suricata place alert en tête, suivi de reject, drop puis pass."
+    },
+    {
+     "id": "15-17",
+     "numero": 17,
+     "enonce": "Quel est le cycle de vie recommandé pour une nouvelle règle ?",
+     "options": [
+      "La passer directement en drop pour être efficace",
+      "La valider ( suricata -T ), la tester sur .pcap , la déployer en alert , la régler, puis éventuellement la passer en drop",
+      "La déployer en IPS sans test",
+      "L'écrire directement dans le fichier suricata.rules téléchargé"
+     ],
+     "bonnes": [
+      1
+     ],
+     "explication": "La valider (suricata -T), la tester sur .pcap, la déployer en alert, la régler, puis éventuellement la passer en drop. Tester la syntaxe, rejouer des captures, observer en mode alert pour éliminer les faux positifs puis activer le blocage limite les interruptions de service."
+    },
+    {
+     "id": "15-18",
+     "numero": 18,
+     "enonce": "Dans le laboratoire, pourquoi Suricata est-il installé sur le serveur M1 ?",
+     "options": [
+      "Pour économiser du matériel",
+      "Parce que Suricata ne fonctionne qu'en mode hôte",
+      "Parce que sur un réseau Wi-Fi une machine ne voit que son propre trafic (ni port miroir, ni TAP)",
+      "Parce que M1 est la passerelle du réseau"
+     ],
+     "bonnes": [
+      2
+     ],
+     "explication": "Installer Suricata sur le serveur M1 permet d'inspecter le trafic reçu et traité directement par la machine cible."
+    },
+    {
+     "id": "15-19",
+     "numero": 19,
+     "enonce": "Dans la manipulation 3 (IPS) du laboratoire, quel est le résultat observé ?",
+     "options": [
+      "L'attaque est bloquée (délai dépassé, code 28), l'alerte indique « blocked » et M3 obtient toujours code=200",
+      "L'attaque réussit et l'alerte indique « allowed »",
+      "Tout le trafic, y compris celui de M3, est bloqué",
+      "Aucune alerte n'est générée"
+     ],
+     "bonnes": [
+      0
+     ],
+     "explication": "Le trafic malveillant est stoppé en mode IPS (blocked), tandis que le trafic légitime de M3 continue de fonctionner normalement."
+    },
+    {
+     "id": "15-20",
+     "numero": 20,
+     "enonce": "Selon le rapport, quelle est la vraie protection contre l'injection SQL ?",
+     "options": [
+      "Passer Suricata en mode IPS",
+      "Ajouter une règle sur les mots UNION SELECT",
+      "Fermer le port 8080",
+      "Corriger le code avec des requêtes paramétrées"
+     ],
+     "bonnes": [
+      3
+     ],
+     "explication": "Un IDS/IPS ne remplace pas la sécurisation applicative : la correction durable d'une injection SQL passe par des requêtes paramétrées (prepared statements)."
+    }
+   ]
+  }
+ ]
+}

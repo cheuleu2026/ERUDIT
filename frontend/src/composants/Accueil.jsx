@@ -1,12 +1,12 @@
 import { useState } from 'react';
-import { ArrowRightIcon, CalendarDaysIcon, PlayIcon } from '@heroicons/react/24/solid';
+import { AcademicCapIcon, ArrowRightIcon, CalendarDaysIcon, PlayIcon, UsersIcon } from '@heroicons/react/24/solid';
 import { carte, principal, secondaire } from '../ui.js';
 import Ampoule from './Ampoule.jsx';
 import { defiDuJour } from '../defi.js';
 
 const champ = 'mt-1.5 block w-full rounded-xl border-2 border-slate-300 bg-white p-3.5 text-lg text-encre placeholder:text-slate-400';
 
-export default function Accueil({ entrer, signaler }) {
+export default function Accueil({ entrer, signaler, reviser }) {
   const [pseudo, setPseudo] = useState('');
   const [code, setCode] = useState('');
   const fait = defiDuJour();
@@ -47,6 +47,18 @@ export default function Accueil({ entrer, signaler }) {
           Rejoindre<ArrowRightIcon className="h-5 w-5" aria-hidden="true" />
         </button>
       </form>
+
+      <div className={`${carte} mt-4 text-left`}>
+        <p className="font-extrabold">Préparer l'examen d'administration réseau</p>
+        <p className="mb-3 text-sm text-doux">318 QCM en 15 exposés, dans l'ordre, avec les explications. Seul (sans pseudo) ou en groupe avec un code, comme une partie.</p>
+        <button type="button" id="reviser" className={`${secondaire} w-full`} onClick={reviser}>
+          <AcademicCapIcon className="h-5 w-5" aria-hidden="true" />Réviser : administration réseau
+        </button>
+        <button type="button" id="creer-revision" className={`${secondaire} mt-2.5 w-full`} onClick={() => valider('creerRevision')}>
+          <UsersIcon className="h-5 w-5" aria-hidden="true" />Réviser en groupe (crée une salle)
+        </button>
+        <p className="mt-1.5 text-xs text-doux">Pour rejoindre une salle de révision, utilise « Rejoindre » avec son code.</p>
+      </div>
 
       <details className="mt-4 rounded-2xl bg-white/10 px-4 py-2.5 text-left backdrop-blur">
         <summary className="cursor-pointer font-extrabold">Comment jouer ?</summary>

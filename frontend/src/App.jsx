@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowRightOnRectangleIcon, SignalSlashIcon } from '@heroicons/react/24/outline';
 import { useJeu } from './hooks/useJeu.js';
 import { discret } from './ui.js';
@@ -10,17 +10,23 @@ import Jeu from './composants/Jeu.jsx';
 import Fin from './composants/Fin.jsx';
 import Annonce from './composants/Annonce.jsx';
 import Reglages from './composants/Reglages.jsx';
+import Revision from './composants/Revision.jsx';
+import RevisionGroupe from './composants/RevisionGroupe.jsx';
 import { useEffets } from './hooks/useEffets.js';
 
 export default function App() {
   const jeu = useJeu();
   const { vue } = jeu;
-  useEffets(vue);
-  const page = !vue ? 'accueil' : vue.phase === 'ATTENTE' ? 'attente' : vue.phase === 'TERMINE' ? 'fin' : 'jeu';
+  const groupe = !!vue && !!vue.revision;                // salle de révision en groupe (autre vue que le jeu)
+  useEffets(groupe ? null : vue);
+  const [revision, setRevision] = useState(false);       // mode révision : local au navigateur, sans partie
+  const page = revision ? 'revision' : !vue ? 'accueil' : groupe ? 'groupe' : vue.phase === 'ATTENTE' ? 'attente' : vue.phase === 'TERMINE' ? 'fin' : 'jeu';
 
   useEffect(() => { window.scrollTo(0, 0); }, [page]);
 
   function quitter() {
+    if (revision) { setRevision(false); return; }
+    if (groupe) { jeu.quitter(); return; }
     const enCours = vue && vue.phase !== 'ATTENTE' && vue.phase !== 'TERMINE';
     if (enCours && !window.confirm('Quitter la partie en cours ? Tu seras éliminé.')) return;
     jeu.quitter();
@@ -40,12 +46,14 @@ export default function App() {
         </header>
       )}
       <main className="mx-auto max-w-4xl px-3.5 pb-24 pt-2">
-        {page === 'accueil' && <Accueil entrer={jeu.entrer} signaler={jeu.signaler} />}
+        {page === 'accueil' && <Accueil entrer={jeu.entrer} signaler={jeu.signaler} reviser={() => setRevision(true)} />}
+        {page === 'revision' && <Revision />}
+        {page === 'groupe' && <RevisionGroupe vue={vue} envoyer={jeu.envoyer} />}
         {page === 'attente' && <Attente vue={vue} envoyer={jeu.envoyer} />}
         {page === 'jeu' && <Jeu vue={vue} recu={jeu.recu} verrou={jeu.verrou} repondre={jeu.repondre} />}
         {page === 'fin' && <Fin vue={vue} envoyer={jeu.envoyer} />}
       </main>
-      <Annonce phase={vue ? vue.phase : null} />
+      <Annonce phase={vue && !groupe ? vue.phase : null} />
       <Reglages />
       {jeu.coupure && (
         <p className="coupure fixed inset-x-0 top-0 z-[60] flex items-center justify-center gap-2 bg-ambre p-2 text-center font-extrabold text-encre" role="status">

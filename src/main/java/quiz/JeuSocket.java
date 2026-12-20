@@ -30,7 +30,14 @@ public class JeuSocket extends TextWebSocketHandler {
         try (InputStream f = new ClassPathResource("intrus.json").getInputStream()) {
             listes = json.readValue(f, new TypeReference<List<Liste>>() {});
         }
-        this.hub = new Hub(questions, listes, this::envoyer);
+        // QCM de révision (administration réseau) : s'ils manquent, le jeu fonctionne, sans la révision en groupe
+        List<Revision.Expose> exposes = List.of();
+        try (InputStream f = new ClassPathResource("static/revision/admin-reseau.json").getInputStream()) {
+            exposes = json.readValue(f, Revision.Donnees.class).exposes();
+        } catch (IOException | RuntimeException e) {
+            System.err.println("Révision en groupe indisponible : " + e.getMessage());
+        }
+        this.hub = new Hub(questions, listes, exposes, this::envoyer);
         horloge.scheduleAtFixedRate(() -> {
             try {
                 hub.tic(System.currentTimeMillis());

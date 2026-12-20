@@ -1,0 +1,25 @@
+Exposés : 15   Questions : 318   (annoncé : 318)
+Réponses lues dans le corrigé : 318
+Questions à plusieurs bonnes réponses : 11
+Répartition des bonnes réponses uniques : A=78, B=119, C=72, D=38
+
+  01  20 questions  choix unique    Auth0 et administration réseau
+  02  20 questions  choix unique    FreeRADIUS
+  03  20 questions  choix unique    gNMI (gRPC Network Management Interface)
+  04  20 questions  choix unique    Supervision réseau avec Grafana
+  05  18 questions  choix unique    Graylog
+  06  20 questions  choix unique    Keycloak
+  07  20 questions  choix unique    Supervision des Ressources Réseau avec Munin
+  08  20 questions  choix unique    Netdata & Observabilité
+  09  20 questions  choix multiples OpenLDAP (Administration des réseaux)
+  10  20 questions  choix unique    OpenVAS — Analyse de vulnérabilités
+  11  40 questions  choix unique    pfSense
+  12  20 questions  choix unique    PRTG Network Monitor
+  13  20 questions  choix unique    redBorder
+  14  20 questions  choix unique    Sécurité des réseaux & Snort
+  15  20 questions  choix unique    Suricata en administration réseau
+
+ANOMALIES BLOQUANTES (0)
+  aucune
+À RELIRE PAR PRUDENCE (0)
+  aucune
